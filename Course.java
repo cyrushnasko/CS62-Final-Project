@@ -40,10 +40,20 @@ public class Course {
         }
         //now we add the timeslots to the the timeslots hashset
         timeSlots.addAll(s.getTimeSlots());
+
+        for (String instructor : s.getInstructors()){
+            if (!PLACEHOLDER_INSTRUCTORS.contains(instructor)){
+                instructors.add(instructor);
+            }
+        }
     }
 
     public String getId(){
         return id;
+    }
+
+    public HashSet<String> getRequirements(){
+        return requirements;
     }
 
     public String getTitle(){
@@ -75,6 +85,6 @@ public class Course {
     }
 
     public String toString(){
-        return id + ": " + title + requirements + "(" + instructors + ")";
+        return id + ": " + title + " " + requirements + instructors;
     }
 }
