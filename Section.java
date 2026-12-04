@@ -65,15 +65,19 @@ public class Section {
     public static String secondsToTime(int seconds) {
         int hours = seconds / 3600;
         int minutes = (seconds % 3600) / 60;
+        if (minutes < 10){
+            return Integer.toString(hours) + ":0" + Integer.toString(minutes);
+        }
         return Integer.toString(hours) + ":" + Integer.toString(minutes);
     }
 
     /**    
      * 
      * to-string method
+     * @return string
      */
     public String toString() {
-        return " ";
-        // TODO
+        return "Section: " + Integer.toString(sectionNumber) + " " + timeSlots + instructors;
+        //
     }
 }
