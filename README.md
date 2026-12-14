@@ -15,7 +15,9 @@ We decided on four similarities for our graph:
 When you run our program, you get a menu in the terminal. Using that menu, you can see
 which courses fulfill the most Pomona requirements, which courses are most similar to a 
 given course, the shortest path between two courses in our graph, and you can also see
-the most similar and least similar pair of courses in the entire graph. 
+the most similar and least similar pair of courses in the entire graph. We also added visualization 
+options (more on that later), where you can see the entire graph (which is huge, so expect it to get laggy),
+or you can choose one class and view it and its neighbors on the graph. 
 
 # Data
 
@@ -27,12 +29,25 @@ our Python scripts yourself.
 
 # Running it
 
-From the main folder of the repo, run Main.java.
+The easiest way to run our project is in VS Code. Open the root folder itself (CS62-Final-Project), not a folder above it. 
+Then, open Main.java, and press run. VS Code locates the GraphStream files in the lib folder on its own.
 
-Then type the number of the option that you want in the terminal. When prompted for a course,
-type the department, number, and school. For example: CSCI 62 PO. Lowercase works as well. 
+If you would rather, you can run it from a terminal in the root folder of the repo with the following commands:
 
-## Example
+```
+javac -cp "lib/*" *.java
+java -cp ".:lib/*" Main
+```
+
+-cp tells Java where the GraphStream files are, which the visualizer part of our project needs. On windows, 
+you need to use ".;lib/*" in the second command.
+
+Once you see the terminal options, type the number of the option you want, and press enter. When prompted for a course,
+type in the department, class number, and school. For example, CSCI 62 PO. Lowercase also works. 
+
+Options 6 and 7 open a GraphStream window that draws the graph.
+
+# Example
 
 ```
 Choice: 2
@@ -50,9 +65,9 @@ Distance from AFRI 191 AF to HMSC 191 SC: 4
   HMSC 124 SC -> HMSC 191 SC: SAME_DEPARTMENT [HMSC SC]
 ```
 
-**[Visualizer: add a couple of sentences here once it works.]**
+# Visualizer
 
-## Javadoc
+# Javadoc
 
 WE NEED TO DO THIS!
 Our Javadoc is in the docs folder: docs/index.html
