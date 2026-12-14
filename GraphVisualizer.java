@@ -29,6 +29,7 @@ public class GraphVisualizer {
             // retrieve IDs for the connected courses 
             String course1ID = graph.getCourse(edges.from()).getId();
             String course2ID = graph.getCourse(edges.to()).getId();
+            
             // add the edge between course1 & course2
             org.graphstream.graph.Edge currentEdge = visualizedGraph.addEdge(course1ID + "-" + course2ID, course1ID, course2ID);
 
@@ -55,11 +56,34 @@ public class GraphVisualizer {
             return;
         }
 
+        // create new graph for visualization
         System.setProperty("org.graphstream.ui", "swing");
         Graph visualizedGraph = new SingleGraph("Course Neighbors");
 
+        // add original node/course
         Node courseNode = visualizedGraph.addNode(courseID);
         courseNode.setAttribute("ui.label", courseID);
+        // make the node red and larger to establish it as the starting node
         courseNode.setAttribute("ui.style", "fill-color: red; size: 20px;");
+
+        // loop over every adjacent edge 
+        for (Edge adjEdges : graph.adj(index)) {
+            int adjIndex = adjEdges.other(index);
+            String adjID = graph.getCourse(adjIndex).getId();   // course ID of each neighbor
+
+            // add neighboring nodes to the graph
+            Node adjNode = visualizedGraph.addNode(adjID);
+            adjNode.setAttribute("ui.label", adjID);
+
+            // add the edge between the selected course and its neighbor
+            org.graphstream.graph.Edge currentEdge = visualizedGraph.addEdge(courseID + "-" + adjID, courseID, adjID);
+
+            // adjust edge thickness based on # of connections 
+            currentEdge.setAttribute("ui.style", "size: " + adjEdges.numConnections() + "px;");
+
+        }
+
+        // display graph
+        visualizedGraph.display();
     }
 }
