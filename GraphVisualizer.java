@@ -2,10 +2,20 @@ import org.graphstream.graph.Graph;
 import org.graphstream.graph.Node;
 import org.graphstream.graph.implementations.SingleGraph;
 
+
+/**
+ * The GraphVisualizer class provides methods for either 
+ * visualizing the entire graph or just one course and its connections.
+ * 
+ * We utilize GraphStream to visualize our graphs. Its files can be found in "lib"
+ * 
+ * PSA: visualizing the entire graph is incredibly messy, so it is recommended 
+ * to visualize one course and its connections. 
+ */
 public class GraphVisualizer {
     
     /**
-     * 
+     * Method for visualizing the entire graph
      * @param graph
      */
     public static void visualize(HyperGraph graph) {
@@ -39,11 +49,10 @@ public class GraphVisualizer {
 
         // display graph
         visualizedGraph.display();
-
     }
 
     /**
-     * 
+     * Method for visualizing one course and its connections
      * @param graph
      * @param courseID
      */
@@ -56,8 +65,9 @@ public class GraphVisualizer {
             return;
         }
 
-        // create new graph for visualization
+        // tell GraphStream to use swing to display the graph
         System.setProperty("org.graphstream.ui", "swing");
+        // create new graph for visualization
         Graph visualizedGraph = new SingleGraph("Course Neighbors");
 
         // add original node/course
