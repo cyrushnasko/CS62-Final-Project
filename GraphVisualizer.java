@@ -16,7 +16,7 @@ public class GraphVisualizer {
     
     /**
      * Method for visualizing the entire graph
-     * @param graph
+     * @param graph the entire HyperGraph of courses
      */
     public static void visualize(HyperGraph graph) {
 
@@ -53,8 +53,8 @@ public class GraphVisualizer {
 
     /**
      * Method for visualizing one course and its connections
-     * @param graph
-     * @param courseID
+     * @param graph the entire HyperGraph of courses
+     * @param courseID selected course for examination
      */
     public static void visualizeNeighbors(HyperGraph graph, String courseID) {
         // index of selected course
