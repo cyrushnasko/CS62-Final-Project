@@ -59,6 +59,8 @@ public class Section {
     /**
      * HyperSchedule stores time slots in seconds after midnight. 
      * This is a helper function that converts that integer into a readable time slot
+     * After we realized that we had to parse the JSON file in python, we decided to do the conversion when we parse the data, 
+     * so this method never actually gets used. 
      * @param seconds
      * @return string of the readable time slot
      */
