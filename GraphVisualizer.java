@@ -1,6 +1,7 @@
 import org.graphstream.graph.Graph;
 import org.graphstream.graph.Node;
 import org.graphstream.graph.implementations.SingleGraph;
+import org.graphstream.ui.view.Viewer;
 
 
 /**
@@ -48,7 +49,9 @@ public class GraphVisualizer {
         }
 
         // display graph
-        visualizedGraph.display();
+        Viewer viewer = visualizedGraph.display();
+        // closing the window should only close the window, not quit the whole program
+        viewer.setCloseFramePolicy(Viewer.CloseFramePolicy.HIDE_ONLY);
     }
 
     /**
@@ -94,6 +97,8 @@ public class GraphVisualizer {
         }
 
         // display graph
-        visualizedGraph.display();
+        Viewer viewer = visualizedGraph.display();
+        // closing the window should only close the window, not quit the whole program
+        viewer.setCloseFramePolicy(Viewer.CloseFramePolicy.HIDE_ONLY);
     }
 }

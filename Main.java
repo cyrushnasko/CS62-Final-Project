@@ -59,5 +59,7 @@ public class Main {
             }
         }
         scanner.close();
+        // a graph window keeps the program running, so we end it ourselves
+        System.exit(0);
     }
 }
