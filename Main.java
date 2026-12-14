@@ -12,7 +12,7 @@ public class Main {
      * @param args not used
      */
     public static void main(String[] args){
-        ArrayList<Course> courses = DataLoader.load("data/SP2027.json");
+        ArrayList<Course> courses = DataLoader.load("data/SP2027.txt");
         HyperGraph graph = GraphBuilder.build(courses);
         System.out.println("Loaded " + graph.numberOfVertices() + " courses and " + graph.numberOfEdges() + " edges.");
 
