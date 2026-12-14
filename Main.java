@@ -14,7 +14,6 @@ public class Main {
     public static void main(String[] args){
         ArrayList<Course> courses = DataLoader.load("data/SP2027.txt");
         HyperGraph graph = GraphBuilder.build(courses);
-        GraphVisualizer.visualize(graph);
         System.out.println("Loaded " + graph.numberOfVertices() + " courses and " + graph.numberOfEdges() + " edges.");
 
         Scanner scanner = new Scanner(System.in);
@@ -25,7 +24,9 @@ public class Main {
             System.out.println("3. Distance between two courses");
             System.out.println("4. Most similar pair of courses");
             System.out.println("5. Least similar pair of courses");
-            System.out.println("6. Quit");
+            System.out.println("6. Visualize entire course graph");
+            System.out.println("7. Visualize a course and all of its connections");
+            System.out.println("8. Quit");
             System.out.print("Choice: ");
             String choice = scanner.nextLine().trim();
 
@@ -46,9 +47,15 @@ public class Main {
             }else if (choice.equals("5")){
                 Queries.leastSimilarPair(graph);
             }else if (choice.equals("6")){
+                GraphVisualizer.visualize(graph);
+            }else if (choice.equals("7")){
+                System.out.print("Please provide course (ex: CSCI 62 PO): ");
+                String chosenCourseID = scanner.nextLine().trim().toUpperCase();
+                GraphVisualizer.visualizeNeighbors(graph, chosenCourseID);
+            }else if (choice.equals("8")){
                 break;
             }else{
-                System.out.println("Please type a number from 1 to 6.");
+                System.out.println("Please type a number from 1 to 8");
             }
         }
         scanner.close();
