@@ -49,7 +49,7 @@ public class Main {
             }else if (choice.equals("6")){
                 GraphVisualizer.visualize(graph);
             }else if (choice.equals("7")){
-                System.out.print("Please provide course (ex: CSCI 62 PO)");
+                System.out.print("Please provide course (ex: CSCI 62 PO): ");
                 String chosenCourseID = scanner.nextLine().trim().toUpperCase();
                 GraphVisualizer.visualizeNeighbors(graph, chosenCourseID);
             }else if (choice.equals("8")){
