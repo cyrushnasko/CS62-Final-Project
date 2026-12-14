@@ -1,21 +1,27 @@
 import java.util.ArrayList;
 import java.util.HashSet;
 
-
+/**
+ * A Section is one offering of a course, like section 1 of CSCI 62 PO.
+ * It keeps track of who teaches it, which area tags it has, and when it meets.
+ * A Course is made up of one or more Sections.
+ */
 public class Section {
-    
+
     private int sectionNumber;
     private ArrayList<String> instructors;
+    /** Every area tag from Hyperschedule, not just the Pomona requirements. */
     private HashSet<String> areas;
+    /** A day and a start time, for example: "T 13:15". */
     private ArrayList<String> timeSlots;
 
 
     /**
-     * Constructor
-     * @param sectionNumber
-     * @param instructors
-     * @param areas
-     * @param timeSlots
+     * Constructor. Makes a section from one line of our data file.
+     * @param sectionNumber the section number
+     * @param instructors the names of the instructors teaching this section
+     * @param areas the area tags for this section, for example: "1A5"
+     * @param timeSlots when the section meets, for example: "T 13:15"
      */
     public Section(int sectionNumber, ArrayList<String> instructors, HashSet<String> areas, ArrayList<String> timeSlots) {
         this.sectionNumber = sectionNumber;
@@ -26,7 +32,7 @@ public class Section {
 
     /**
      * 
-     * @return course's section number
+     * @return section's number
      */
     public int getSectionNumber() {
         return sectionNumber;
@@ -34,7 +40,7 @@ public class Section {
 
     /**
      * 
-     * @return course's instructors
+     * @return section's instructors, including placeholders like "Staff"
      */
     public ArrayList<String> getInstructors() {
         return instructors;
@@ -42,7 +48,7 @@ public class Section {
 
     /**
      * 
-     * @return course's area requirements
+     * @return section's area tags
      */
     public HashSet<String> getAreas() {
         return areas;
@@ -50,36 +56,18 @@ public class Section {
 
     /**
      * 
-     * @return course's time slots
+     * @return section's time slots
      */
     public ArrayList<String> getTimeSlots() {
         return timeSlots;
     }
 
     /**
-     * HyperSchedule stores time slots in seconds after midnight. 
-     * This is a helper function that converts that integer into a readable time slot
-     * After we realized that we had to parse the JSON file in python, we decided to do the conversion when we parse the data, 
-     * so this method never actually gets used. 
-     * @param seconds
-     * @return string of the readable time slot
-     */
-    public static String secondsToTime(int seconds) {
-        int hours = seconds / 3600;
-        int minutes = (seconds % 3600) / 60;
-        if (minutes < 10){
-            return Integer.toString(hours) + ":0" + Integer.toString(minutes);
-        }
-        return Integer.toString(hours) + ":" + Integer.toString(minutes);
-    }
-
-    /**    
      * 
      * to-string method
-     * @return string
+     * @return the section's number, time slots, and instructors
      */
     public String toString() {
         return "Section: " + Integer.toString(sectionNumber) + " " + timeSlots + instructors;
-        //
     }
 }
