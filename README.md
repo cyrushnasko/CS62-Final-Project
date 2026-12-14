@@ -67,6 +67,21 @@ Distance from AFRI 191 AF to HMSC 191 SC: 4
 
 # Visualizer
 
+The visualizer class has the purpose of displaying the graph of courses at the Claremont Colleges. 
+There are two methods present with the class: visualize (shows the entire graph) and 
+visualizeNeighbors (only shows the connections to a selected course). 
+
+The visualize method is just a fun way of showing how many connections there are between all of 
+the available courses. The produced graph is extremely intricate and messy, so it does not provide any
+relevant information regarding a specific course.
+
+On the other hand, the visualizeNeighbors method shows all of the connections that a single class has, making it 
+is more informative. However, we still recommend that it is used as a supplement to the other queries as there is 
+still a lot of information to process with the produced graph.
+
+We implemented the visualization through the open source GraphStream library: https://graphstream-project.org/.
+
+
 # Javadoc
 
 WE NEED TO DO THIS!
