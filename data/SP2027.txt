@@ -1,0 +1,2249 @@
+AFRI	10	A	AF	1	Michael Myers II	1A3;2FYA;2RES;4HSS;5HUM;5IUG;5IUL;AFRI	T 13:15;R 13:15	Intro to Africana Studies
+AFRI	10	B	AF	1	Maryan Soliman	1A3;1ADR;2FYA;2RES;4HSS;AFRI	T 14:45;R 14:45	Research Methods
+AFRI	120		PZ	1	Laura Harris	1A3;1SIR;2LT;2WS;4HSS;5HUM;5IUL;5SJT;5SRX;AFRI	W 14:45	Black to Nature: Poetry & Thry
+AFRI	121		AF	1	Mukasa Mubirumusoke	1A3;2LT;2RES;4HSS;5HUM;5IUL;AFRI;PHIL	T 11:00;R 11:00	Africana Philosophy
+AFRI	125		AF	1	Mukasa Mubirumusoke	1A3;2RES;4HSS;5HUM;AFRI	T 14:45	Afro-Pessimism Politics of Hope
+AFRI	130		PZ	1	Akua Akakpo	4HSS;5IUG;5IUL;5SJT;5SOC;AFRI	M 14:45;W 14:45	Communicating Black Risk
+AFRI	133		PZ	1	Akua Akakpo	4HSS;5IUG;5IUL;5SJT;5SOC;AFRI	M 9:35;W 9:35	Toxic Ground, Fertile Ground
+AFRI	145		PO	1	Michael Myers II	1A3;AFRI	M 13:15	Sounds & Sonics of Black Life
+AFRI	155		PO	1	Michael Myers II	1A3;AFRI	T 9:35;R 9:35	We Shoot Back
+AFRI	191		AF	1	Laura Harris	2THE;4HSS;AFRI		Senior Thesis
+AFRI	192		AF	1	Laura Harris	4HSS;AFRI		Senior Project
+AMST	103		PO	1	William Boyer	1A3;1ADR;4HSS;5HUM;5IUL;AMST	T 13:15;R 13:15	Intro to American Cultures
+AMST	121		PO	1	Maritza Geronimo	1A3;AMST;INDG	W 13:15	Indigenous Ecologies
+AMST	179	B	HM	1	David Seitz	4HSA;4HSS;4WRT;AMST	T 14:45;R 14:45	RaceGender&Class:GreatRecession
+AMST	180		SC	1	Julio Orellana	1A3;4HSS;5HUM;AMST	T 14:45;R 14:45	American Studies Seminar
+AMST	191		PO	1	Aimee Bahng	4HSS;AMST		Senior Thesis
+AMST	191		PO	2	William Boyer	4HSS;AMST		Senior Thesis
+AMST	191		SC	1	Scripps Staff	2THE;4HSS;AMST		Senior Thesis: American Studies
+ANTH	100		PO	1	Alexandra Lippman	2SS;4HSS;5SOC;ANTH	M 13:15	Anthropology of Sound
+ANTH	105		PO	1	Omer Shah	1A2;2SS;4HSS;5SOC;ANTH	R 13:15	Mthds in Anthropological Inquiry
+ANTH	105		PO	2	Omer Shah	1A2;2SS;4HSS;5SOC;ANTH	T 13:15	Mthds in Anthropological Inquiry
+ANTH	107		PO	1	Stephanie Keeney Parks	1A2;1ADR;1P9;1SIR;2SS;4HSS;5IUG;5IUL;5SOC;ANTH;STS	M 11:00;W 11:00	Medical Anthropology
+ANTH	107		SC	1	Gabriela Morales	1A2;2SS;2WS;4HSS;5SOC;AGFS;ANTH;FGSS;STS	W 14:45	Medical Anthropology
+ANTH	120		PZ	1	Emily Chao	1A2;2SS;5SOC;AGFS;ANTH;GFS;GWFS;GWS	T 13:15;R 13:15	Sex, Body and Reproduction
+ANTH	124		SC	1	Yimin Lai	2SS;4HSS;5SOC;ANTH;ASIA	T 14:45	Economy and Society of China
+ANTH	143		SC	1	SeoYoung Park	2SS;4HSS;5SOC;ANTH;EA	T 11:00;R 11:00	Livable World
+ANTH	151		PO	1	Omer Shah	1A2;4HSS;ANTH	W 13:15	Logistics and Counter-logistics
+ANTH	179	E	HM	1	Hae-Seo Kim	4HSA;4HSS;ANTH;STS	R 14:45	Anthropology of Futures
+ANTH	191		SC	1	Scripps Staff	2THE;4HSS;5SOC;ANTH		Senior Thesis
+ANTH	192		PO	4	Omer Shah	4HSS;5SOC;ANTH		Senior Project
+ANTH	2		PO	1	Alexandra Lippman	1A2;1ADR;1SIR;2SS;4HSS;5IUG;5SOC;ANTH	M 11:00;W 11:00	Intro to Sociocultural Anth
+ANTH	2		PO	2	Stephanie Keeney Parks	1A2;1ADR;1SIR;2SS;4HSS;5IUG;5SOC;ANTH	T 9:35;R 9:35	Intro to Sociocultural Anth
+ANTH	2		PO	3	Stephanie Keeney Parks	1A2;1ADR;1SIR;2SS;4HSS;5IUG;5SOC;ANTH	T 13:15;R 13:15	Intro to Sociocultural Anth
+ANTH	2		PZ	2	Timothy Hartshorn	1A2;1ADR;2SS;4HSS;5IUG;5IUL;5SJT;5SOC;ANTH	M 13:15;W 13:15	Intro Sociocultural Anthropology
+ANTH	2		PZ	1	Faculty TBD	1A2;1ADR;2SS;4HSS;5IUG;5IUL;5SJT;5SOC;ANTH	M 19:00	Intro Sociocultural Anthropology
+ANTH	2		SC	1	Yimin Lai	1A2;1ADR;2FYA;2SS;4HSS;5IUG;5IUL;5SJT;5SOC;ANTH	T 13:15;R 13:15	Intro Sociocultural Anthropology
+ANTH	28		PZ	1	Alexa Russo	4HSS;5IUG;5SJT;5SOC;ANTH;CGS;FGSS;GFS	W 14:45	Gender, Sexuality, Power: S Asia
+ANTH	3		PZ	1	Claudia Strauss	1A2;2SS;4HSS;5IUG;5IUL;5SOC;ANTH;COGS;LGCS	M 11:00;W 11:00	Language, Culture & Society
+ANTH	40		PZ	1	Timothy Hartshorn	5SOC;ANTH	M 14:45	Anthropology of Im/migration
+ANTH	48		PZ	1	Alexa Russo	4HSS;5IUG;5SJT;5SOC;ANTH;CGS;EA	T 14:45	The Politics of Sustainability
+ANTH	48		PZ	2	Alexa Russo	4HSS;5IUG;5SJT;5SOC;ANTH;CGS;EA	R 13:15	The Politics of Sustainability
+ANTH	5		PZ	1	Eduard Fanthome	5IUG;5IUL;5SJT;5SOC;ANTH	T 13:15;R 13:15	Introduction to Archaeology
+ANTH	75		PZ	1	Faculty TBD	2SS;4HSS;5SOC;ANTH	T 14:45	Anthropology of Care
+ANTH	75		PZ	2	Faculty TBD	2SS;4HSS;5SOC;ANTH	M 14:45	Anthropology of Care
+ANTH	9		PZ	1	Emily Chao	1A2;2SS;2WS;4HSS;5HUM;5SJT;5SOC;AGFS;ANTH;ASIA;CGS;EA;GFS;GWFS;SOC	T 9:35;R 9:35	Food, Culture, Power
+ANTH	90		PZ	1	Claudia Strauss	4HSS;5IUG;5SOC;ANTH	T 11:00;R 11:00	Work and a Good Life
+ARBC	141		CM	1	Najah Azzouzi	4HSS;5HUM;ARBC	W 14:45	Arabic Cinema
+ARBC	2		CM	1	Bassam Frangieh	4HSS;5HUM;ALAN;ARBC	M 10:00;T 10:00;W 10:00;R 10:00	Continuing Introductory Arabic
+ARBC	2		CM	2	Bassam Frangieh	4HSS;5HUM;ALAN;ARBC	M 11:00;T 11:00;W 11:00;R 11:00	Continuing Introductory Arabic
+ARBC	44		CM	1	Najah Azzouzi	1FL;4HSS;5HUM;ALAN;ARBC;MENA;MES	M 10:00;T 10:00;W 10:00;R 10:00	Continuing Intermediate Arabic
+ARCN	115		SC	1	Eric Doehne	1A1;2FYA;4HSS;5HUM;ARCN	W 19:00	Art & Crime: Fakes & Forensics
+ARCN	125		SC	1	Eric Doehne	1A1;4HSS;5HUM;ARCN;ARHI;EA	M 19:00	Preserving Cultural Landscapes
+ARCT	179	B	HM	1	Jia Yi Gu	4HSA;4HSS;4WRT;ARCT;ARHI;EA	R 14:45	Architecture on Display
+ARHI	114		PO	1	Cristina Gonzalez	1A1;2LT;4HSS;5HUM;ARHI	T 13:15	Print Cultures: Hist and Theory
+ARHI	120		PO	1	Chanchal Dadlani	1A1;2LT;2WS;4HSS;5HUM;ARHI;LAMS;MENA;MES	M 11:00;W 11:00	Islamic Art and Architecture
+ARHI	128		PO	1	Chanchal Dadlani	1A1;4HSS;ARHI	M 13:15	Mughal Art and Architecture
+ARHI	133		PO	1	Rosalia Romero	1A1;4HSS;ARHI	T 9:35;R 9:35	Mexican Modernism
+ARHI	136		JT	1	Julia Lum;Rosalia Romero	1A1;1ADR;2LT;2RES;4HSS;5HUM;ARHI;CHST;INDG	T 14:45	North American Borderlands
+ARHI	141	M	PO	1	Phyllis Jackson	1A1;2LT;2WS;4HSS;5HUM;AFRI;ARHI;GWFS;GWS	W 13:15	Hip Hop Music Video & Film
+ARHI	144	B	PO	1	Phyllis Jackson	1A1;2LT;2RES;2WS;4HSS;5HUM;AFRI;AGFS;AMST;ARHI;FGSS;GWFS;GWS;MS	T 13:15	Contemp Sacred Vis Arts & Cinema
+ARHI	152		SC	1	Patricia Yu	1A1;2LT;4HSS;5HUM;ARHI;ASIA	T 11:00;R 11:00	Arts of Late Imperial China
+ARHI	161		SC	1	Julia Lum	1A1;2LT;4HSS;5HUM;ARHI;MS	R 14:45	Photography and the Archive
+ARHI	170		SC	1	Zsofi Valyi-Nagy	2LT;2WS;4HSS;AGFS;ARHI;FGSS	M 14:45	Art, Gender, and Feminisms
+ARHI	174		PO	1	Cristina Gonzalez	1A1;1P5;1SIR;1WIR;2LT;4HSS;5HUM;ARHI;LAMS	M 13:15;W 13:15	Italian Baroque Art
+ARHI	178		PO	1	Phyllis Jackson	1A1;2LT;2RES;2WS;4HSS;5HUM;AFRI;AGFS;AMST;ARHI;FGSS;GWFS;GWS;MS	R 13:15	Vis Poetics Blk  Aesthetic Mvmts
+ARHI	186	A	PZ	1	Bill Anthes	1A1;2LT;4HSS;5HUM;5SJT;ARHI	T 11:00;R 11:00	Perspectives on Contemporary Art
+ARHI	186	B	PZ	1	Bill Anthes	1A1;2LT;4HSS;5HUM;5SJT;5WRI;ARHI	T 14:45	Art and Animals
+ARHI	186	J	PO	1	Solveig Nelson	1A1;ARHI	R 13:15	The Transmitted Image
+ARHI	186	M	PZ	1	Faculty TBD;Bill Anthes	4HSS;5HUM;AFRI;AMST;ARHI;HIST	R 13:15	Blackness and the Art of Ocean M
+ARHI	186	S	PO	1	Cristina Gonzalez	1A1;ARHI	M 14:45;W 14:45	Arts of Spain and Spanish World
+ARHI	186	V	PO	1	Jheanelle Brown	1A1;ARHI	M 13:15	Contemporary Caribbean Art
+ARHI	187		SC	1	Zsofi Valyi-Nagy	1A1;2LT;4HSS;5HUM;ARHI;MS	W 14:45	Old New Media
+ARHI	191		PO	1	Chanchal Dadlani	4HSS;5HUM;ARHI		Senior Thesis - Art History
+ARHI	191		SC	1	Scripps Staff	2THE;4HSS;5HUM;ARHI		Senior Thesis in Art History
+ARHI	5		JT	1	Jia-Yi Gu;Rebecca Lofchie;Jia Yi Gu	1A1;4HSA;4HSS;ARHI;ART	W 13:15	History of Design
+ART	1		PO	1	Lisa Auerbach	1A6;4HSS;ART	T 13:15;R 13:15	Art of Attention
+ART	10		PO	1	Pui Shuen (Tiffany) Chow	1A6;1P6;2FA;4HSS;5HUM;ART	M 13:15;W 13:15	Painting I
+ART	101		PO	1	Mercedes Teixido	1A6;2FA;ART	T 13:15;R 13:15	Weaving as Art: Tapestry & Loom
+ART	102		SC	1	Alex Heilbron	1A6;2FA;4HSS;5HUM;ART	M 13:15;W 13:15	Intermediate & Advanced Painting
+ART	106		SC	1	Kasper Kovitz	1A6;2FYA;4HSS;5HUM;ART	M 13:15;W 13:15	Intermediate & Advanced Drawing
+ART	11		PZ	1	Jessica McCoy	1A6;2FA;4HSS;5HUM;ART	T 13:15;R 13:15	Drawing
+ART	112		PZ	1	Jessica McCoy	1A6;2FA;4HSS;5HUM;ART	T 10:00;R 10:00	Figure Drawing and Anatomy
+ART	115		PO	1	Lisa Auerbach;Rebecca Lofchie	1A6;2FA;4HSS;5HUM;ART	T 9:35;R 9:35	Self-Publishing for Artists
+ART	119		PZ	1	Tim Berg	1A6;2FA;4HSS;5HUM;ART;GLAS	M 10:00;W 10:00	The Ceramic Object and Food
+ART	120		PZ	1	Tamara Cedre	1A6;2FA;4HSS;5HUM;ART	F 13:15	Introduction to B&W Photography
+ART	120		SC	1	Jocelyn Reid	1A6;2FA;4HSS;5HUM;ART	T 13:15;R 13:15	Introduction to Wheel Throwing
+ART	121		SC	1	Brandi Cooper	1A6;1P6;2FA;2FYA;4HSS;5HUM;ART	M 10:00;W 10:00	Intro to Ceramic Sculpture
+ART	125		SC	1	Scripps Staff	1A6;2FA;2FYA;4HSS;5HUM;ART	T 13:15;R 13:15	Introduction to Sculpture
+ART	126		PZ	1	Tamara Cedre	1A6;2FA;4HSS;5HUM;ART	W 13:15	Special Topics: Photography
+ART	129		SC	1	Jocelyn Reid	2FA;2FYA;4HSS;5HUM;ART	T 10:00;R 10:00	Intermediate Ceramics
+ART	132		SC	1	Kim-Trang Tran	1A6;2FA;2FYA;4HSS;5HUM;ART;MS	T 13:15;R 13:15	Intermediate Fiber Arts
+ART	134		SC	1	Sarita Zaleha	1A6;2FA;4HSS;5HUM;ART;MS	T 13:15;R 13:15	Trad & Digital Printmaking
+ART	135		SC	1	Tia Blassingame	1A6;2FA;2FYA;4HSS;5HUM;ART;MS	M 10:00;W 10:00	Experimental Relief Printing
+ART	141		SC	1	Vivian Charlesworth	1A6;2FA;2FYA;4HSS;5HUM;ART;MS	M 13:15;W 13:15	Introduction to Digital Art
+ART	145		SC	1	Ken Gonzales-Day	1A6;2FA;2FYA;4HSS;5HUM;ART;MS	M 10:00;W 10:00	Intro B/W Darkroom Photo
+ART	149		SC	1	Kim-Trang Tran	1A6;2FA;4HSS;5HUM;ART;MS	T 10:00;R 10:00	Intermediate Video Art
+ART	150		SC	1	Scripps Staff	1A6;4HSS;ART;MS	T 10:00;R 10:00	Installation Art
+ART	151		SC	1	Brandi Cooper	1A6;2FA;2FYA;4HSS;5HUM;ART	M 13:15;W 13:15	Specl Topcs Cermcs: Casting&Nat
+ART	152		HM	1	Ken Fandell	1A6;4HSA;4HSS;5HUM;ART	M 10:00;W 10:00	Collage
+ART	16		PZ	1	Tim Berg;Faculty TBD	1A6;2FA;4HSS;5HUM;ART	T 13:15;R 13:15	Beginning Ceramic Sculpture
+ART	177		PO	1	Pui Shuen (Tiffany) Chow	1A6;2FA;4HSS;5HUM;ART	M 9:35;W 9:35	Rethinking Painting
+ART	179	U	HM	1	Ken Fandell	4HSA;4HSS;5HUM;ART	T 13:15;R 13:15	Projects
+ART	182		PZ	1	Sarah Gilbert	5HUM;5SRX;ART	F 13:15	Advanced Sculptural Projects & C
+ART	192		PO	1	Mercedes Teixido	4HSS;5HUM;ART	M 13:15;W 13:15	Advanced Projects in Art
+ART	193		SC	1	Kasper Kovitz	4HSS;5HUM;ART	M 10:00;W 10:00	Advanced Senior Project in Art
+ART	199		PZ	1	Tim Berg	4HSS;5HUM;ART	W 13:15	Senior Projects in Art
+ART	21		PO	1	Rebecca Lofchie	1A6;1P6;2FA;4HSS;5HUM;ART	T 13:15;R 13:15	Foundations of 2D Design
+ART	25	A	PO	1	Michael O'Malley	1A6;2FA;4HSS;5HUM;ART	M 9:35;W 9:35	Sculpture I
+ART	25	R	PO	1	Michael O'Malley	1A6;2FA;4HSS;5HUM;ART	M 13:15;W 13:15	Sculpture 1 - The Reductive
+ASAM	101		PZ	1	Erin Manalo-Pedro	5HUM;ASAM	M 11:00	Intro to Asian American Studies
+ASAM	105	B	PZ	1	Todd Honma	1A3;4HSS;5HUM;5IUL;AMST;ASAM	W 19:00	Zines in the Asian Diaspora
+ASAM	115		PO	1	Mohammad Nasir	1A3;4HSS;5HUM;ASAM	W 13:15	Theory and Methods
+ASAM	125		HM	1	Alfred Flores	1A3;2RES;4HSA;4HSS;5HUM;5IUL;5SJT;AMST;ASAM;HIST	T 14:45;R 14:45	Intro Asian Amer Hist:1850-Pres
+ASAM	127		HM	1	Alfred Flores	4HSA;4HSS;ASAM;INDG	T 13:15;R 13:15	Pop Culture & the Pacific Island
+ASAM	144		PO	1	Mohammad Nasir	1A3;4HSS;AMST;ASAM;RLST	W 19:00	Islamophobia
+ASAM	160		AA	1	Eileen Ma	1A3;2FYA;2RES;2WS;4HSS;5HUM;AGFS;AMST;ASAM;FGSS	R 19:00	Asian American Women's Experienc
+ASAM	172		PZ	1	Todd Honma	1A3;4HSS;5HUM;5SJT;5SOC;AMST;ASAM	W 14:45	Race and Visual Culture
+ASAM	175		PZ	1	Todd Honma	1A3;2RES;4HSS;5HUM;5SJT;AMST;ASAM	T 19:00	Asian Am Comics: Racial Politics
+ASAM	189	D	PZ	1	Erin Manalo-Pedro	4HSS;5IUL;5SOC;ASAM	M 9:35;W 9:35	Public Health Praxis
+ASAM	191		PO	1	Mohammad Nasir	4HSS;ASAM		Senior Thesis Asian Amer Studies
+ASAM	191		PO	2	Aimee Bahng	4HSS;ASAM		Senior Thesis Asian Amer Studies
+ASAM	191		PO	3	Sharon Goto	4HSS;ASAM		Senior Thesis Asian Amer Studies
+ASAM	191		PO	4	Olivia Lafferty	4HSS;ASAM		Senior Thesis Asian Amer Studies
+ASAM	22		PZ	1	Erin Manalo-Pedro	5SOC;5SRX;ASAM;SOC	T 14:45	Healing Justice
+ASAM	85		PZ	1	Kathleen Yep;Rachel VanSickle-Ward	1A3;2RES;4HSS;5IUL;5SOC;5SRX;AGPL;ASAM;POST;SOC	T 9:35	Health Inequities
+ASAM	86		HM	1	Staff	1A3;2RES;4HSA;4HSS;5SOC;ASAM;MS	F 13:15	Social Documentation/Asian-Amer
+ASAM	89		PZ	1	Kathleen Yep;Barbara Junisbai	4HSS;5HUM;5SJT;5SOC;5SRX;ASAM;ORST	W 9:35	Qi Gong & Embodied Learning
+ASIA	1		PO	1	Kirie Stromberg	1A3;ASIA	T 13:15	East Asian Humanities
+ASIA	191		PO	1	Tom Le	4HSS;ASIA		Senior Thesis
+ASIA	192		PO	1	Tom Le	4HSS;ASIA		Senior Essay in Asian Studies
+ASIA	87		PO	1	Kirie Stromberg	1A3;ASIA	T 9:35;R 9:35	Arts of Japan
+ASTR	122		HM	1	Ann Esin	5NAT;ASTR;PHYS	M 13:15;W 13:15	High Energy Astrophysics
+ASTR	127		PO	1	Jorge Moreno	5NAT;ASTR	M 13:15;W 13:15	Milky Way
+ASTR	2		PO	1	Elijah Quetin	1A4;2NS;5NAT;ASTR	W 19:00	Intro to Galaxies & Cosmology
+ASTR	51		PO	1	Philip Choi	1A4;2NS;5NAT;ASTR	M 13:15;W 13:15	Advanced Introductory Astronomy
+ASTR	51	L	PO	1	Philip Choi	5NAT;ASTR	M 19:00	Advanced Intr. Astronomy Lab
+ASTR	62		HM	1	Daniel Tamayo	1A4;5NAT;ASTR;PHYS	M 9:00;W 9:00;F 9:00	Introduction to Astrophysics
+BIOL	101		HM	1	John David Curlis	1A4;5NAT;BIOL	M 14:45;W 14:45	Comparative Physiology
+BIOL	108		HM	1	Jessica Guo	1A4;5NAT;BIOL;CLES;EA	M 13:15;W 13:15	Ecology & Environmental Biology
+BIOL	111		KS	1	Zachary Wilson	1A4;5NAT;BIOL;SCPB	T 11:00;R 11:00	Fundamentals of Biochemistry
+BIOL	112		PO	1	Brian Hudgens	1A4;1SIR;5NAT;BIOL;EA;STS	T 9:35;R 9:35;F 13:15	Advanced Animal Ecology w/Lab
+BIOL	116		PO	1	Frances Hanzawa	1A4;5NAT;BIOL	M 9:00;W 9:00;F 9:00;M 13:15	Ecology/Evol of Plants w/Lab
+BIOL	119		KS	1	Diane Thomson	5NAT;BIOL	W 13:15	Intro to R in Science
+BIOL	125		PO	1	Sofia Dartnell	1A4;5NAT;BIOL;EA;NEUR	R 13:15;M 10:00;W 10:00;F 10:00	Animal Behavior with Laboratory
+BIOL	131		KS	1	Scripps Staff	1A4;5NAT;BIOL	T 11:00;R 11:00	Vertebrate Physiology
+BIOL	131	L	KS	1	Marion Preest	1A4;5NAT;BIOL;NEUR;SCPB	M 11:00;W 11:00;T 13:15	Vertebrate Physiology w/Lab
+BIOL	138		KS	1	Diane Thomson	1A4;2DS;5NAT;BIOL;DSCI;EA	T 11:00;R 11:00	Applied Ecology & Conservation
+BIOL	138	L	KS	1	Diane Thomson	2DS;5NAT;BIOL;DSCI;EA	W 14:15	Appl Ecol + Conservation Lab
+BIOL	142	L	KS	1	Ashley Heers	5NAT;BIOL	T 8:10;R 8:10;W 13:15	Human Anatomy With Lab
+BIOL	143		KS	1	Patrick Ferree	1A4;5NAT;BIOL;NEUR;SCPB	T 9:35;R 9:35	Genetics
+BIOL	143		KS	2	Patrick Ferree	1A4;5NAT;BIOL;NEUR;SCPB	T 11:00;R 11:00	Genetics
+BIOL	154		HM	1	Jessica Guo	1A4;5NAT;BIOL;CLES;EA	M 9:00;W 9:00;F 9:00	Biostatistics
+BIOL	154	L	KS	1	Elise Ferree	5NAT;BIOL	M 11:00;W 11:00;R 13:15	Animal Behavior w/Lab
+BIOL	157	L	KS	1	Jennifer Armstrong	1A4;5NAT;BIOL;NEUR	M 11:00;W 11:00;T 13:15	Cell Biology
+BIOL	161		HM	1	Staff	5NAT;BIOL		Research Problems in Biology
+BIOL	164		KS	1	Larry Grill	1A4;5NAT;BIOL	M 9:35;W 9:35	Virology
+BIOL	166		KS	1	Scripps Staff	1A4;5NAT;BIOL;EA	T 9:35;R 9:35	Animal Physiological Ecology
+BIOL	168	L	KS	1	Kyle Jay;Pete Chandrangsu	1A4;5NAT;BIOL	M 9:35;W 9:35;W 13:15	Microbiology
+BIOL	170		PO	1	Daniel Martinez	1A4;5NAT;BIOL;DSCI;MOBI	T 9:35;R 9:35;T 13:15	Genomics & Transcriptomics w/Lab
+BIOL	170	L	KS	1	Kyle Jay	1A4;5NAT;BIOL;NEUR	T 11:00;R 11:00;F 13:15	Molecular Biology
+BIOL	173		PO	1	Andre Cavalcanti	1A4;5NAT;BIOL;MOBI	W 11:00;F 11:00;M 11:00	Genomics & Bioinformatics w/Lab
+BIOL	173	L	KS	1	Patrick Ferree	5NAT;BIOL	W 13:15	Molecular Biology Seminar w/Lab
+BIOL	175		KS	1	Robert Comito	1A5;2DS;2MTH;5NAT;5QUA;BIOL;DSCI;EA;NEUR;SCPB	M 9:35;W 9:35	Applied Biostatistics
+BIOL	176		KS	1	Stephanie Steele	1A4;5NAT;BIOL;EA;ENVS	M 9:35;W 9:35	Tropical Ecology
+BIOL	177		KS	1	Ethan Van Arnam	1A4;5NAT;BIOL;CHEM;NEUR	M 9:00;W 9:00;F 9:00	Biochemistry
+BIOL	177		KS	2	Mira Liu	1A4;5NAT;BIOL;CHEM;NEUR	M 10:00;W 10:00;F 10:00	Biochemistry
+BIOL	180	L	KS	1	Katie Kathrein	5NAT;BIOL	T 9:35;R 9:35;R 13:15	Immunology w/Lab
+BIOL	182		HM	1	Spencer Brucks	1A4;5NAT;BIOL	M 10:00;W 10:00;F 10:00	Biochemistry
+BIOL	184		HM	1	Spencer Brucks	5NAT;BIOL	W 13:15	Biochemistry Laboratory
+BIOL	185	H	HM	1	Richard Horak	BIOL	T 13:15;R 13:15	Microbiology
+BIOL	185	I	HM	1	John David Curlis	BIOL	F 13:15	Organismal Biology Lab
+BIOL	188	L	KS	1	Kyle Jay	1A4;2THE;5NAT;BIOL		Sr Thesis Rsrch Project in Biol
+BIOL	190		PO	1	Andre Cavalcanti	5NAT;BIOL		Biology Senior Seminar
+BIOL	190	L	KS	1	Kyle Jay	2THE;5NAT;BIOL		Sr Thes Rsrch Proj Biol-2nd Sem
+BIOL	191		HM	1	Jessica Guo	5NAT;BIOL	T 11:00	Biology Colloquium
+BIOL	191		KS	3	Christopher Dettmar	2THE;5NAT;BIOL	W 14:45	One-Semester Thesis in Biology
+BIOL	191		KS	1	Kyle Jay	2THE;5NAT;BIOL	M 13:15	One-Semester Thesis in Biology
+BIOL	191		KS	2	Xiao Zhang	2THE;5NAT;BIOL	T 13:15	One-Semester Thesis in Biology
+BIOL	191	F	PO	1	Paul Bump	BIOL		Senior Grant Proposal
+BIOL	191	F	PO	2	Andre Cavalcanti	BIOL		Senior Grant Proposal
+BIOL	191	F	PO	3	Edward Crane	BIOL		Senior Grant Proposal
+BIOL	191	F	PO	4	Sofia Dartnell	BIOL		Senior Grant Proposal
+BIOL	191	F	PO	5	Frances Hanzawa	BIOL		Senior Grant Proposal
+BIOL	191	F	PO	6	Brian Hudgens	BIOL		Senior Grant Proposal
+BIOL	191	F	PO	7	Nina Karnovsky	BIOL		Senior Grant Proposal
+BIOL	191	F	PO	8	Daniel Martinez	BIOL		Senior Grant Proposal
+BIOL	191	F	PO	9	Wallace Meyer	BIOL		Senior Grant Proposal
+BIOL	191	F	PO	10	Jonathan Moore	BIOL		Senior Grant Proposal
+BIOL	191	F	PO	11	Sara Olson	BIOL		Senior Grant Proposal
+BIOL	191	F	PO	12	Sharon Stranford	BIOL		Senior Grant Proposal
+BIOL	191	F	PO	13	Keri Wilson	BIOL		Senior Grant Proposal
+BIOL	191	H	PO	1	Paul Bump	BIOL		Senior Grant Proposal
+BIOL	191	H	PO	2	Andre Cavalcanti	BIOL		Senior Grant Proposal
+BIOL	191	H	PO	3	Edward Crane	BIOL		Senior Grant Proposal
+BIOL	191	H	PO	4	Sofia Dartnell	BIOL		Senior Grant Proposal
+BIOL	191	H	PO	5	Frances Hanzawa	BIOL		Senior Grant Proposal
+BIOL	191	H	PO	6	Brian Hudgens	BIOL		Senior Grant Proposal
+BIOL	191	H	PO	7	Nina Karnovsky	BIOL		Senior Grant Proposal
+BIOL	191	H	PO	8	Daniel Martinez	BIOL		Senior Grant Proposal
+BIOL	191	H	PO	9	Wallace Meyer	BIOL		Senior Grant Proposal
+BIOL	191	H	PO	10	Jonathan Moore	BIOL		Senior Grant Proposal
+BIOL	191	H	PO	11	Sara Olson	BIOL		Senior Grant Proposal
+BIOL	191	H	PO	12	Sharon Stranford	BIOL		Senior Grant Proposal
+BIOL	191	H	PO	13	Keri Wilson	BIOL		Senior Grant Proposal
+BIOL	193		HM	1	Stephen Adolph	BIOL		Senior Thesis Research: Biology
+BIOL	193		HM	2	Anna Ahn	BIOL		Senior Thesis Research: Biology
+BIOL	193		HM	3	Eliot Bush	BIOL		Senior Thesis Research: Biology
+BIOL	193		HM	4	Matina Donaldson-Matasci	BIOL		Senior Thesis Research: Biology
+BIOL	193		HM	5	Jessica Guo	BIOL		Senior Thesis Research: Biology
+BIOL	193		HM	6	Karl Haushalter	BIOL		Senior Thesis Research: Biology
+BIOL	193		HM	7	Jae Hur	BIOL		Senior Thesis Research: Biology
+BIOL	193		HM	8	Catherine McFadden	BIOL		Senior Thesis Research: Biology
+BIOL	193		HM	9	Danae Schulz	BIOL		Senior Thesis Research: Biology
+BIOL	193		HM	10	Dan Stoebel	BIOL		Senior Thesis Research: Biology
+BIOL	194	B	PO	1	Paul Bump	BIOL		Experimental Sen Thesis-2nd Sem.
+BIOL	194	B	PO	2	Andre Cavalcanti	BIOL		Experimental Sen Thesis-2nd Sem.
+BIOL	194	B	PO	3	Edward Crane	BIOL		Experimental Sen Thesis-2nd Sem.
+BIOL	194	B	PO	4	Sofia Dartnell	BIOL		Experimental Sen Thesis-2nd Sem.
+BIOL	194	B	PO	5	Frances Hanzawa	BIOL		Experimental Sen Thesis-2nd Sem.
+BIOL	194	B	PO	6	Brian Hudgens	BIOL		Experimental Sen Thesis-2nd Sem.
+BIOL	194	B	PO	7	Nina Karnovsky	BIOL		Experimental Sen Thesis-2nd Sem.
+BIOL	194	B	PO	8	Daniel Martinez	BIOL		Experimental Sen Thesis-2nd Sem.
+BIOL	194	B	PO	9	Wallace Meyer	BIOL		Experimental Sen Thesis-2nd Sem.
+BIOL	194	B	PO	10	Jonathan Moore	BIOL		Experimental Sen Thesis-2nd Sem.
+BIOL	194	B	PO	11	Sara Olson	BIOL		Experimental Sen Thesis-2nd Sem.
+BIOL	194	B	PO	12	Sharon Stranford	BIOL		Experimental Sen Thesis-2nd Sem.
+BIOL	194	B	PO	13	Keri Wilson	BIOL		Experimental Sen Thesis-2nd Sem.
+BIOL	195		HM	1	Staff	5NAT;BIOL		Intensive Research in Biology
+BIOL	196		KS	1	Pete Chandrangsu	3CC;5NAT;BIOL;CHEM;EA;NEUR;PHYS		Natural Science Research I
+BIOL	197		HM	1	Staff	5NAT;BIOL		Directed Reading in Biology
+BIOL	197		KS	1	Pete Chandrangsu	3CC;5NAT;BIOL;CHEM;EA;NEUR;PHYS		Natural Science Research II
+BIOL	23		HM	1	Richard Horak	4COR;5NAT;BIOL	M 13:15	Biology Laboratory
+BIOL	23		HM	2	Danae Schulz	4COR;5NAT;BIOL	T 13:15	Biology Laboratory
+BIOL	23		HM	3	Richard Horak	4COR;5NAT;BIOL	W 13:15	Biology Laboratory
+BIOL	23		HM	4	Eliot Bush	4COR;5NAT;BIOL	R 13:15	Biology Laboratory
+BIOL	23		HM	5	Danae Schulz	4COR;5NAT;BIOL	F 13:15	Biology Laboratory
+BIOL	41	C	PO	1	Registrar Staff	1A4;5NAT;BIOL;MOBI;NEUR	M 11:00;W 11:00;F 11:00;R 13:15	Intro Cell Chem & Cell Bio w/Lab
+BIOL	41	C	PO	2	Registrar Staff	1A4;5NAT;BIOL;MOBI;NEUR	T 8:10;R 8:10;W 13:15	Intro Cell Chem & Cell Bio w/Lab
+BIOL	41	C	PO	3	Registrar Staff	1A4;5NAT;BIOL;MOBI;NEUR	T 9:35;R 9:35;T 13:15	Intro Cell Chem & Cell Bio w/Lab
+BIOL	41	E	PO	1	Nina Karnovsky	1A4;1WIR;5NAT;BIOL;EA;MOBI;NEUR	M 11:00;W 11:00;F 11:00	Intro Ecol & Evolutnry Bio w/Lab
+BIOL	41	EL	PO	1	Registrar Staff	5NAT;BIOL;EA	T 13:15	Lab, Intro Ecol & Evol Biology
+BIOL	41	EL	PO	2	Registrar Staff	5NAT;BIOL;EA	W 13:15	Lab, Intro Ecol & Evol Biology
+BIOL	42	L	KS	1	Ethan Van Arnam;Mihoko Kato;Jason Tor	1A4;2NS;3SCI;5NAT;BIOL;CHEM	M 10:00;W 10:00;F 10:00;T 13:15;R 13:15	Integrated Biology & Chemistry
+BIOL	42	L	KS	2	Ethan Van Arnam;Mihoko Kato;Jason Tor	1A4;2NS;3SCI;5NAT;BIOL;CHEM	M 10:00;W 10:00;F 10:00;T 18:00;R 18:00	Integrated Biology & Chemistry
+BIOL	44	L	KS	1	Jenna Monroy	1A4;2NS;3SCI;5NAT;BIOL;ENVS;NEUR	T 9:35;R 9:35	Introductory Biology
+BIOL	44	L	KS	2	Sarah Gilman	1A4;2NS;3SCI;5NAT;BIOL;ENVS;NEUR	M 9:00;W 9:00;F 9:00	Introductory Biology
+BIOL	44	L	KS	3	Sarah Budischak	1A4;2NS;3SCI;5NAT;BIOL;ENVS;NEUR	T 9:35;R 9:35	Introductory Biology
+BIOL	44	L	KS	4	Sarah Budischak	1A4;2NS;3SCI;5NAT;BIOL;ENVS;NEUR	T 11:00;R 11:00	Introductory Biology
+BIOL	44	L	KS	5	Robert Brodman	1A4;2NS;3SCI;5NAT;BIOL;ENVS;NEUR	M 11:00;W 11:00	Introductory Biology
+BIOL	45	LX	KS	1	Scripps Staff	BIOL;KLAB	T 13:15	Introductory Biology Lab 1
+BIOL	45	LX	KS	2	Scripps Staff	BIOL;KLAB	T 13:15	Introductory Biology Lab 1
+BIOL	45	LX	KS	3	Scripps Staff	BIOL;KLAB	W 13:15	Introductory Biology Lab 1
+BIOL	45	LX	KS	4	Scripps Staff	BIOL;KLAB	W 13:15	Introductory Biology Lab 1
+BIOL	45	LX	KS	5	Scripps Staff	BIOL;KLAB	R 13:15	Introductory Biology Lab 1
+BIOL	45	LX	KS	6	Scripps Staff	BIOL;KLAB	R 13:15	Introductory Biology Lab 1
+BIOL	45	LX	KS	7	Scripps Staff	BIOL;KLAB	F 13:15	Introductory Biology Lab 1
+BIOL	46		HM	1	Eliot Bush	4COR;5NAT;BIOL	M 11:00;W 11:00	Introduction to Biology
+BIOL	46	LX	KS	1	Scripps Staff	BIOL;KLAB	M 13:30	Introductory Biology Lab 2
+BIOL	46	LX	KS	2	Scripps Staff	BIOL;KLAB	T 13:30	Introductory Biology Lab 2
+BIOL	46	LX	KS	3	Scripps Staff	BIOL;KLAB	F 13:30	Introductory Biology Lab 2
+BIOL	46	LX	KS	4	Scripps Staff	BIOL;KLAB	M 13:30	Introductory Biology Lab 2
+BIOL	46	R	HM	1	Eliot Bush	4COR;5NAT;BIOL	F 10:00	Intro to Biology Recitation
+BIOL	46	R	HM	2	Jae Hur	4COR;5NAT;BIOL	F 10:00	Intro to Biology Recitation
+BIOL	46	R	HM	3	Eliot Bush	4COR;5NAT;BIOL	F 11:00	Intro to Biology Recitation
+BIOL	46	R	HM	4	Jae Hur	4COR;5NAT;BIOL	F 11:00	Intro to Biology Recitation
+BIOL	54		HM	1	Dan Stoebel	5NAT;BIOL	T 13:15	Experimental Biology Laboratory
+BIOL	54		HM	2	Jae Hur	5NAT;BIOL	F 13:15	Experimental Biology Laboratory
+BIOL	57	L	KS	1	Robert Brodman	1A4;2NS;3SCI;5NAT;BIOL;NSCI	M 14:45;W 14:45	Concepts in Biology
+BIOL	57	LX	KS	1	Robert Brodman	5NAT;BIOL;KLAB	T 9:00	Concepts in Biology Lab
+BIOL	57	LX	KS	2	Robert Brodman	5NAT;BIOL;KLAB	F 8:00	Concepts in Biology Lab
+BIOL	7		PO	1	Wallace Meyer	1A4;2NS;5NAT;5SRX;BIOL;EA	M 9:00	Outdoor Science Education
+BIOL	7	L	PO	1	Wallace Meyer	5NAT;BIOL;EA	T 9:00	Lab, Outdoor Science Education
+BIOL	7	L	PO	2	Wallace Meyer	5NAT;BIOL;EA	W 9:00	Lab, Outdoor Science Education
+BIOL	7	L	PO	3	Wallace Meyer	5NAT;BIOL;EA	R 9:00	Lab, Outdoor Science Education
+BIOL	7	L	PO	4	Wallace Meyer	5NAT;BIOL;EA	F 9:00	Lab, Outdoor Science Education
+CASA	101		PZ	1	Faculty TBD	4HSS;5IUL;5SJT;5SOC;5SRX;AMST;CASA;CGS;EA;ONT;ORST;SOC	T 9:35;R 9:35	Critical Community Studies
+CASA	105		PZ	1	Faculty TBD	4HSS;5IUL;5SJT;5SRX;AMST;CASA;CGS;EA;ONT;ORST;SOC	T 11:00;R 11:00	Research Methods for Comm Change
+CGS	101		PZ	1	Arianna Alfaro-Porras	4HSS;5IUG;CGS	T 19:00	Health & Health Care Costa Rica
+CGS	127		PZ	1	Lako Tongun	4HSS;5IUG;5SJT;5SOC;5SRX;CGS;POST	W 14:45	Environ & Development in 3rd Wld
+CGS	151		PZ	1	Faculty TBD	4HSS;5IUG;5IUL;5SOC;CGS	T 14:45	Global Peace and Conflicts
+CGS	187		PZ	1	David Goldblatt	CGS;HIST	M 13:15;W 13:15	Hist & Globalization of Football
+CGS	190		PZ	1	Lako Tongun	4HSS;5IUG;5IUL;5SJT;5SOC;CGS	M 14:45	Senior Seminar
+CGS	50		PZ	1	Lako Tongun	4HSS;5IUG;5SJT;5SOC;CGS	M 11:00;W 11:00	Power and Social Change
+CHEM	102		PO	1	Malkiat Johal	1A4;CHEM	M 9:00;W 9:00;F 9:00	Physical Chemistry w/Lab
+CHEM	102	L	PO	1	Roberto Garza-Lopez;Malkiat Johal	CHEM	T 13:15	Laboratory, Physical Chemistry
+CHEM	102	L	PO	2	Malkiat Johal;Roberto Garza-Lopez	CHEM	R 13:15;M 13:15	Laboratory, Physical Chemistry
+CHEM	103		HM	1	Sara Murphy	1A4;5NAT;CHEM;EA	T 9:35;R 9:35	Chemical Analysis
+CHEM	103		PO	1	Charles Taylor	1A4;CHEM	T 9:35;R 9:35	Enviro Analyt Chem W/Lab
+CHEM	103	L	PO	1	Charles Taylor	CHEM	T 13:15	Lab, Enviro Analyt Chem
+CHEM	104		HM	1	Adam Johnson	1A4;5NAT;CHEM	M 9:00;W 9:00;F 9:00	Inorganic Chemistry
+CHEM	104		PO	1	Nicholas Ball	1A4;CHEM	W 11:00;F 11:00	Inorganic Chemistry w/ Lab
+CHEM	104	L	PO	1	Nicholas Ball	CHEM	W 13:15	Laboratory, Inorganic Chemistry
+CHEM	105		HM	1	Maduka Ogba	1A4;5NAT;CHEM	T 8:10;R 8:10	Organic Chemistry II
+CHEM	105		PO	1	Jane Liu	1A4;1WIR;CHEM;MOBI;NEUR	T 9:35;R 9:35	Biochemistry w/Laboratory
+CHEM	105	L	PO	1	Katy Muzikar	CHEM	T 13:15	Lab, Biochemistry
+CHEM	105	L	PO	2	Matthew Sazinsky	CHEM	W 13:15	Lab, Biochemistry
+CHEM	106		HM	1	Sandra Brown	CHEM	M 13:15	PhyChem IIA Quantum Chemistry
+CHEM	109		HM	1	Hal Van Ryswyk	5NAT;CHEM;EA	W 13:15	Chemical Analysis Laboratory
+CHEM	109		HM	2	Sara Murphy	5NAT;CHEM;EA	R 13:15	Chemical Analysis Laboratory
+CHEM	10	B	PO	2	Jess Fletcher	1A4;CHEM;MOBI;NEUR	M 10:00;W 10:00;F 10:00	General Chemistry w/Laboratory
+CHEM	10	B	PO	3	Roberto Garza-Lopez	1A4;CHEM;MOBI;NEUR	M 11:00;W 11:00;F 11:00	General Chemistry w/Laboratory
+CHEM	10	B	PO	1	Jess Fletcher	1A4;CHEM;MOBI;NEUR	M 9:00;W 9:00;F 9:00	General Chemistry w/Laboratory
+CHEM	10	BL	PO	1	Daniel Wellman	CHEM	M 13:15	Lab, General Chemistry
+CHEM	10	BL	PO	2	Daniel Wellman	CHEM	T 13:15	Lab, General Chemistry
+CHEM	10	BL	PO	4	Daniel Wellman	CHEM	R 13:15	Lab, General Chemistry
+CHEM	10	BL	PO	3	Adilene Bernal Sanchez	CHEM	W 13:15	Lab, General Chemistry
+CHEM	110		HM	1	Adam Johnson	5NAT;CHEM	F 13:15	Inorganic Chemistry Laboratory
+CHEM	111		HM	1	David Vosburg	5NAT;CHEM	M 13:15	Organic Chemistry II Laboratory
+CHEM	111		HM	2	Maduka Ogba	5NAT;CHEM	T 13:15	Organic Chemistry II Laboratory
+CHEM	112		PO	1	Daniel O'Leary	1A4;CHEM	T 8:10;R 8:10	NMR Spectroscopy
+CHEM	112		PO	2	Daniel O'Leary	1A4;CHEM	T 9:35;R 9:35	NMR Spectroscopy
+CHEM	116		HM	1	Colm Healy	CHEM;CLES;EA	W 13:15	Physical Chem IIB: Material Chem
+CHEM	116		PO	1	Adilene Bernal Sanchez	1A4;CHEM	T 14:45;R 14:45	Natural Products
+CHEM	117	L	KS	1	Taehyung Kim	1A4;5NAT;CHEM;NEUR;SCPB	M 9:00;W 9:00;F 9:00	Organic Chemistry
+CHEM	117	L	KS	2	Sierra Williams	1A4;5NAT;CHEM;NEUR;SCPB	M 10:00;W 10:00;F 10:00	Organic Chemistry
+CHEM	117	L	KS	3	Joel Mackey	1A4;5NAT;CHEM;NEUR;SCPB	M 10:00;W 10:00;F 10:00	Organic Chemistry
+CHEM	117	L	KS	4	Joel Mackey	1A4;5NAT;CHEM;NEUR;SCPB	M 11:00;W 11:00;F 11:00	Organic Chemistry
+CHEM	117	LX	KS	1	Sadie Otte	5NAT;KLAB;SCPB	W 13:15	Organic Chemistry Lab
+CHEM	117	LX	KS	2	Sadie Otte	5NAT;KLAB;SCPB	M 13:15	Organic Chemistry Lab
+CHEM	117	LX	KS	3	Sadie Otte	5NAT;KLAB;SCPB	M 13:15	Organic Chemistry Lab
+CHEM	117	LX	KS	4	Sadie Otte	5NAT;KLAB;SCPB	T 13:15	Organic Chemistry Lab
+CHEM	117	LX	KS	5	Sadie Otte	5NAT;KLAB;SCPB	T 13:15	Organic Chemistry Lab
+CHEM	117	LX	KS	6	Sadie Otte	5NAT;KLAB;SCPB	W 13:15	Organic Chemistry Lab
+CHEM	117	LX	KS	7	Sadie Otte	5NAT;KLAB;SCPB	R 13:15	Organic Chemistry Lab
+CHEM	117	LX	KS	8	Sadie Otte	5NAT;KLAB;SCPB	R 13:15	Organic Chemistry Lab
+CHEM	117	LX	KS	9	Sadie Otte	5NAT;KLAB;SCPB	F 13:15	Organic Chemistry Lab
+CHEM	121		KS	1	Bethany Caulkins	1A4;5NAT;CHEM;NEUR	T 9:35;R 9:35	Ppls Phys Chem: Thermochemistry
+CHEM	127	L	KS	1	Kathleen Purvis Roberts;Jia-Ahn Pan;Mira Liu	1A4;5NAT;CHEM	M 13:15;W 13:15;M 14:05;W 14:05	Advanced Laboratory in Chemistry
+CHEM	150		HM	1	Staff	5NAT;CHEM		Research in Chemistry
+CHEM	150		PO	1	Matthew Sazinsky	1A4;CHEM;MOBI;NEUR	M 11:00;W 11:00	Intro to Medicinal Chemistry
+CHEM	152		HM	1	Spencer Brucks	5NAT;CHEM		Senior Thesis Research:Chemistry
+CHEM	152		HM	2	Spencer Brucks	5NAT;CHEM		Senior Thesis Research:Chemistry
+CHEM	152		HM	3	Colm Healy	5NAT;CHEM		Senior Thesis Research:Chemistry
+CHEM	152		HM	4	Colm Healy	5NAT;CHEM		Senior Thesis Research:Chemistry
+CHEM	152		HM	5	Sara Murphy	5NAT;CHEM		Senior Thesis Research:Chemistry
+CHEM	152		HM	6	Sara Murphy	5NAT;CHEM		Senior Thesis Research:Chemistry
+CHEM	152		HM	7	Adam Johnson	5NAT;CHEM		Senior Thesis Research:Chemistry
+CHEM	152		HM	8	Adam Johnson	5NAT;CHEM		Senior Thesis Research:Chemistry
+CHEM	152		HM	9	Sarah Kavassalis	5NAT;CHEM		Senior Thesis Research:Chemistry
+CHEM	152		HM	10	Sarah Kavassalis	5NAT;CHEM		Senior Thesis Research:Chemistry
+CHEM	152		HM	11	Hal Van Ryswyk	5NAT;CHEM		Senior Thesis Research:Chemistry
+CHEM	152		HM	12	Hal Van Ryswyk	5NAT;CHEM		Senior Thesis Research:Chemistry
+CHEM	152		HM	13	David Vosburg	5NAT;CHEM		Senior Thesis Research:Chemistry
+CHEM	152		HM	14	David Vosburg	5NAT;CHEM		Senior Thesis Research:Chemistry
+CHEM	152		HM	15	Bilin Zhuang	5NAT;CHEM		Senior Thesis Research:Chemistry
+CHEM	152		HM	16	Bilin Zhuang	5NAT;CHEM		Senior Thesis Research:Chemistry
+CHEM	152		HM	17	Maduka Ogba	5NAT;CHEM		Senior Thesis Research:Chemistry
+CHEM	152		HM	18	David Vosburg	5NAT;CHEM		Senior Thesis Research:Chemistry
+CHEM	152		HM	19	Katherine Van Heuvelen	5NAT;CHEM		Senior Thesis Research:Chemistry
+CHEM	152		HM	20	Katherine Van Heuvelen	5NAT;CHEM		Senior Thesis Research:Chemistry
+CHEM	15	L	KS	1	Nancy Williams	1A4;2NS;5NAT;CHEM;NEUR	M 8:00;W 8:00;F 8:00	Basic Principles of Chemistry
+CHEM	15	L	KS	2	Santiago Sandi-Urena	1A4;2NS;5NAT;CHEM;NEUR	M 9:00;W 9:00;F 9:00	Basic Principles of Chemistry
+CHEM	15	L	KS	3	Amy Babbes	1A4;2NS;5NAT;CHEM;NEUR	M 10:00;W 10:00;F 10:00	Basic Principles of Chemistry
+CHEM	15	L	KS	4	Aaron Sheng	1A4;2NS;5NAT;CHEM;NEUR	M 11:00;W 11:00;F 11:00	Basic Principles of Chemistry
+CHEM	15	LX	KS	1	Christine Bohn	5NAT;CHEM;KLAB	M 13:15	Basic Principles of Chem Lab
+CHEM	15	LX	KS	2	Aaron Sheng	5NAT;CHEM;KLAB	M 18:00	Basic Principles of Chem Lab
+CHEM	15	LX	KS	3	Kathleen Purvis Roberts	5NAT;CHEM;KLAB	T 13:15	Basic Principles of Chem Lab
+CHEM	15	LX	KS	4	Santiago Sandi-Urena	5NAT;CHEM;KLAB	T 18:00	Basic Principles of Chem Lab
+CHEM	15	LX	KS	5	Amy Babbes	5NAT;CHEM;KLAB	W 13:15	Basic Principles of Chem Lab
+CHEM	15	LX	KS	6	Aaron Sheng	5NAT;CHEM;KLAB	W 18:00	Basic Principles of Chem Lab
+CHEM	15	LX	KS	7	Christine Bohn	5NAT;CHEM;KLAB	R 13:15	Basic Principles of Chem Lab
+CHEM	15	LX	KS	8	Christine Bohn	5NAT;CHEM;KLAB	F 13:15	Basic Principles of Chem Lab
+CHEM	170		HM	1	Sarah Kavassalis	5NAT;CHEM;CLES;EA	M 8:00;W 8:00;F 8:00	Chem of the Oceans & Atmosphere
+CHEM	172		KS	1	Bethany Caulkins	5NAT;CHEM	T 14:45	NMR Spectroscopy
+CHEM	177		KS	1	Ethan Van Arnam	1A4;5NAT;BIOL;CHEM;NEUR	M 9:00;W 9:00;F 9:00	Biochemistry
+CHEM	177		KS	2	Mira Liu	1A4;5NAT;BIOL;CHEM;NEUR	M 10:00;W 10:00;F 10:00	Biochemistry
+CHEM	182		HM	1	Spencer Brucks	1A4;5NAT;CHEM	M 10:00;W 10:00;F 10:00	Biochemistry
+CHEM	184		HM	1	Spencer Brucks	5NAT;CHEM	W 13:15	Biochemistry Laboratory
+CHEM	185		KS	1	Sierra Williams	CHEM	R 14:45	Imaging Tools for Biol. Sys.
+CHEM	188	L	KS	1	Kyle Jay	1A4;2THE;5NAT;CHEM		Sr Thesis Rsrch Project in Chem
+CHEM	190	L	KS	1	Kyle Jay	2THE;5NAT;CHEM		Sr Thes Rsrch Proj Chem-2nd Sem
+CHEM	191		KS	3	Christopher Dettmar	2THE;5NAT;CHEM	W 14:45	One-Semester Thesis in Chemistry
+CHEM	191		KS	1	Kyle Jay	2THE;5NAT;CHEM	M 13:15	One-Semester Thesis in Chemistry
+CHEM	191		KS	2	Xiao Zhang	2THE;5NAT;CHEM	T 13:15	One-Semester Thesis in Chemistry
+CHEM	191		PO	1	Katy Muzikar	1SIR;5NAT;CHEM		Senior Literature Thesis
+CHEM	194		PO	1	Katy Muzikar	1SIR;5NAT;CHEM		Senior Experimental Thesis
+CHEM	196		KS	1	Joel Mackey	3CC;5NAT;BIOL;CHEM;EA;NEUR;PHYS		Natural Science Research I
+CHEM	197		KS	1	Joel Mackey	3CC;5NAT;BIOL;CHEM;EA;NEUR;PHYS		Natural Science Research II
+CHEM	199		HM	1	Maduka Ogba	5NAT;CHEM	T 11:00	Chemistry Seminar
+CHEM	20	B	PO	1	Jane Liu	1A4;CHEM	T 8:10;R 8:10	Discovering Chemistry w/ Lab
+CHEM	20	BL	PO	1	Katy Muzikar	CHEM	R 13:15	Lab, Discovering Chemistry
+CHEM	20	BL	PO	2	Thomas Vasquez;Daniel O'Leary	CHEM	F 13:15	Lab, Discovering Chemistry
+CHEM	24		HM	1	Staff	4COR;5NAT;CHEM	M 13:15	Chemistry Laboratory
+CHEM	24		HM	2	Staff	4COR;5NAT;CHEM	T 13:15	Chemistry Laboratory
+CHEM	24		HM	3	Staff	4COR;5NAT;CHEM	W 13:15	Chemistry Laboratory
+CHEM	24		HM	4	Staff	4COR;5NAT;CHEM	R 13:15	Chemistry Laboratory
+CHEM	24		HM	5	Staff	4COR;5NAT;CHEM	F 13:15	Chemistry Laboratory
+CHEM	29	L	KS	1	Christopher Dettmar	1A4;2NS;3SCI;5NAT;CHEM	T 9:35;R 9:35;F 13:15	Accelerated General Chemistry
+CHEM	42		HM	1	Colm Healy;Sandra Brown	4COR;5NAT;CHEM	M 11:00;W 11:00	Chemistry in the Modern World
+CHEM	42	R	HM	1	Sandra Brown	4COR;CHEM	F 10:00	Chem in Modern World Recitation
+CHEM	42	R	HM	2	Colm Healy	4COR;CHEM	F 10:00	Chem in Modern World Recitation
+CHEM	42	R	HM	3	Sandra Brown	4COR;CHEM	F 11:00	Chem in Modern World Recitation
+CHEM	42	R	HM	4	Colm Healy	4COR;CHEM	F 11:00	Chem in Modern World Recitation
+CHEM	48		HM	1	Bilin Zhuang	CHEM	M 14:45;W 14:45	Computations in Chemistry
+CHIN	11		PO	1	Adan Gallardo	3CC;4HSS;5HUM;ALAN;ASIA;CHIN	M 16:15;W 16:15	Chinese Conversation, Intermed
+CHIN	111	B	PO	1	Shuyi Wang	1A1;1FL;4HSS;5HUM;ALAN;ASIA;CHIN	M 11:00;W 11:00;F 11:00	Advanced Chinese
+CHIN	122		PO	1	Feng Xiao	1A1;1FL;1SIR;4HSS;5HUM;ALAN;CHIN	M 13:15;W 13:15	Chinese in the Working World
+CHIN	124		PO	1	Jun Lang	1A1;4HSS;5HUM;CHIN	T 13:15;R 13:15	Cultural Landscapes of China
+CHIN	129		PO	1	Yanshuo Zhang	1FL;4HSS;5HUM;ALAN;CHIN	M 14:45;W 14:45	International Interethnic China
+CHIN	13		PO	1	Adan Gallardo	3CC;4HSS;5HUM;ALAN;ASIA;CHIN	T 16:15;R 16:15	Chinese Conversation, Advanced
+CHIN	135		PO	1	Feng Xiao	1A1;CHIN;CHNT	M 11:00;W 11:00	Chin Gam Cul & Digit Trans
+CHIN	1	B	PO	1	Shuyi Wang	4HSS;5HUM;ALAN;ASIA;CHIN	T 8:10;R 8:10;M 10:00;W 10:00;F 10:00	Elementary Chinese
+CHIN	1	B	PO	2	Eileen Cheng	4HSS;5HUM;ALAN;ASIA;CHIN	T 9:35;R 9:35;M 11:00;W 11:00;F 11:00	Elementary Chinese
+CHIN	51	B	PO	1	Kun Nie	1FL;2FL;4HSS;5HUM;ALAN;ASIA;CHIN	M 9:00;W 9:00;T 8:10;R 8:10	Intermediate Chinese
+CHIN	51	H	PO	1	Kun Nie	1FL;2FL;4HSS;5HUM;ALAN;ASIA;CHIN	M 10:00;W 10:00;T 9:35;R 9:35	Intermed Chinese for Bilinguals
+CHIN	55		PO	1	Jun Lang	1SIR;4HSS;5HUM;ASIA;CHIN	M 11:00;W 11:00;F 11:00	Social Issues in China Today
+CHLT	158		CH	1	Debbie Duarte	4HSS;5HUM;5IUG;5IUL;5SJT;CHLT;CHST	T 11:00;R 11:00	Decolonial Borderlands Ecocritic
+CHLT	65		CH	1	Debbie Duarte;Tahereh Aghdasifar	5HUM;5IUG;5IUL;5SJT;CHLT;CHST;GFS;GWFS;HUM	R 13:15	Queer Art, Literature and Visual
+CHLT	70		CH	1	Faculty TBD	4HSS;5HUM;5IUL;CHLT	M 19:00	Central American Cinema
+CHLT	80		PZ	1	Faculty TBD	4HSS;5HUM;5IUL;CHLT	M 14:45	Mapping Latinx Identies
+CHNT	167		PO	1	Eileen Cheng	1A1;1P1;2LT;4HSS;5HUM;ALNT;ASIA;CHIN;CHNT;CLIT;FLNT	W 13:15	City in Chinese Lit and Film
+CHNT	178		PO	1	Yanshuo Zhang	2LT;4HSS;5HUM;ALNT;CHIN;CHNT;GWS	M 11:00;W 11:00	Beauty in Asian Arts and Lit
+CHST	120		CH	1	Gilda Ochoa	1A3;2RES;4HSS;5HUM;CHST;LAST	T 13:15;R 13:15	Fronteras/Borders: Methods&Res
+CHST	125		CH	1	Andrew Hernandez	1A3;1ADR;4HSS;5HUM;CHST;HIST	T 13:15	Latinxs in the 20th Century
+CHST	130		CH	1	Gilda Ochoa	1A3;1ADR;1SIR;2WS;4HSS;AMST;CHST;GWS	T 14:45;R 14:45	Voices & Stories CL Communities
+CHST	142		CH	1	Arely Zimmerman	1A3;1ADR;4HSS;CHST	T 13:15;R 13:15	Central American Migration
+CHST	15		CH	1	Arely Zimmerman	1A3;2RES;4HSS;AMST;CHST	T 14:45;R 14:45	Intro Chicana/o Latina/o Studies
+CHST	191		CH	1	Rita Alcala	2THE;4HSS;5SOC;CHST		Senior Thesis in Chicano Studies
+CHST	191		CH	2	Martha Gonzalez	2THE;4HSS;5SOC;CHST		Senior Thesis in Chicano Studies
+CHST	191		CH	3	Gilda Ochoa	2THE;4HSS;5SOC;CHST		Senior Thesis in Chicano Studies
+CHST	191		CH	4	Suyapa Portillo Villeda	2THE;4HSS;5SOC;CHST		Senior Thesis in Chicano Studies
+CHST	191		CH	5	Tomas Summers Sandoval	2THE;4HSS;5SOC;CHST		Senior Thesis in Chicano Studies
+CHST	191		CH	6	Arely Zimmerman	2THE;4HSS;5SOC;CHST		Senior Thesis in Chicano Studies
+CHST	192		CH	1	Rita Alcala	4HSS;CHST		Senior Project
+CHST	192		CH	2	Martha Gonzalez	4HSS;CHST		Senior Project
+CHST	192		CH	3	Gilda Ochoa	4HSS;CHST		Senior Project
+CHST	192		CH	4	Suyapa Portillo Villeda	4HSS;CHST		Senior Project
+CHST	192		CH	5	Tomas Summers Sandoval	4HSS;CHST		Senior Project
+CHST	192		CH	6	Arely Zimmerman	4HSS;CHST		Senior Project
+CHST	66		CH	1	Martha Gonzalez	1A3;2FA;2RES;2WS;4HSS;5HUM;AGFS;AMST;CHST;LAST;MUS	M 14:45;W 14:45	Fandango as a De-Colonial Tool
+CHST	67		CH	1	Omar Ramirez	1A3;2RES;4HSS;5HUM;AMST;CHST	T 16:15;R 16:15	Contemp Chicanx Art/Antecedents
+CHST	77		CH	1	Martha Gonzalez	1A3;2RES;2WS;4HSS;5HUM;AGFS;AMST;CHST;FGSS;GWFS;GWS;LAST	M 9:35;W 9:35	Chicana-Latina,Gndr,Pop Culture
+CLAS	1		PO	1	Alexis Whalen-Muse	1A1;1WIR;2LT;4HSS;5HUM;CLAS	T 13:15;R 13:15	Greek and Roman Classics
+CLAS	106		PO	1	Benjamin Keim	1A1;2LT;4HSS;5HUM;CLAS;HIST	M 14:45;W 14:45	Ancient Greek Leadership
+CLAS	116	A	PO	1	Jody Valentine	1A1;1SIR;2FYA;2LT;4HSS;5HUM;CLAS	T 13:15	Out of The Cave
+CLAS	117		PO	1	Jody Valentine	1A1;1SIR;2LT;4HSS;5HUM;ANTH;CLAS	R 13:15	Archaeology and Society
+CLAS	118		PO	1	Emmanouela Schoinoplokaki	1A1;CLAS	W 13:15	Ancient Race and Ethnicity
+CLAS	142		SC	1	Ryan Milov-Cordoba	2LT;4HSS;CLAS;MENA;RLST	W 14:45	Imagine Aristotle in Arabic
+CLAS	150	BE	PZ	1	Michelle Berenfeld	1A1;2LT;4HSS;5HUM;5IUG;ANTH;ARHI;CLAS	T 11:00;R 11:00	The Roman Empire in the East
+CLAS	191		PO	1	Benjamin Keim	4HSS;5HUM;CLAS		Senior Thesis in Classics
+CLAS	191		SC	1	Scripps Staff	2THE;4HSS;5HUM;CLAS		Sr Thesis: Ancient St/Classics
+CLAS	192		PO	1	Benjamin Keim	4HSS;5HUM;CLAS		Senior Project
+CLAS	20		PZ	1	Michelle Berenfeld	1A1;2LT;4HSS;5HUM;5IUG;5SJT;5SOC;ANTH;CLAS	T 14:45;R 14:45	Fantastic Archaeology
+CLAS	64		PO	1	Emmanouela Schoinoplokaki	1A1;1P10;2LT;4HSS;5HUM;CLAS;PHIL	T 13:15;R 13:15	Gods,Humans,Justice Ancient Grc
+CLAS	88		PZ	1	Eduard Fanthome	2LT;4HSS;5HUM;5IUG;5IUL;5SJT;5SOC;ANTH;CLAS	M 13:15;W 13:15	Ancient(ish) Urbanisms
+CLES	120		HM	1	Lynn Kirabo	CLES;EA	M 13:15;W 13:15	Games for ClimateChange Literacy
+CLES	121		HM	1	Lynn Kirabo	CLES;CSCI;EA	T 13:15;R 13:15	Climate Justice: Disabled Lens
+CLES	122		HM	1	Lynn Kirabo	CLES;CSCI;EA	T 13:15;R 13:15	Prototyping Climate Tech Futures
+CLES	140		HM	1	Austin Brown	CLES;EA	M 16:15;W 16:15	Transportation Tech & Clim Polic
+CLES	197		HM	1	Staff	CLES;EA		IndepStudy:ClimateEnvironScience
+CLES	49	C	HM	1	Tom Donnelly	CLES	T 11:00	Climate for Global Citizenship
+COGS	11		PZ	1	Faculty TBD	5HUM;5SOC;COGS;LGCS;PSYC	M 13:15;W 13:15	Intro to Cognitive Science
+COGS	120		PZ	1	Faculty TBD	5HUM;5SOC;COGS;LGCS;NEUR;PHIL;PSYC	M 11:00;W 11:00	Consciousness
+CORE	10	B	SC	20	Rivka Weinberg	2COR	M 14:45	Histories of the Present
+CORE	10	B	SC	21	Patricia Yu	2COR	M 11:00;W 11:00	Histories of the Present
+CORE	10	B	SC	1	Yuval Avnur	2COR	R 14:45	Histories of the Present
+CORE	10	B	SC	3	Pamela Bromley	2COR	M 13:15;W 13:15	Histories of the Present
+CORE	10	B	SC	4	Lahnna Catalino	2COR	T 14:45;R 14:45	Histories of the Present
+CORE	10	B	SC	5	Michelle Decker	2COR	T 14:45;R 14:45	Histories of the Present
+CORE	10	B	SC	6	Christina Edholm	2COR	T 14:45;R 14:45	Histories of the Present
+CORE	10	B	SC	7	Julin Everett	2COR	T 11:00;R 11:00	Histories of the Present
+CORE	10	B	SC	8	Martin Glazier	2COR	T 11:00;R 11:00	Histories of the Present
+CORE	10	B	SC	9	Ken Gonzales-Day	2COR	M 13:15;W 13:15	Histories of the Present
+CORE	10	B	SC	10	Abdiel Jacobsen	2COR	W 13:00	Histories of the Present
+CORE	10	B	SC	11	Suzanne Keen	2COR	T 11:00;R 11:00	Histories of the Present
+CORE	10	B	SC	12	Russell Knight	2COR	M 14:45;W 14:45	Histories of the Present
+CORE	10	B	SC	13	Aaron Matz	2COR	T 11:00;R 11:00	Histories of the Present
+CORE	10	B	SC	14	Adam Novy	2COR	M 9:35;W 9:35	Histories of the Present
+CORE	10	B	SC	15	SeoYoung Park	2COR	T 14:45	Histories of the Present
+CORE	10	B	SC	16	Carmen Sanjuan	2COR	M 13:15;W 13:15	Histories of the Present
+CORE	10	B	SC	17	Maryan Soliman	2COR	T 13:15;R 13:15	Histories of the Present
+CORE	10	B	SC	18	Kevin Vennemann	2COR	T 13:15;R 13:15	Histories of the Present
+CORE	10	B	SC	19	Carlin Wing	2COR	M 16:15;W 16:15	Histories of the Present
+CORE	99		HM	1	Jessica Geiger;Erika Dyson;Vivien Hamilton;Sarah Kavassalis;Sophia Bahena;Ben Wiedermann;Lily Chen	4COR	M 11:00	STEM & Social Impact
+CORE	99	R	HM	1	Vivien Hamilton	4COR	W 11:00	STEM & Social Impact Recitation
+CORE	99	R	HM	2	Sarah Kavassalis	4COR	W 11:00	STEM & Social Impact Recitation
+CORE	99	R	HM	3	Jessica Geiger	4COR	W 11:00	STEM & Social Impact Recitation
+CORE	99	R	HM	4	Ben Wiedermann	4COR	W 11:00	STEM & Social Impact Recitation
+CORE	99	R	HM	5	Lily Chen	4COR	W 11:00	STEM & Social Impact Recitation
+CORE	99	R	HM	6	Sophia Bahena	4COR	W 11:00	STEM & Social Impact Recitation
+CORE	99	R	HM	7	Erika Dyson	4COR	F 11:00	STEM & Social Impact Recitation
+CORE	99	R	HM	8	Vivien Hamilton	4COR	F 11:00	STEM & Social Impact Recitation
+CORE	99	R	HM	9	Sarah Kavassalis	4COR	F 11:00	STEM & Social Impact Recitation
+CORE	99	R	HM	10	Jessica Geiger	4COR	F 11:00	STEM & Social Impact Recitation
+CORE	99	R	HM	11	Ben Wiedermann	4COR	F 11:00	STEM & Social Impact Recitation
+CORE	99	R	HM	12	Lily Chen	4COR	F 11:00	STEM & Social Impact Recitation
+CORE	99	R	HM	13	Sophia Bahena	4COR	F 11:00	STEM & Social Impact Recitation
+CSCI	101		PO	1	Michael Zlatin	1A5;CSCI	M 13:15;W 13:15	Intro to Languages and Theory
+CSCI	105		HM	1	Melissa O'Neill	1A5;CSCI	M 13:15;W 13:15	Computer Systems
+CSCI	105		PO	1	Eleanor Birrell	1A5;CSCI	M 14:45;W 14:45	Computer Systems
+CSCI	105	L	PO	1	Eleanor Birrell	CSCI	T 14:45	Computer Systems, Lab
+CSCI	123		HM	1	Xanda Schofield	CSCI	T 13:15;R 13:15	Comput Practices/Projects/People
+CSCI	126		HM	1	Lynn Kirabo		M 13:15;W 13:15	Games for ClimateChange Literacy
+CSCI	126		PO	1	Joseph Osborn	1A5;CSCI	T 13:15;R 13:15	Programming Interactivity
+CSCI	131		HM	1	Lucas Bang	1A5;CSCI	M 9:35;W 9:35	Programming Languages
+CSCI	140		HM	1	Tim Randolph	1A5;CSCI	M 9:35;W 9:35	Algorithms
+CSCI	140		PO	1	Tzu-Yi Chen	1A5;CSCI	M 11:00;W 11:00	Algorithms
+CSCI	143		CM	1	Michael Izbicki	1A5;CSCI;DSCI	T 13:15;R 13:15;F 13:15	Big Data
+CSCI	145		HM	1	Tim Randolph	CSCI	M 11:00;W 11:00	Advanced Topics in Algorithms
+CSCI	154		HM	1	Erin Talvitie	CSCI	T 13:15;R 13:15	Reinforcement Learning
+CSCI	159		PO	1	David Kauchak	1A5;CSCI	T 9:35;R 9:35	Natural Language Processing
+CSCI	181	AG	PO	1	Michael Zlatin	1A5;CSCI	M 11:00;W 11:00	Algorithmic Game Theory
+CSCI	181	AL	HM	1	Julie Medero	CSCI	W 9:35	Making Computer Science
+CSCI	181	AR	HM	1	Melissa O'Neill	CSCI	T 14:45;R 14:45	Retrocomputing and Emulation
+CSCI	181	AT	HM	1	Vidushi Ojha	CSCI	T 14:45;R 14:45	Computing Education Research
+CSCI	181	AV	HM	1	Arthi Padmanabhan	CLES;CSCI;EA	M 13:15	Green Computing
+CSCI	181	AW	HM	1	Lucas Bang;Brian Keeley	CSCI	W 14:45	Design,Computing,HumanExperience
+CSCI	181	DV	PO	1	Andrew Wilson	1A5;CSCI	M 13:15;W 13:15	Advanced Data Visualization
+CSCI	181	W	PO	1	Eleanor Birrell	1A5;CSCI	M 13:15;W 13:15	Usable Security and Privacy
+CSCI	184		HM	1	Chris Stone;Staff	1A5;CSCI	T 11:00;T 8:10;R 8:10	Computer Science Clinic II
+CSCI	186		HM	1	Staff	CSCI		Comp Sci Research/Indep Study
+CSCI	188		PO	1	Joseph Osborn;Eleanor Birrell	CSCI		Computer Science Colloquium
+CSCI	190		PO	1	Eleanor Birrell	1SIR;CSCI		Computer Science Senior Seminar
+CSCI	190		PO	2	Joseph Osborn	1SIR;CSCI		Computer Science Senior Seminar
+CSCI	191		PO	1	Michael Zlatin	CSCI		Sr Research/Thesis Computer Sci
+CSCI	191		PO	2	Samuel Thomas	CSCI		Sr Research/Thesis Computer Sci
+CSCI	195		HM	1	Xanda Schofield	CSCI	F 11:00	Computer Science Colloquium
+CSCI	36		CM	1	Sarah Cannon	1A5;2DS;3MAT;CSCI;DSCI	M 14:45;W 14:45	Foundations of Data Science
+CSCI	36	D	PZ	1	David Bachman	CSCI;DSCI	M 11:00;W 11:00	Foundations of Data Sci with AI
+CSCI	40		CM	1	Raylen Witter	1A5;2DS;3MAT;CSCI;DSCI	M 13:15;W 13:15	Introduction to Computing
+CSCI	46		CM	1	Michael Izbicki	1A5;CSCI;DSCI	T 9:35;R 9:35	Data Structures
+CSCI	46	L	CM	1	Michael Izbicki	CSCI;DSCI	F 9:35	Data Structures Lab
+CSCI	49	G	HM	1	Zach Dodds	CSCI	W 19:00	Agents, Software, Collaboration
+CSCI	5		HM	2	George Montañez	1A5;2DS;4COR;CSCI;DSCI;LGCS	T 13:15;R 13:15	Introduction to Computer Science
+CSCI	5		HM	1	George Montañez	1A5;2DS;4COR;CSCI;DSCI;LGCS	T 9:35;R 9:35	Introduction to Computer Science
+CSCI	50		PO	1	David Kauchak	CSCI;LGCS	T 13:15;R 13:15	Fundamentals of Programming
+CSCI	50		PO	2	David Kauchak	CSCI;LGCS	T 14:45;R 14:45	Fundamentals of Programming
+CSCI	51		PO	1	Tzu-Yi Chen;Alexandra Papoutsaki	1A5;2DS;CSCI;LGCS	T 9:35;R 9:35	Introduction to Computer Science
+CSCI	51	L	PO	1	Tzu-Yi Chen;Alexandra Papoutsaki	CSCI	W 13:15	Lab, Intro to Computer Science
+CSCI	51	L	PO	2	Tzu-Yi Chen;Alexandra Papoutsaki	CSCI	W 14:45	Lab, Intro to Computer Science
+CSCI	54		PO	1	Joseph Osborn	1A5;CSCI	T 9:35;R 9:35	Math Foundations of CS
+CSCI	5	L	HM	1	George Montañez	4COR;CSCI	F 13:15	Intro to Computer Science Lab
+CSCI	5	L	HM	2	George Montañez	4COR;CSCI		Intro to Computer Science Lab
+CSCI	60		HM	1	Calden Wloka;Arthi Padmanabhan	1A5;CSCI	T 13:15;R 13:15	Principles of Computer Science
+CSCI	60		HM	2	Calden Wloka;Arthi Padmanabhan	1A5;CSCI	T 14:45;R 14:45	Principles of Computer Science
+CSCI	62		PO	1	Samuel Thomas	1A5;CSCI	T 13:15;R 13:15	Data Structures Adv Programming
+CSCI	62	L	PO	1	Samuel Thomas	CSCI	W 13:15	Data Structures/Adv Program Lab
+CSCI	62	L	PO	2	Samuel Thomas	CSCI	W 14:45	Data Structures/Adv Program Lab
+CSCI	70		HM	1	Jonathan Chang;Erin Talvitie	1A5;CSCI	M 9:35;W 9:35	Data Structures/Prgm Development
+CSCI	70		HM	2	Jonathan Chang;Erin Talvitie	1A5;CSCI	M 13:15;W 13:15	Data Structures/Prgm Development
+CSCI	81		HM	1	Vidushi Ojha	1A5;CSCI	T 13:15;R 13:15	Computability and Logic
+CSMT	184		HM	1	Staff;Jon Jacobsen;Chris Stone	1A5;CSCI;CSMT;MATH	T 8:10;R 8:10;T 11:00	Computer Science&Math Clinic II
+DANC	10		PO	1	John Pennington	1A6;1PE;2FA;2FYA;4HSS;5HUM;DANC	M 11:00;W 11:00	Beginning Modern Dance
+DANC	10		PO	2	John Pennington	1A6;1PE;2FA;2FYA;4HSS;5HUM;DANC	M 13:15;W 13:15	Beginning Modern Dance
+DANC	100	A	SC	1	Abdiel Jacobsen	1A6;1PE;2FA;2FYA;4HSS;5HUM;DANC	T 11:00;R 11:00	Modern Dance II
+DANC	100	B	SC	1	Abdiel Jacobsen	2FYA;3CC;4HSS;5HUM;DANC	T 11:00;R 11:00	Modern Dance II
+DANC	111	B	SC	1	Kevin Williamson	2FYA;3CC;4HSS;5HUM;DANC	M 11:00;W 11:00	Adv Contemp Dance Practice
+DANC	114	A	SC	1	Kevin Williamson	1A6;1PE;2FA;2FYA;4HSS;5HUM;DANC	M 9:00;W 9:00	Yoga: Evolving Practices
+DANC	114	B	SC	1	Kevin Williamson	2FYA;3CC;4HSS;5HUM;DANC	M 9:00;W 9:00	Yoga: Evolving Practices
+DANC	119		PO	1	Registrar Staff	1A6;4HSS;5HUM;DANC	M 16:45;W 16:45	Adv. Mod. Dance Tech and Theory
+DANC	12		PO	1	Victoria Koenig	1A6;1PE;3CC;4HSS;5HUM;DANC	M 11:00;W 11:00	Beginning Ballet I
+DANC	120		PO	1	Registrar Staff	1A6;1PE;3CC;4HSS;5HUM;DANC	M 16:45;W 16:45	Modern Technique III
+DANC	120	P	PO	1	Registrar Staff	1A6;1PE;4HSS;5HUM;DANC;PE	M 16:45;W 16:45	Modern Technique III
+DANC	122		PO	1	Registrar Staff	1A6;1PE;3CC;4HSS;5HUM;DANC	M 16:45;W 16:45	Modern Technique IV
+DANC	122	P	PO	1	Registrar Staff	1A6;1PE;4HSS;5HUM;DANC;PE	M 16:45;W 16:45	Modern Technique IV
+DANC	123		PO	1	Victoria Koenig	1A6;1PE;2FA;4HSS;5HUM;DANC	T 16:45;R 16:45	Adv Ballet Technique & Theory
+DANC	124		PO	1	Victoria Koenig	1A6;1PE;3CC;4HSS;5HUM;DANC	T 16:45;R 16:45	Advanced Ballet Technique
+DANC	124	P	PO	1	Victoria Koenig	1A6;1PE;4HSS;5HUM;DANC;PE	T 16:45;R 16:45	Advanced Ballet Technique
+DANC	12	P	PO	1	Victoria Koenig	1A6;1PE;4HSS;5HUM;DANC;PE	M 11:00;W 11:00	Beginning Ballet I
+DANC	136	B	SC	1	Phylise Smith	2FYA;3CC;4HSS;5HUM;DANC	M 18:30;W 18:30	West African Dance II
+DANC	137		PO	1	Dasha Chapman	1A1;4HSS;DANC;FGSS;GWFS;GWS	T 9:35;R 9:35	Performing Art: Sexuality/Gender
+DANC	137		SC	1	Scripps Staff	1A6;2FA;2RES;4HSS;5HUM;DANC;SPAN	F 11:00	Latin American Dance Practices
+DANC	138		PO	1	Dasha Chapman	1A1;1WIR;2FA;2WS;4HSS;5HUM;AGFS;DANC;GWFS;GWS	T 13:15;R 13:15	Concert Dance in the Global Age
+DANC	140		PO	1	Danae McWatt	1A6;1PE;2FA;4HSS;5HUM;DANC	M 16:45;W 16:45	Beg Creative Movmnt Exploration
+DANC	150	A	PO	1	Dasha Chapman	1A6;1P6;1PE;4HSS;5HUM;DANC	W 19:00	Cultural Styles
+DANC	150	C	PO	1	Nanik Wenten	1A6;1P6;1PE;3CC;4HSS;5HUM;ASIA;DANC	M 18:40	Music & Dance of Bali
+DANC	151		PO	1	Abagail Fritz	1A6;1PE;3CC;4HSS;5HUM;DANC	F 13:15	African Aesthetics
+DANC	151	P	PO	1	Abagail Fritz	1A6;1PE;4HSS;5HUM;DANC;PE	F 13:15	African Aesthetics
+DANC	152		PO	1	Brandon Aiken	1A6;1PE;3CC;4HSS;5HUM;DANC	M 13:15;W 13:15	Hip-Hop Dance
+DANC	152	IO	SC	1	Suchi Branfman	1A6;2FA;4HSS;5HUM;DANC;INSO	M 17:00	Choreographing Our Stories
+DANC	152	P	PO	1	Brandon Aiken	1A6;1PE;4HSS;5HUM;DANC;PE	M 13:15;W 13:15	Hip-Hop Dance
+DANC	162	A	SC	1	Kevin Williamson	1A6;1PE;2FYA;4HSS;5HUM;DANC		Repertory
+DANC	162	B	SC	1	Kevin Williamson	1A6;2FYA;3CC;4HSS;5HUM;DANC		Repertory
+DANC	162	B	SC	2	Phylise Smith	1A6;2FYA;3CC;4HSS;5HUM;DANC	W 20:30	Repertory
+DANC	166		PO	1	Diana Cummins	1A6;1PE;3CC;4HSS;5HUM;DANC	T 15:00;R 15:00	Somatic Movement Techniques
+DANC	166	P	PO	1	Diana Cummins	1A6;1PE;4HSS;5HUM;DANC;PE	T 15:00;R 15:00	Somatic Movement Techniques
+DANC	172		PO	1	Jennifer Schulz	1A6;3CC;4HSS;5HUM;DANC		Alexander Technique - Individual
+DANC	172		PO	2	Jennifer Schulz	1A6;3CC;4HSS;5HUM;DANC		Alexander Technique - Individual
+DANC	173		PO	1	Jennifer Schulz	1A6;3CC;4HSS;5HUM;DANC;THEA		Alexander Technique - Individual
+DANC	173		PO	2	Jennifer Schulz	1A6;3CC;4HSS;5HUM;DANC;THEA		Alexander Technique - Individual
+DANC	174		PO	1	Jennifer Schulz	1A6;1PE;3CC;4HSS;5HUM;DANC	T 16:45;R 16:45	Alexander Technique - Group
+DANC	175		PO	1	Jennifer Schulz	1A6;1PE;2FA;4HSS;5HUM;DANC;THEA	T 16:45;R 16:45	Alexander Technique - Group
+DANC	176		PO	1	Jennifer Schulz	1A6;1PE;3CC;4HSS;5HUM;DANC;THEA	T 16:45;R 16:45	Alexander Technique - Group
+DANC	177		PO	1	Jennifer Schulz	1A6;1SIR;4HSS;5HUM;DANC	M 15:00;W 15:00	Presentation Performance Lab
+DANC	180		PO	1	John Pennington	1A6;1PE;4HSS;5HUM;DANC		Dance Repertory
+DANC	180		SC	1	Scripps Staff	1A6;1PE;2FA;2FYA;3CC;4HSS;5HUM;DANC	T 13:00;R 13:00	Selected Topic in Dance (Studio)
+DANC	180	P	PO	1	John Pennington	1A6;1PE;4HSS;5HUM;DANC;PE		Dance Repertory
+DANC	181		PO	1	John Pennington	1A6;1PE;3CC;4HSS;5HUM;DANC		Dance Repertory
+DANC	181	P	PO	1	John Pennington	1A6;1PE;4HSS;5HUM;DANC;PE		Dance Repertory
+DANC	182		PO	1	John Pennington	1A6;4HSS;5HUM;DANC		Dance Production Practicum
+DANC	191		SC	1	Abdiel Jacobsen	2THE;4HSS;DANC		Senior Thesis in Dance
+DANC	191		SC	2	Kevin Williamson	2THE;4HSS;DANC		Senior Thesis in Dance
+DANC	192		PO	1	John Pennington	4HSS;DANC		Senior Project
+DANC	193		SC	1	Kevin Williamson	2FYA;4HSS;DANC		Production Experience
+DANC	50		PO	1	Danae McWatt	1A6;1PE;3CC;4HSS;5HUM;DANC	M 15:00;W 15:00	Intermediate Modern Dance
+DANC	50	P	PO	1	Danae McWatt	1A6;1PE;4HSS;5HUM;DANC;PE	M 15:00;W 15:00	Intermediate Modern Dance
+DANC	51		PO	1	Victoria Koenig	1A6;1PE;3CC;4HSS;5HUM;DANC	T 15:00;R 15:00	Intermediate Ballet Technique
+DANC	51	P	PO	1	Victoria Koenig	1A6;1PE;4HSS;5HUM;DANC;PE	T 15:00;R 15:00	Intermediate Ballet Technique
+DS	180		CM	1	Jeho Park	DSCI;ID	T 16:15;R 16:15	Adv Projects in Data Science
+DS	183		SC	1	Michael Spezio	2DS;DSCI	T 8:10;R 8:10	AI/DS Ethics & Justice
+DS	2	R	PO	1	Johanna Hardin	1A5;2DS;DSCI;ID	M 13:15;W 13:15	Foundations of Data Science, R
+DS	2	R	SC	1	Scripps Staff	1A5;2DS;DSCI;EA	T 13:15;R 13:15	Intro to Data Science with R
+EA	10		PO	1	Joanna Dyl	1A2;1ADR;4HSS;5HUM;EA	T 13:15;R 13:15	Intro to Environmental Analysis
+EA	10		PO	2	Gary Qin	1A2;1ADR;4HSS;5HUM;EA	T 9:35;R 9:35	Intro to Environmental Analysis
+EA	10		PZ	1	Chun-yu Wang	1A2;4HSS;5HUM;5SJT;5SOC;EA;GLAS;STS	T 9:35;R 9:35	Intro to Environmental Analysis
+EA	10		PZ	2	Chun-yu Wang	1A2;4HSS;5HUM;5SJT;5SOC;EA;GLAS;STS	T 11:00;R 11:00	Intro to Environmental Analysis
+EA	10		SC	1	Victor Polanco	1A2;2FYA;4HSS;5HUM;5SOC;EA	T 13:15;R 13:15	Intro to Environmental Analysis
+EA	102		SC	1	Scripps Staff	EA	T 16:15;R 16:15	Environmental Demography
+EA	104		KS	1	Scripps Staff	1A2;5NAT;EA	M 11:00;W 11:00	Oceanography
+EA	107		KS	1	Scripps Staff	2FYA;5NAT;EA	M 10:00;W 10:00;F 10:00	Glaciology
+EA	107	L	KS	1	Scripps Staff	5NAT;EA	M 10:00;W 10:00;F 10:00;T 13:15	Glaciology with Lab
+EA	112		PZ	1	Kevin Grell	1A2;4HSS;5SOC;EA	M 11:00;W 11:00	Intro to Environmental Economics
+EA	134		PZ	1	Lance Neckar	1A2;4HSS;5HUM;EA	W 10:00	Sustainable Place Studio
+EA	135		PZ	1	Faculty TBD	5IUG;5IUL;5SJT;5SOC;EA	W 14:45	Community-engaged Design
+EA	136		PZ	1	Nikos Constant	5SJT;EA	T 14:45;R 14:45	Environmental Law H2O
+EA	138		PZ	1	Guillermo Douglass-Jaimes	1A2;4HSS;5QUA;5SOC;EA	T 14:45;R 14:45	Intro to Maps for Justice
+EA	165		KS	1	Scripps Staff	5NAT;EA	T 9:35;R 9:35	Adv Topics in Environ. Science
+EA	173		PO	1	Marc Los Huertos	1A2;5SOC;EA	M 13:15;W 13:15;M 14:45;W 14:45	Ecology of Inland Waters w/Lab
+EA	173		PZ	1	Maria Almenara	4HSS;5HUM;5SJT;5SRX;EA;MS	W 14:45	Digital Environments
+EA	176		PZ	1	Eduard Fanthome	4HSS;5IUG;5IUL;5SJT;5WRI;EA	T 14:45;R 14:45	Environmental Movements in India
+EA	182		PO	1	Maria Prokopenko;Edward Crane;Marc Los Huertos	EA	T 16:00	Biogeochemistry Seminar
+EA	186		PZ	1	Jose Becerra	4HSS;5IUL;5SJT;5SOC;EA	T 9:35;R 9:35	Environmental Justice in the IE
+EA	186		PZ	2	Jose Becerra	4HSS;5IUL;5SJT;5SOC;EA	T 11:00;R 11:00	Environmental Justice in the IE
+EA	188	L	KS	1	Kyle Jay	1A2;2THE;5SOC;EA		EA Science Sr Thesis Res Proj
+EA	189	F	PO	1	Joanna Dyl	1A2;4HSS;5SOC;EA	T 9:35;R 9:35	California Beaches
+EA	189	M	PO	1	Thomas McHenry	1A2;2SS;5SRX;EA;POLI	T 13:15	Desert Conservation Field Sem
+EA	190		PO	1	Heather Williams	1CP;1SIR;EA	T 9:35;R 9:35	Environmental Seminar CP
+EA	190	L	KS	1	Kyle Jay	2THE;EA		EA Science 2nd Sem Sr Thesis
+EA	191		KS	3	Christopher Dettmar	2THE;EA	W 14:45	EA Science 1-semester Sr Thesis
+EA	191		KS	1	Kyle Jay	2THE;EA	M 13:15	EA Science 1-semester Sr Thesis
+EA	191		KS	2	Xiao Zhang	2THE;EA	T 13:15	EA Science 1-semester Sr Thesis
+EA	191	H	PO	1	Marc Los Huertos	EA		Thesis in Environmental Analysis
+EA	196		KS	1	Diane Thomson	3CC;BIOL;CHEM;EA;NEUR;PHYS		Natural Science Research I
+EA	197		KS	1	Diane Thomson	3CC;BIOL;CHEM;EA;NEUR;PHYS		Natural Science Research II
+EA	197		PZ	1	Maria Almenara	4HSS;5SOC;EA;WRIT	T 9:35;R 9:35	Senior Thesis Seminar
+EA	20		PO	1	Jordan Daniels	1A2;1ADR;1SIR;1WIR;4HSS;5SOC;ANTH;EA	T 13:15;R 13:15	Nature, Culture and Society
+EA	30		PO	1	Gary Qin	1A2;2NS;5SOC;BIOL;EA	M 11:00;W 11:00	Environmental Science
+EA	30	L	KS	1	Scripps Staff	1A2;2FYA;2NS;3SCI;5NAT;EA	T 9:35;R 9:35;W 13:15	Science and the Environment
+EA	30	L	PO	1	Gary Qin	5SOC;EA	W 13:15	Lab, Science and the Environment
+EA	55	LB	KS	1	Scripps Staff	2FYA;EA	M 9:00;W 9:00;F 9:00;R 13:15	Earth History & Evolution
+EA	56		PZ	1	Jose Becerra	4HSS;5IUG;5SJT;5SOC;EA	T 13:15;R 13:15	Social Science of Toxicity
+EA	77		PO	1	Gabriel Dayley	1A2;4HSS;EA	T 13:15	Facing  Environmental Collapse
+EA	95		PO	1	Jordan Daniels	1A2;4HSS;EA	T 14:45;R 14:45	Philosophies of Place
+ECON	100		CM	1	Zachary Courser;Eric Helland	1A2;3E1;3PPO;3PPS;4HSS;5SOC;AGPL;ECON;GOVT	M 13:15;W 13:15	Policy Lab
+ECON	101		CM	1	Jeffrey Flory	1A2;3PPO;4HSS;5SOC;ECON	M 9:35;W 9:35	Intermediate Microeconomics
+ECON	101		CM	2	Jeffrey Flory	1A2;3PPO;4HSS;5SOC;ECON	M 11:00;W 11:00	Intermediate Microeconomics
+ECON	101		CM	3	Jeffrey Flory	1A2;3PPO;4HSS;5SOC;ECON	M 13:15;W 13:15	Intermediate Microeconomics
+ECON	101		CM	4	William Lincoln	1A2;3PPO;4HSS;5SOC;ECON	T 13:15;R 13:15	Intermediate Microeconomics
+ECON	101		CM	5	William Lincoln	1A2;3PPO;4HSS;5SOC;ECON	T 14:45;R 14:45	Intermediate Microeconomics
+ECON	101		CM	6	Minjae Yun	1A2;3PPO;4HSS;5SOC;ECON	M 14:45;W 14:45	Intermediate Microeconomics
+ECON	101		CM	7	Minjae Yun	1A2;3PPO;4HSS;5SOC;ECON	T 9:35;R 9:35	Intermediate Microeconomics
+ECON	101		CM	8	Minjae Yun	1A2;3PPO;4HSS;5SOC;ECON	T 11:00;R 11:00	Intermediate Microeconomics
+ECON	101		PO	1	Noah Kwicklis	1A2;1P7;4HSS;5SOC;ECON;PPE	M 14:45;W 14:45	Macroeconomic Theory
+ECON	101		SC	1	Roberto Pedace	1A2;4HSS;5SOC;ECON	T 11:00;R 11:00	Intermed Microeconomic Theory
+ECON	102		CM	1	Julio Garin	1A2;4HSS;5SOC;ECON	T 9:35;R 9:35	Intermediate Macroeconomics
+ECON	102		CM	2	Michael Gelman	1A2;4HSS;5SOC;ECON	M 9:35;W 9:35	Intermediate Macroeconomics
+ECON	102		CM	3	Michael Gelman	1A2;4HSS;5SOC;ECON	M 11:00;W 11:00	Intermediate Macroeconomics
+ECON	102		CM	4	Meric Keskinel	1A2;4HSS;5SOC;ECON	M 14:45;W 14:45	Intermediate Macroeconomics
+ECON	102		CM	5	Meric Keskinel	1A2;4HSS;5SOC;ECON	M 16:15;W 16:15	Intermediate Macroeconomics
+ECON	102		CM	6	Meric Keskinel	1A2;4HSS;5SOC;ECON	M 8:10;W 8:10	Intermediate Macroeconomics
+ECON	102		PO	1	Leila Safavi	1A2;1P3;4HSS;5SOC;ECON;PPE	M 11:00;W 11:00	Microeconomic Theory
+ECON	102		PO	2	Leila Safavi	1A2;1P3;4HSS;5SOC;ECON;PPE	M 14:45;W 14:45	Microeconomic Theory
+ECON	102		SC	1	Patrick Van Horn	1A2;4HSS;5SOC;ECON	M 9:35;W 9:35	Intermed Macroeconomic Theory
+ECON	104		PZ	1	Patrick Van Horn	1A2;4HSS;5SOC;ECON	M 14:45;W 14:45	Macroeconomic Theory
+ECON	105		PZ	1	Meric Keskinel	1A2;4HSA;4HSS;5SOC;ECON	M 13:15;W 13:15	Microeconomic Theory
+ECON	107		CM	1	Alison Harris	1A2;3E1;3PPO;5SOC;ECON	T 14:45;R 14:45	Neuroeconomics
+ECON	107		PO	1	Tahir Andrabi	1A2;1P4;1WIR;4HSS;5SOC;DSCI;ECON	M 11:00;W 11:00	Applied Econometrics
+ECON	107		PO	2	Kyle Wilson	1A2;1P4;1WIR;4HSS;5SOC;DSCI;ECON	M 13:15;W 13:15	Applied Econometrics
+ECON	107		PO	3	W. Cutter	1A2;1P4;1WIR;4HSS;5SOC;DSCI;ECON	T 13:15;R 13:15	Applied Econometrics
+ECON	113		PO	1	David Germany	1A2;ECON	T 8:10;R 8:10	Economics of Financial Markets
+ECON	114		SC	1	Patrick Van Horn	1A2;4HSS;5SOC;ECON	M 11:00;W 11:00	Development of American Markets
+ECON	117		PO	1	Richard Savich	1A2;5SOC;ECON	F 10:00	Managerial Acct Finan Analysis
+ECON	118		CM	1	William Ascher	1A2;3E1;3LBR;3PPO;4HSS;5SOC;EA;ECON;IR	M 13:15;W 13:15	Processes of Env Policymaking
+ECON	118		PO	1	Marisa Cameron	1A2;4HSS;ECON	T 13:15;R 13:15	Economics of Sports
+ECON	120		CM	1	Fatos Radoniqi	1A5;2MTH;3E1;3PPO;3PPS;5QUA;DSCI;ECON	T 9:35;R 9:35	Statistics
+ECON	120		CM	2	Yaron Raviv	1A5;2MTH;3E1;3PPO;3PPS;5QUA;DSCI;ECON	M 14:45;W 14:45	Statistics
+ECON	120		CM	3	Yaron Raviv	1A5;2MTH;3E1;3PPO;3PPS;5QUA;DSCI;ECON	M 9:35;W 9:35	Statistics
+ECON	120		CM	4	Yaron Raviv	1A5;2MTH;3E1;3PPO;3PPS;5QUA;DSCI;ECON	M 11:00;W 11:00	Statistics
+ECON	120		PO	1	Marisa Cameron	1A2;1WIR;4HSS;5SOC;ECON	T 8:10;R 8:10	Economics of Crime
+ECON	120		PO	2	Marisa Cameron	1A2;1WIR;4HSS;5SOC;ECON	T 9:35;R 9:35	Economics of Crime
+ECON	120		SC	1	Nayana Bose	1A5;2DS;2FYA;2MTH;5QUA;DSCI;ECON	T 11:00;R 11:00	Statistics
+ECON	121		PO	1	Karla Cordova	1A2;1ADR;1DDP;2WS;4HSS;5SOC;AGFS;ECON;FGSS;GWFS;GWS	T 9:35;R 9:35	Economics of Gender & the Family
+ECON	121		PO	2	Karla Cordova	1A2;1ADR;1DDP;2WS;4HSS;5SOC;AGFS;ECON;FGSS;GWFS;GWS	T 14:45;R 14:45	Economics of Gender & the Family
+ECON	123		PO	1	Nasser Khalil	1A2;4HSS;5SOC;ASIA;ECON;IR	M 14:45;W 14:45	International Economics
+ECON	124		CM	1	Weiliang Tan	3E2;ECON	M 14:45;W 14:45	Spatial Economics
+ECON	125		CM	1	Darren Filson	1A2;3PPS;4HSS;5SOC;DSCI;ECON;FINA	T 9:35;R 9:35	Econometrics I
+ECON	125		CM	2	Manfred Keil	1A2;3PPS;4HSS;5SOC;DSCI;ECON;FINA	M 13:15;W 13:15	Econometrics I
+ECON	125		CM	3	Manfred Keil	1A2;3PPS;4HSS;5SOC;DSCI;ECON;FINA	M 14:45;W 14:45	Econometrics I
+ECON	125		CM	4	Fatos Radoniqi	1A2;3PPS;4HSS;5SOC;DSCI;ECON;FINA	T 14:45;R 14:45	Econometrics I
+ECON	125		PZ	1	Deepti Goel	1A2;4HSS;5SOC;ECON	M 11:00;W 11:00	Econometrics
+ECON	125		SC	1	Roberto Pedace	1A2;2DS;4HSS;5SOC;DSCI;ECON	T 14:45;R 14:45	Econometrics
+ECON	126		CM	1	I. Ozbeklik	1A2;3E2;3PPO;4HSS;5SOC;DSCI;ECON	T 11:00;R 11:00	Applied Microeconometrics
+ECON	130		CM	1	Daniel Velasquez	3E2;ECON	M 13:15;W 13:15	Urban Economics: Developing Worl
+ECON	134		CM	1	Murat Binay	1A2;3E2;5SOC;ECON;FINA	M 13:15;W 13:15	Corporate Finance
+ECON	134		CM	2	Murat Binay	1A2;3E2;5SOC;ECON;FINA	M 14:45;W 14:45	Corporate Finance
+ECON	134		CM	3	Murat Binay	1A2;3E2;5SOC;ECON;FINA	T 13:15;R 13:15	Corporate Finance
+ECON	134		CM	4	Murat Binay	1A2;3E2;5SOC;ECON;FINA	T 14:45;R 14:45	Corporate Finance
+ECON	134		CM	5	Nishant Dass	1A2;3E2;5SOC;ECON;FINA	M 9:35;W 9:35	Corporate Finance
+ECON	134	B	CM	1	Lisa Meulbroek	1A2;3E2;5SOC;ECON;FINA	T 11:00;R 11:00	Advanced Corporate Finance
+ECON	134	E	CM	1	Peter Kelly	3E2;4HSS;5SOC;ECON	R 18:00	Behavioral Finance
+ECON	135		SC	1	Meric Keskinel	1A2;5SOC;ECON	T 19:15;R 19:15	Monetary and Financial Economics
+ECON	138		CM	1	Fan Yu	1A2;3E2;5SOC;ECON;FINA	M 9:35;W 9:35	Debt Markets
+ECON	140		CM	1	Florian Madison	1A2;3E2;4HSS;5SOC;ECON	M 9:35;W 9:35	Monetary and Fiscal Policy
+ECON	140		CM	2	Florian Madison	1A2;3E2;4HSS;5SOC;ECON	M 11:00;W 11:00	Monetary and Fiscal Policy
+ECON	140		SC	1	Meric Keskinel	1A2;4HSS;5SOC;ECON	T 17:45;R 17:45	International Economics
+ECON	143		PO	1	Fernando Lozano	1A2;4HSS;5HUM;ECON	M 8:10;W 8:10	Economics and Film
+ECON	145		CM	1	Nishant Dass	1A2;3E2;3HHR;5SOC;ECON;FINA	M 11:00;W 11:00	International Finance
+ECON	146		HM	1	Dede Long	4HSA;4HSS;5SOC;ECON	T 14:45;R 14:45	Environmental Economics
+ECON	150		CM	1	Joshua Rosett	1A2;3E1;5SOC;ECON;FINA	T 13:15;R 13:15	Intermediate Accounting I
+ECON	150		PO	1	Kyle Wilson	1A2;5SOC;ECON	M 14:45;W 14:45	Industrial Organization
+ECON	154		CM	1	Michael Kovar	1A2;3E1;3EA;5SOC;ECON;FINA	M 8:10;W 8:10	Financial Statement Analysis
+ECON	154		PO	1	Neva Novarro	1A2;4HSS;5SOC;ECON	T 9:35;R 9:35	Game Theory for Economists
+ECON	155		CM	1	Peter McAniff	1A2;3E1;3EA;5SOC;ECON;FINA	M 13:15;W 13:15	Intermediate Accounting II
+ECON	156		PO	1	Mico Loretan	1A2;5SOC;ECON	T 14:45;R 14:45	Security Valutn & Portfolio Thry
+ECON	158		CM	1	Staff	1A2;3E1;3EA;5SOC;ECON	R 14:45	Auditing
+ECON	158		PZ	1	Matthew Kendall	5SOC;ECON	T 13:15;R 13:15	Game Theory with Public Policy A
+ECON	160		CM	1	George Batta	1A2;3E1;5SOC;DSCI;ECON;FINA	T 11:00;R 11:00	Accounting Data Analytics
+ECON	160		CM	2	George Batta	1A2;3E1;5SOC;DSCI;ECON;FINA	T 13:15;R 13:15	Accounting Data Analytics
+ECON	164		PO	1	Michael Kuehlwein	1A2;4HSS;5SOC;ECON	T 13:15;R 13:15	Technology and Growth
+ECON	165		PZ	1	Deepti Goel	4HSS;5SOC;ECON	M 13:15;W 13:15	Economics of Immigration
+ECON	166		PO	1	Michelle Zemel	1A2;4HSS;5SOC;ECON	T 13:15;R 13:15	Advanced Topics in Banking
+ECON	170		SC	1	Nicholas Kacher	1A2;4HSS;5SOC;ECON	T 9:35;R 9:35	Environmental Economics
+ECON	172		CM	1	Jessamyn Schaller	1A2;3E2;3PPO;4HSS;5SOC;DSCI;ECON	T 9:35;R 9:35	Health Economics
+ECON	172		CM	2	Jessamyn Schaller	1A2;3E2;3PPO;4HSS;5SOC;DSCI;ECON	T 11:00;R 11:00	Health Economics
+ECON	172		PZ	1	Kevin Grell	1A2;4HSS;5SOC;EA;ECON	M 14:45;W 14:45	Environmental Economics
+ECON	175		PZ	1	Kevin Grell	1A2;5SOC;ECON	M 13:15;W 13:15	Corporate Finance w Green Applic
+ECON	177		CM	1	Ricardo Fernholz	3E2;4HSS;5SOC;ECON	T 13:15;R 13:15	Economic Growth
+ECON	180		CM	1	Julio Garin	3CC;5SOC;ECON	M 11:00	Seminar in Research Methods
+ECON	180		CM	2	Laura Grant	3CC;5SOC;ECON	R 14:45	Seminar in Research Methods
+ECON	180		CM	3	Laura Grant	3CC;5SOC;ECON	R 9:35	Seminar in Research Methods
+ECON	180		CM	4	Yong Kim	3CC;5SOC;ECON	T 14:45	Seminar in Research Methods
+ECON	180		CM	5	Yong Kim	3CC;5SOC;ECON	T 9:35	Seminar in Research Methods
+ECON	181		CM	1	Nishant Dass	1A2;3E2;5SOC;ECON;FINA	M 16:15;W 16:15	Fintech Practicum
+ECON	181		CM	2	Nishant Dass	1A2;3E2;5SOC;ECON;FINA	T 16:15;R 16:15	Fintech Practicum
+ECON	181		CM	3	Nishant Dass	1A2;3E2;5SOC;ECON;FINA	M 8:10;W 8:10	Fintech Practicum
+ECON	184		PZ	1	Faculty TBD	1A2;4HSS;5SOC;ECON	T 9:35;R 9:35	Behavioral Economics
+ECON	185		CM	1	Daniel Firoozi	3E2;3PPO;4HSS;5HUM;ECON	T 13:15;R 13:15	Economics of Education
+ECON	187		CM	1	David Bjerk	1A2;1ADR;3E2;3HHR;3PPB;3PPO;3PPS;4HSS;5SOC;ECON	M 11:00;W 11:00	Poverty, Inequality, Discrimnatn
+ECON	187		CM	2	David Bjerk	1A2;1ADR;3E2;3HHR;3PPB;3PPO;3PPS;4HSS;5SOC;ECON	M 13:15;W 13:15	Poverty, Inequality, Discrimnatn
+ECON	190		PO	1	Tahir Andrabi	1SIR;4HSS;5SOC;ECON	M 13:15;W 13:15	Senior Seminar in Economics
+ECON	190		PO	2	Eleanor Brown	1SIR;4HSS;5SOC;ECON	M 13:15;W 13:15	Senior Seminar in Economics
+ECON	190		PO	3	Fernando Lozano	1SIR;4HSS;5SOC;ECON	M 13:15;W 13:15	Senior Seminar in Economics
+ECON	190		PO	4	Michael Kuehlwein	1SIR;4HSS;5SOC;ECON	M 13:15;W 13:15	Senior Seminar in Economics
+ECON	190		PO	5	Michael Steinberger	1SIR;4HSS;5SOC;ECON	M 13:15;W 13:15	Senior Seminar in Economics
+ECON	191		CM	1	Nyree Gray	1A2;3E1;3EA;4HSS;5SOC;ECON;LGST	T 13:15;R 13:15	Business Law
+ECON	194	B	CM	1	Eric Hughson	3CC;5SOC;ECON	T 18:00	Seminar in Investment Management
+ECON	195		PO	1	Michael Steinberger	5SOC;ECON		Senior Activity in Economics
+ECON	199		PZ	1	Deepti Goel	4HSS;5SOC;ECON	M 9:35;W 9:35	Senior Thesis
+ECON	40		CM	1	Eric Hughson	ECON	M 11:00;W 11:00	Personal Finance
+ECON	50		CM	1	Saman Olfati	1A2;2SS;4HSS;5SOC;ECON	T 9:35;R 9:35	Principles of Economic Analysis
+ECON	50		CM	2	Saman Olfati	1A2;2SS;4HSS;5SOC;ECON	T 11:00;R 11:00	Principles of Economic Analysis
+ECON	50		SC	1	Nicholas Kacher	2FYA;2SS;4HSS;5HUM;ECON	M 11:00;W 11:00	Principles of Economics
+ECON	51		PO	1	Manisha Goel	1A2;1P7;2SS;4HSS;5SOC;ECON;PPE	M 11:00;W 11:00	Principles: Macroeconomics
+ECON	51		PO	2	Manisha Goel	1A2;1P7;2SS;4HSS;5SOC;ECON;PPE	M 13:15;W 13:15	Principles: Macroeconomics
+ECON	51		PO	3	Noah Kwicklis	1A2;1P7;2SS;4HSS;5SOC;ECON;PPE	M 11:00;W 11:00	Principles: Macroeconomics
+ECON	51		PO	4	Mico Loretan	1A2;1P7;2SS;4HSS;5SOC;ECON;PPE	T 8:10;R 8:10	Principles: Macroeconomics
+ECON	51		PO	5	Mico Loretan	1A2;1P7;2SS;4HSS;5SOC;ECON;PPE	T 9:35;R 9:35	Principles: Macroeconomics
+ECON	51		PZ	1	Meric Keskinel	1A2;2SS;4HSS;5SOC;ECON	M 9:35;W 9:35	Principles of Macroeconomics
+ECON	51		PZ	2	Meric Keskinel	1A2;2SS;4HSS;5SOC;ECON	M 11:00;W 11:00	Principles of Macroeconomics
+ECON	52		PO	1	Enzo Abbate Granada	1A2;1P3;2SS;4HSS;5SOC;ECON;PPE	M 8:10;W 8:10	Principles: Microeconomics
+ECON	52		PO	2	Enzo Abbate Granada	1A2;1P3;2SS;4HSS;5SOC;ECON;PPE	M 11:00;W 11:00	Principles: Microeconomics
+ECON	52		PO	3	Enzo Abbate Granada	1A2;1P3;2SS;4HSS;5SOC;ECON;PPE	M 13:15;W 13:15	Principles: Microeconomics
+ECON	52		PO	4	W. Cutter	1A2;1P3;2SS;4HSS;5SOC;ECON;PPE	T 9:35;R 9:35	Principles: Microeconomics
+ECON	52		PO	5	Neva Novarro	1A2;1P3;2SS;4HSS;5SOC;ECON;PPE	T 11:00;R 11:00	Principles: Microeconomics
+ECON	52		PO	6	Neva Novarro	1A2;1P3;2SS;4HSS;5SOC;ECON;PPE	T 13:15;R 13:15	Principles: Microeconomics
+ECON	52		PZ	1	Maya Federman	1A2;2SS;4HSS;5SOC;ECON;ORST	T 9:35;R 9:35	Principles of Microeconomics
+ECON	52		PZ	2	Maya Federman	1A2;2SS;4HSS;5SOC;ECON;ORST	T 11:00;R 11:00	Principles of Microeconomics
+ECON	53		HM	1	Meric Keskinel	1A2;2SS;4HSA;4HSS;5SOC;ECON	F 13:15	Principles of Macroeconomics
+ECON	54		HM	1	Dede Long	1A2;2SS;4HSA;4HSS;5SOC;ECON	T 13:15;R 13:15	Principles of Microeconomics
+ECON	57		PO	1	Nasser Khalil	1A5;1P4;2MTH;5QUA;DSCI;ECON	M 11:00;W 11:00	Economic Statistics
+ECON	57		PO	2	Nasser Khalil	1A5;1P4;2MTH;5QUA;DSCI;ECON	M 13:15;W 13:15	Economic Statistics
+ECON	57		PO	3	Michelle Zemel	1A5;1P4;2MTH;5QUA;DSCI;ECON	T 9:35;R 9:35	Economic Statistics
+ECON	75		CM	1	Shanna Rose	1A2;3PPO;4HSS;5SOC;ECON	M 11:00;W 11:00	Econ Theory for Public Policy
+ECON	86		CM	1	Staff	1A2;3E1;5SOC;ECON	T 9:35;R 9:35	Accounting for Decision Making
+ECON	86		CM	2	Peter McAniff	1A2;3E1;5SOC;ECON	T 13:15;R 13:15	Accounting for Decision Making
+ECON	86		CM	3	Peter McAniff	1A2;3E1;5SOC;ECON	T 11:00;R 11:00	Accounting for Decision Making
+ECON	86		CM	4	Jingyu Xu	1A2;3E1;5SOC;ECON	M 13:15;W 13:15	Accounting for Decision Making
+ECON	86		CM	5	Jingyu Xu	1A2;3E1;5SOC;ECON	M 14:45;W 14:45	Accounting for Decision Making
+ECON	86		CM	6	Jingyu Xu	1A2;3E1;5SOC;ECON	M 11:00;W 11:00	Accounting for Decision Making
+ECON	91		PZ	1	Matthew Kendall	1A5;2MTH;5QUA;5SOC;ECON	T 9:35;R 9:35	Statistics
+ECON	91		PZ	2	Matthew Kendall	1A5;2MTH;5QUA;5SOC;ECON	T 11:00;R 11:00	Statistics
+ECON	95		CM	1	Peter Kelly;Julio Garin	3E1;4HSS;ECON	T 16:15;R 16:15	Debating Economics Social Values
+ECON	97		CM	1	Shanna Rose	1A2;3E1;3PPB;3PPO;3PPS;4HSS;5SOC;ECON;GOVT	M 13:15;W 13:15	Public Policy Analysis
+ENGL	10	B	PZ	1	Sumangala Bhattacharya	1A1;2LT;4HSS;5HUM;5WRI;ENGL	W 19:00	Survey of British Literature II
+ENGL	122		PZ	1	Brent Armendinger	2LT;4HSS;5HUM;5WRI;ENGL	T 14:45;R 14:45	Ritual Poetics Workshop
+ENGL	130		PZ	1	Brent Armendinger	1A6;4HSS;5HUM;5WRI;ENGL	W 14:45	Adv Projects in Creative Writing
+ENGL	131		PZ	1	Melissa Chadburn	1A6;2LT;4HSS;5HUM;5WRI;ENGL	M 14:45	Advanced Fiction Workshop
+ENGL	133	S	SC	1	Aaron Matz	2LT;2WS;4HSS;5HUM;AGFS;ENGL	T 14:45;R 14:45	Virginia Woolf
+ENGL	134		PO	1	Cherene Sherrard-Johnson	1A1;1ADR;2LT;4HSS;5HUM;AFRI;ENGL	R 13:15	The Harlem Renaissance
+ENGL	148		SC	1	Leila Mansouri	2LT;2RES;4HSS;5HUM;AMST;ASAM;ENGL;MENA	M 13:15;W 13:15	Writing SWANA America
+ENGL	15		PO	1	Aaron Kunin	1A1;2LT;4HSS;5HUM;ENGL	M 14:45;W 14:45	Poetry Starting with Words
+ENGL	15		PZ	1	Sumangala Bhattacharya	2LT;4HSS;5HUM;5IUG;5WRI;ENGL	M 19:00	Epic Worlds
+ENGL	155		PZ	1	Sumangala Bhattacharya	1A1;2LT;4HSS;5HUM;5WRI;ENGL	M 16:15;W 16:15	Victorian Monsters
+ENGL	163		PZ	1	Amanda Johnson	4HSS;5IUL;5SJT;ENGL;WRIT	M 11:00;W 11:00	Dungeons, Dragons, & Race in USA
+ENGL	165		PO	1	Jordan Kirk	1A1;2LT;4HSS;5HUM;ENGL	T 13:15;R 13:15	Theories and Methods in Lit
+ENGL	168	S	SC	1	Leila Mansouri	2LT;4HSS;5HUM;AMST;ENGL	W 14:45	The Craft of American Fiction
+ENGL	170	K	PO	1	Jordan Kirk	1A1;1WIR;2LT;4HSS;5HUM;ENGL;LAMS	T 14:45;R 14:45	The Canterbury Tales
+ENGL	170	X	PO	1	Olivia Lafferty	1A1;1ADR;2LT;4HSS;5HUM;AMST;ASAM;ENGL;GWS	T 9:35;R 9:35	AsAm Pacific Literary Critique
+ENGL	174		SC	1	Michelle Decker	2FYA;2LT;4HSS;5HUM;ENGL	T 13:15;R 13:15	Writing From Middle of Nowhere
+ENGL	18		PO	1	Fernanda Cunha Rivera	1A1;2LT;4HSS;5HUM;ENGL	M 11:00;W 11:00	Group Texts: Genres of U.S. Lit
+ENGL	18		PZ	1	Amanda Lagji	4HSS;5HUM;ENGL	T 9:35;R 9:35	Reading for Pleasure, Age of AI
+ENGL	181	A	PO	1	Amaud Johnson	1A6;2LT;4HSS;ENGL	W 13:15	The Poetic Sequence
+ENGL	186		SC	1	Suzanne Keen	2LT;4HSS;ENGL;LIT	T 9:35;R 9:35	Detective Fiction
+ENGL	191		PO	1	Cherene Sherrard-Johnson	4HSS;5HUM;ENGL		Senior Thesis
+ENGL	191		PO	2	Amaud Johnson	4HSS;5HUM;ENGL		Senior Thesis
+ENGL	191		PO	3	Jordan Kirk	4HSS;5HUM;ENGL		Senior Thesis
+ENGL	191		PO	4	Prageeta Sharma	4HSS;5HUM;ENGL		Senior Thesis
+ENGL	191		PO	5	Sarah Raff	4HSS;5HUM;ENGL		Senior Thesis
+ENGL	191		PO	6	Aaron Kunin	4HSS;5HUM;ENGL		Senior Thesis
+ENGL	191		PO	7	Aaron Colton	4HSS;5HUM;ENGL		Senior Thesis
+ENGL	191		PO	8	Olivia Lafferty	4HSS;5HUM;ENGL		Senior Thesis
+ENGL	191		PO	9	Michael Opal	4HSS;5HUM;ENGL		Senior Thesis
+ENGL	191		PO	10	Fernanda Cunha Rivera	4HSS;5HUM;ENGL		Senior Thesis
+ENGL	195	B	PO	1	Cherene Sherrard-Johnson	1A1;4HSS;5HUM;ENGL	T 11:00;R 11:00	Literary Crit: Advd Methods II
+ENGL	199	T	SC	1	Scripps Staff	2THE;4HSS;5HUM;ENGL		Senior Thesis in English
+ENGL	29		PO	1	Olivia Lafferty	1A1;2LT;ENGL	M 11:00;W 11:00	American Misfits: Short Stories
+ENGL	30		PZ	1	Brent Armendinger	1A6;4HSS;5HUM;5WRI;ENGL	T 11:00;R 11:00	Introduction to Creative Writing
+ENGL	30		PZ	2	Melissa Chadburn	1A6;4HSS;5HUM;5WRI;ENGL	F 13:15	Introduction to Creative Writing
+ENGL	33		PO	1	Michael Opal	1A1;ENGL	T 13:15;R 13:15	Some Versions of The Tempest
+ENGL	37		PZ	1	Yahya Ashour	1A6;1WIR;4HSS;5HUM;5IUG;5WRI;ENGL	R 13:15	Finding Gaza
+ENGL	39		PO	1	Sarah Raff	1A1;ENGL	T 9:35;R 9:35	Plague and Literature
+ENGL	42		PZ	1	Yahya Ashour	4HSS;5HUM;5IUG;5WRI;ENGL	R 19:00	Journaling Journeys
+ENGL	64	A	PO	1	Belinda Tang	1A6;1P6;4HSS;5HUM;ENGL	W 13:15	Creative Writing: Fiction
+ENGL	64	B	PO	1	Prageeta Sharma	1A6;1P6;1WIR;4HSS;5HUM;ENGL	M 13:15	Creative Writing: Poetry
+ENGL	64	C	PO	1	Emily Doyle	1A6;1WIR;4HSS;5HUM;ENGL	T 13:15	Creative Writing: Nonfiction
+ENGL	71		PO	1	Aaron Kunin	1A1;ENGL	T 14:45;R 14:45	Varieties of Tragedy
+ENGL	74		PO	1	Sarah Raff	1A1;1P1;2LT;4HSS;5HUM;ENGL	T 13:15;R 13:15	Rise of the Novel
+ENGL	82		PO	1	Alana Felton	1A1;ENGL	M 13:15;W 13:15	Futurecraft
+ENGL	87	F	PO	1	Aaron Colton	1A1;1WIR;4HSS;5HUM;ENGL	T 11:00;R 11:00	Intro to Writing Studies
+ENGL	95		PO	1	Fernanda Cunha Rivera	1A1;1ADR;2LT;2RES;4HSS;5HUM;ENGL	M 14:45;W 14:45	Latinx Speculative Fictions
+ENGL	99		PO	1	Michael Opal	1A1;1WIR;2LT;4HSS;5HUM;ENGL	M 13:15;W 13:15	The Idea of the Renaissance
+ENGR	102		HM	1	Qimin Yang;Eldridge Alcantara;TJ Tsai	ENGR	M 9:35;W 9:35	Advanced Systems Engineering II
+ENGR	111		HM	1	Steven Santana;Staff;Benson Tsai	ENGR	T 8:10;R 8:10;T 11:00	Engineering Clinic I
+ENGR	113		HM	1	Steven Santana;Benson Tsai;Staff	ENGR	T 8:10;R 8:10;T 11:00	Engineering Clinic III
+ENGR	114		HM	1	Benson Tsai;Staff;Steven Santana	ENGR	T 11:00;T 8:10;R 8:10	Engineering Clinic
+ENGR	122		HM	1	Benson Tsai	ENGR	W 16:15	Engineering Seminar
+ENGR	124		HM	1	Qimin Yang	ENGR	M 16:15	Engineering Seminar
+ENGR	132		HM	1	Nancy Lape	EA;ENGR	T 13:15;R 13:15	Heat & Mass Transfer
+ENGR	151		HM	1	Devon Donahue	ENGR	F 13:15;T 16:15;R 16:15	Analog Circuit Design
+ENGR	154		HM	1	David Harris	ENGR	M 13:15;W 13:15	System-on-Chip Design
+ENGR	177		HM	1	Leah Mendelson	ENGR	T 14:45;R 14:45;M 14:45	Mechanical Design
+ENGR	177		HM	2	Leah Mendelson	ENGR	T 16:15;R 16:15;M 14:45	Mechanical Design
+ENGR	180		HM	1	Fred Leichter	1A4;EA;ENGR	T 13:15;R 13:15;R 14:45	Human-Centered Design
+ENGR	182		HM	1	Steve Trank	ENGR	M 11:00;W 11:00	Manufacturing Planning/Execution
+ENGR	186		HM	1	Shannon Randolph	ENGR	M 13:15;W 13:15;M 14:45	Advanced Human-Centered Design
+ENGR	187		HM	1	David Nembhard	ENGR	M 11:00;W 11:00	Operations Research
+ENGR	189		HM	1	Albert Dato	ENGR	T 14:45;R 14:45	Biomaterials
+ENGR	190	BJ	HM	1	David Nembhard	ENGR	M 13:15;W 13:15	Stochastic Modeling: Indust Sys
+ENGR	190	BQ	HM	1	Sophia Bahena	ENGR	M 14:45;W 14:45	Energy & the Environment
+ENGR	190	BR	HM	1	Eldridge Alcantara	ENGR	T 13:15;R 13:15	DigComm Using SoftwareDefRadios
+ENGR	190	BS	HM	1	David Harris	ENGR	W 14:45	Problem Solving with AI
+ENGR	190	BT	HM	1	Colin Barry	ENGR	T 16:15;R 16:15	Bio Signal Processing
+ENGR	190	BU	HM	1	Mark Abrams	ENGR	M 13:15;W 13:15	Intro to Aircraft Design
+ENGR	190	BV	HM	1	Staff	ENGR	M 8:10;W 8:10	Fund of Autonomous Robotics
+ENGR	191		HM	2	Steven Santana	ENGR		Advanced Problems in Engineering
+ENGR	207		HM	1	TJ Tsai	ENGR	T 14:45;R 14:45	DigitalSignalProcess: Thry & App
+ENGR	278		HM	1	Philip Cha	ENGR	T 9:35;R 9:35	Advanced Structural Dynamics
+ENGR	4		HM	1	Marissa Sinopoli;Steve Trank;Aya Mouallem	1A4;ENGR	M 13:15;W 13:15	Intro Engr Design/Manufacturing
+ENGR	4		HM	2	Marissa Sinopoli;Aya Mouallem;Steve Trank	1A4;ENGR	M 14:45;W 14:45	Intro Engr Design/Manufacturing
+ENGR	4		HM	3	Marissa Sinopoli;Steve Trank;Aya Mouallem	1A4;ENGR	M 16:15;W 16:15	Intro Engr Design/Manufacturing
+ENGR	49	C	HM	1	Jason Stinson	ENGR	F 10:00	Electric Vehicle Design Lab
+ENGR	4	L	HM	1	Marissa Sinopoli;Steve Trank;Aya Mouallem	ENGR	F 11:00	Intro Engr Design/Manufact Lab
+ENGR	4	L	HM	2	Steve Trank;Marissa Sinopoli;Aya Mouallem	ENGR	F 13:15	Intro Engr Design/Manufact Lab
+ENGR	4	L	HM	3	Aya Mouallem;Steve Trank;Marissa Sinopoli	ENGR	F 14:15	Intro Engr Design/Manufact Lab
+ENGR	4	L	HM	4	Steve Trank;Marissa Sinopoli;Aya Mouallem	ENGR	F 15:15	Intro Engr Design/Manufact Lab
+ENGR	72		HM	1	Lori Bassman;Qimin Yang;Kevin Nakahara	ENGR;MATH	M 13:15;W 13:15	Applied Math for Engineering
+ENGR	72		HM	2	Lori Bassman;Kevin Nakahara;Qimin Yang	ENGR;MATH	M 14:45;W 14:45	Applied Math for Engineering
+ENGR	72		HM	3	Lori Bassman;Kevin Nakahara;Qimin Yang	ENGR;MATH	T 14:45;R 14:45	Applied Math for Engineering
+ENGR	80		HM	1	Katherine Breeden;Colin Barry;Matthew Spencer;Staff;Kimberly Bowal	ENGR	F 13:15;T 13:15	Experimental Engineering
+ENGR	80		HM	2	Kimberly Bowal;Matthew Spencer;Katherine Breeden;Staff;Colin Barry	ENGR	F 13:15;W 8:15	Experimental Engineering
+ENGR	80		HM	3	Katherine Breeden;Colin Barry;Matthew Spencer;Kimberly Bowal;Staff	ENGR	F 13:15;W 13:15	Experimental Engineering
+ENGR	80		HM	4	Katherine Breeden;Staff;Colin Barry;Kimberly Bowal;Matthew Spencer	ENGR	F 13:15;R 13:15	Experimental Engineering
+ENGR	82		HM	1	Kimberly Bowal	EA;ENGR	M 14:45;W 14:45	Chemical & Thermal Processes
+ENGR	83		HM	2	Maxwell Tepermeister;Philip Cha	ENGR	M 13:15;W 13:15	Continuum Mechanics
+ENGR	83		HM	1	Philip Cha;Maxwell Tepermeister	ENGR	M 9:35;W 9:35	Continuum Mechanics
+ENGR	84		HM	2	Devon Donahue;Aya Mouallem;David Harris	ENGR	T 13:15;R 13:15	Elec & Magnetic Circuits/Devices
+ENGR	84		HM	1	David Harris;Devon Donahue;Aya Mouallem	ENGR	T 9:35;R 9:35	Elec & Magnetic Circuits/Devices
+ENGR	85		HM	1	Chris Stone	ENGR	T 9:35;R 9:35	Digital Elec & Comp Engineering
+ENGR	85	A	HM	1	Chris Stone	ENGR	T 9:35;R 9:35	Digital Electronics
+ENGR	86		HM	1	Albert Dato	ENGR	T 18:15;R 18:15	Materials Engineering
+ENGR	91		HM	1	Staff	ENGR		Intermediate Problems in Enginrg
+ENTR	179	B	HM	1	Benson Tsai;Joseph Jones	ENTR	W 11:00	Enterprise and Entrepreneurs
+FGSS	126		SC	1	Scripps Staff	2WS;AGFS;FGSS	M 14:45	Global Feminisms
+FGSS	188	G	SC	1	Jih-Fei Cheng	2WS;4HSS;AGFS;AMST;FGSS;MS;STS	T 11:00;R 11:00	Queer Code: Microbes 2 Microsoft
+FGSS	191		SC	1	Scripps Staff	2THE;4HSS;FGSS;GWFS		Sr Thesis: Fem Gndr Sex Studies
+FGSS	26		SC	1	Scripps Staff	1A3;1ADR;2FYA;2RES;2WS;4HSS;5IUG;5SJT;AGFS;FGSS	W 14:45	Intro Fem+Gndr+Sexuality Studies
+FGSS	36		SC	1	Jih-Fei Cheng	1A3;2FYA;2RES;2WS;4HSS;AGFS;AMST;FGSS	T 13:15;R 13:15	Introduction to Queer Studies
+FHS	10		CM	1	Rima Basu	FHS	T 13:15;R 13:15	First-Year Humanities Seminar
+FHS	10		CM	2	Mark Blitz	FHS	T 9:35;R 9:35	First-Year Humanities Seminar
+FHS	10		CM	3	Jauhara Ferguson	FHS	T 8:10;R 8:10	First-Year Humanities Seminar
+FHS	10		CM	4	Daniel Michon	FHS	M 8:10;W 8:10	First-Year Humanities Seminar
+FHS	10		CM	5	Ahona Panda	FHS	M 13:15;W 13:15	First-Year Humanities Seminar
+FHS	10		CM	6	Jonathan Petropoulos	FHS	T 11:00;R 11:00	First-Year Humanities Seminar
+FHS	10		CM	7	Jonathan Petropoulos	FHS	T 13:15;R 13:15	First-Year Humanities Seminar
+FHS	10		CM	8	George Thomas	FHS	M 9:35;W 9:35	First-Year Humanities Seminar
+FHS	10		CM	9	Tamara Venit-Shelton	FHS	M 11:00;W 11:00	First-Year Humanities Seminar
+FHS	10		CM	10	Christopher Nadon	FHS	M 8:10;W 8:10	First-Year Humanities Seminar
+FHS	10		CM	11	Christopher Nadon	FHS	M 11:00;W 11:00	First-Year Humanities Seminar
+FLAN	191		SC	1	Scripps Staff	2THE;4HSS;FLAN		Senior Thesis: Foreign Language
+FREN	1		PO	1	Bana Dahi	4HSS;5HUM;ALAN;FREN	M 10:00;T 10:00;W 10:00;R 10:00	Introductory French
+FREN	1		SC	1	Julin Everett	2FYA;4HSS;5HUM;ALAN;FREN	M 10:00;T 10:00;W 10:00;R 10:00	Introductory French
+FREN	100		SC	1	Annelle Curulla	1A1;1FL;2LT;4HSS;5HUM;ALAN;EURO;FREN	M 13:15;W 13:15	Intro to French&Francophone Stds
+FREN	101		PO	1	Jack Abecassis	1A1;1SIR;1WIR;4HSS;ALAN;FREN	T 9:35;R 9:35	From Page to Paris
+FREN	11		PO	1	Adan Gallardo	3CC;4HSS;5HUM;ALAN;FREN	M 16:15;W 16:15	French Conversation, Intermed
+FREN	110		PO	1	Jack Abecassis	1A1;1FL;1P5;4HSS;5HUM;ALAN;FREN;MS	T 13:15	French Films
+FREN	112		SC	1	Annelle Curulla	2LT;4HSS;ALAN;FREN	T 13:15;R 13:15	Enlightenment's Material Worlds
+FREN	123		PO	1	Virginie Pouzet-Duzer	1A1;2LT;4HSS;FREN	R 13:15	Art, Politics & Power in France
+FREN	123		SC	1	Nathalie Rachlin	2FYA;2LT;4HSS;FREN	M 14:45;W 14:45	Paris Plays Itself
+FREN	13		PO	1	Adan Gallardo	3CC;4HSS;5HUM;ALAN;FREN	T 16:15;R 16:15	French Conversation, Advanced
+FREN	133		CM	1	Fazia Aitel	1A1;1FL;4HSS;5HUM;ALAN;FREN;MENA;MES;MS	M 13:15;W 13:15	Africa in France
+FREN	189	C	PO	1	Alan Yeh	1A1;4HSS;FREN	M 13:15;W 13:15	Toxicity, Secrecy, Agency
+FREN	191		PO	1	Virginie Pouzet-Duzer	4HSS;5HUM;ALAN;FREN		Senior Thesis
+FREN	191		SC	1	Scripps Staff	2THE;4HSS;5HUM;FREN		Senior Thesis in French Studies
+FREN	192		PO	1	Virginie Pouzet-Duzer	4HSS;5HUM;ALAN;FREN		Senior Paper
+FREN	193		PO	1	Virginie Pouzet-Duzer	4HSS;5HUM;ALAN;FREN		Senior Oral Presentation
+FREN	2		PO	1	Bana Dahi	4HSS;5HUM;ALAN;FREN	M 9:00;T 9:00;W 9:00;R 9:00	Continuing Introductory French
+FREN	2		PO	2	Cristina Robu	4HSS;5HUM;ALAN;FREN	M 10:00;T 10:00;W 10:00;R 10:00	Continuing Introductory French
+FREN	2		PZ	1	Fely Catan	4HSS;5HUM;FREN	M 11:00;T 11:00;W 11:00;R 11:00	Introductory French 2
+FREN	2		SC	1	Robert Decker	2FYA;4HSS;5HUM;ALAN;FREN	M 9:00;T 9:00;W 9:00;R 9:00	Continued Introductory French
+FREN	33		CM	1	Fazia Aitel	1FL;2FL;4HSS;5HUM;ALAN;FREN	M 10:00;T 10:00;W 10:00;R 10:00	Intermediate French
+FREN	33		CM	2	Marie-Denise Shelton	1FL;2FL;4HSS;5HUM;ALAN;FREN	M 11:00;T 11:00;W 11:00;R 11:00	Intermediate French
+FREN	33		PO	1	Cristina Robu	1FL;4HSS;5HUM;ALAN;FREN	M 9:00;T 9:00;W 9:00;R 9:00	Intermediate French
+FREN	33		PO	2	Cristina Robu	1FL;4HSS;5HUM;ALAN;FREN	M 11:00;W 11:00;T 13:15;R 13:15	Intermediate French
+FREN	35		PZ	1	Fely Catan	5HUM;5IUG;AFRI;FREN	M 14:45	French Virtual Learning Communit
+FREN	44		PO	1	Virginie Pouzet-Duzer	1FL;4HSS;5HUM;ALAN;FREN	T 9:35;R 9:35	Advanced French
+FREN	44		SC	1	Nathalie Rachlin	1FL;2FYA;4HSS;5HUM;ALAN;FREN	M 11:00;W 11:00	Advanced French
+FWS	10		CM	1	Maya Binyam	FWS	M 14:45	First-Year Writing Seminar
+FWS	10		CM	2	Thomas Connelly	FWS	M 11:00;W 11:00	First-Year Writing Seminar
+FWS	10		CM	3	Megan Davidson	FWS	T 9:35;R 9:35	First-Year Writing Seminar
+FWS	10		CM	4	Paul Gaffney	FWS	T 13:15;R 13:15	First-Year Writing Seminar
+FWS	10		CM	5	Paul Gaffney	FWS	T 16:15;R 16:15	First-Year Writing Seminar
+FWS	10		CM	6	Radhika Koul	FWS	M 13:15;W 13:15	First-Year Writing Seminar
+FWS	10		CM	7	Jessica Laser	FWS	T 14:45	First-Year Writing Seminar
+FWS	10		CM	8	Jessica Laser	FWS	W 14:45	First-Year Writing Seminar
+FWS	10		CM	9	Seth Lerer	FWS	M 16:15;W 16:15	First-Year Writing Seminar
+FWS	10		CM	10	Seth Lobis	FWS	T 11:00;R 11:00	First-Year Writing Seminar
+FWS	10		CM	12	Blanford Parker	FWS	M 14:45;W 14:45	First-Year Writing Seminar
+FWS	10		CM	13	Blanford Parker	FWS	M 16:15;W 16:15	First-Year Writing Seminar
+FWS	10		CM	14	Nicholas Warner	FWS	M 11:00;W 11:00	First-Year Writing Seminar
+FWS	10		CM	11	Mellissa Martinez	FWS	T 13:15;R 13:15	First-Year Writing Seminar
+FWS	10		CM	15	Robert von Hallberg	FWS	M 11:00;W 11:00;W 17:31	First-Year Writing Seminar
+GEOL	111		PO	1	Eric Grosfils	1A4;GEOL	W 13:15	GIS for Geologists
+GEOL	125		PO	1	Robert Gaines	1A4;1P2;5NAT;GEOL;STS	M 9:00;W 9:00;F 9:00;M 13:15	Earth History with Laboratory
+GEOL	15		PO	1	Linda Reinen	1A4;2NS;5NAT;GEOL	M 11:00;W 11:00	SoCal Earthquakes and Water
+GEOL	15		PO	2	Linda Reinen	1A4;2NS;5NAT;GEOL	T 9:35;R 9:35	SoCal Earthquakes and Water
+GEOL	151		PO	1	Peter Haproff	1A4;GEOL	F 13:15	Geological Field Methods
+GEOL	177		PO	1	Maria Prokopenko	1A4;GEOL	T 11:00;R 11:00	Oceans and Climate
+GEOL	181		PO	1	Jade-Star Lackey	1A4;5NAT;GEOL	T 9:35;R 9:35;T 13:15	Ign&Metamorphic Petrology w/Lab
+GEOL	189	M	PO	1	Eric Grosfils	GEOL	R 13:15	Numerical Models in Volcanology
+GEOL	189	V	PO	1	Robert Gaines	1A4;5NAT;GEOL	W 13:15	Research Methodologies, Geology
+GEOL	192		PO	1	Nicole Moore	5NAT;GEOL	F 11:00	Senior Project in Geology
+GEOL	20	A	PO	1	Peter Haproff	1A4;1P2;2NS;5NAT;EA;GEOL	M 11:00;W 11:00;W 13:15	Intro to Geology: Geohazards
+GEOL	20	A	PO	2	Nicole Moore	1A4;1P2;2NS;5NAT;EA;GEOL	T 11:00;R 11:00;T 13:15	Intro to Geology: Geohazards
+GERM	11		PO	1	Adan Gallardo	3CC;4HSS;5HUM;ALAN;GERM;GRST	M 16:15;W 16:15	German Conversation, Intermed
+GERM	12		SC	1	Kevin Vennemann	4HSS;5HUM;GERM;GRMT;GRST	T 16:15;R 16:15	German Conversation, Elem-Interm
+GERM	13		PO	1	Adan Gallardo	3CC;4HSS;5HUM;ALAN;GERM;GRST	T 16:15;R 16:15	German Conversation, Advanced
+GERM	180		PO	1	Friederike von Schwerin-High	1A1;1FL;4HSS;5HUM;AFRI;ALAN;AMST;GERM	M 14:45;W 14:45	Deutschland in Schwarz und Weiss
+GERM	180	H	SC	1	Kevin Vennemann	2FYA;4HSS;GERM;HMSC		Germany Black and White
+GERM	2		PO	1	Hans Rindisbacher	4HSS;5HUM;ALAN;GERM;GRST	M 9:00;W 9:00;T 9:35;R 9:35	Elementary German 2
+GERM	2		SC	1	Kevin Vennemann	2FYA;4HSS;5HUM;ALAN;GERM;GRST	M 10:00;W 10:00;T 9:35;R 9:35	Elementary German 2
+GERM	44		PO	1	Friederike von Schwerin-High	1FL;4HSS;5HUM;ALAN;GERM;GRST	M 11:00;W 11:00	Advanced German
+GFS	170		PZ	1	Tahereh Aghdasifar	5HUM;5SJT;AGFS;AMST;GFS;GWFS;GWS	T 14:45	Queer of Color Critique
+GFS	65		PZ	1	Tahereh Aghdasifar;Debbie Duarte	5HUM;5IUG;5IUL;5SJT;AGFS;CHLT;CHST;GFS;GWFS	R 13:15	Queer Art, Literature and Visual
+GLAS	101		PZ	1	Faculty TBD	5IUG;5IUL;CASA;GLAS;MLLC	T 14:45	Global to Local Comm, Edu, Rsrch
+GLAS	195		PZ	1	Noosha Malek	5SOC;GLAS	W 14:45	Writing Lab for Global/Local Fel
+GOVT	100		CM	1	Eric Helland;Zachary Courser	1A2;2SS;3PPO;3PPS;4HSS;5SOC;AGPL;GOVT	M 13:15;W 13:15	Policy Lab
+GOVT	101		CM	1	John Pitney	1A2;2SS;3AMG;3PPO;3PPS;4HSS;5SOC;AGPL;AMST;GOVT	M 9:35;W 9:35	The United States Congress
+GOVT	102		CM	1	Emily Pears	1A2;2SS;3AMG;3LBR;4HSS;5SOC;AGPL;GOVT;LEAD	M 13:15;W 13:15	The American Presidency
+GOVT	104		CM	1	Calvin TerBeek	2SS;4HSS;AGPL;GOVT	M 9:35;W 9:35	Pol, Policy & Polarization US
+GOVT	106		CM	1	John Pitney	1A2;2SS;3AMG;4HSS;5SOC;AGPL;GOVT	M 11:00;W 11:00	Politics of Interest Groups
+GOVT	108		CM	1	Stephanie Muravchik	2SS;4HSS;GOVT	M 14:45	American Jews/Liberal Democracy
+GOVT	117		CM	1	Kenneth Miller	1A2;2SS;3AMG;3PPO;4HSS;5SOC;AGPL;AMST;GOVT	M 14:45;W 14:45	California Politics
+GOVT	118		CM	1	William Ascher	1A2;2SS;3AMG;3IR;3LBR;3PPO;3PPS;4HSS;5SOC;AGPL;EA;GOVT	M 13:15;W 13:15	Processes of Env Policymaking
+GOVT	131		CM	1	Hicham Bou Nassif	1A2;2SS;3IR;3LBR;4HSS;5SOC;AGPL;GOVT;MES	M 9:35;W 9:35	Pol History of the Middle East
+GOVT	137		CM	1	Michael Fortner;Jon Shields	1A2;2SS;4HSS;5SOC;AGPL;GOVT	W 14:45	Special Topics in Government
+GOVT	137	A	CM	1	Staff	2SS;4HSS;5SOC;GOVT	W 14:45	Special Topics in Government
+GOVT	137	B	CM	1	Levi Watts	2SS;4HSS;5SOC;AGPL;GOVT	M 13:15;W 13:15	Special Topics in Government
+GOVT	138	C	CM	1	Staff	1A2;2SS;3IR;3PPB;3PPO;4HSS;5SOC;AGPL;GOVT;LAST	T 14:45	Latin American Politics & Policy
+GOVT	142		CM	1	Terril Jones	1A2;1WIR;2SS;3IR;4HSS;5SOC;AGPL;GOVT	T 14:45;R 14:45	Intl Political Feature Writing
+GOVT	142	C	CM	1	Hicham Bou Nassif	1A2;2SS;3IR;4HSS;5SOC;AGPL;GOVT;MENA;MES	M 11:00;W 11:00	Dem. Transitions Middle East
+GOVT	143	C	CM	1	Hilary Appel	1A2;2SS;3IR;3PPO;4HSS;5SOC;AGPL;GOVT	T 9:35;R 9:35	Int'l Pol Economy of Money/Finan
+GOVT	143	C	CM	2	Hilary Appel	1A2;2SS;3IR;3PPO;4HSS;5SOC;AGPL;GOVT	T 11:00;R 11:00	Int'l Pol Economy of Money/Finan
+GOVT	145	E	CM	1	Jennifer Taw	1A2;2SS;3IR;4HSS;5SOC;AGPL;GOVT	T 14:45	Security Studies
+GOVT	146		CM	1	Minxin Pei	2SS;4HSS;5SOC;GOVT	M 11:00;W 11:00	The New Cold War
+GOVT	148		CM	1	Peter Uvin	1A2;2SS;3IR;3LBR;3PPO;4HSS;5SOC;AGPL;GOVT	T 11:00;R 11:00	Development in Practice
+GOVT	149		CM	1	Jennifer Taw	1A2;2SS;3PPO;3PPS;4HSS;5SOC;AGPL;GOVT;IR	T 9:35;R 9:35	Foreign Relations of the U.S.
+GOVT	149		CM	2	Lisa Koch	1A2;2SS;3PPO;3PPS;4HSS;5SOC;AGPL;GOVT;IR	T 13:15;R 13:15	Foreign Relations of the U.S.
+GOVT	150		CM	1	Lisa Koch	1A2;2SS;3IR;3PPO;3PPS;4HSS;5SOC;AGPL;GOVT	T 11:00;R 11:00	U.S. National Security Policy
+GOVT	154		CM	1	William Ascher	1A2;2SS;3IR;3PPB;3PPO;3PPS;4HSS;5SOC;AGPL;GOVT	M 14:45;W 14:45	Policymaking in Internatnl Orgs
+GOVT	156	E	CM	1	Jennifer Taw	1A2;2SS;3IR;4HSS;5SOC;AGPL;GOVT	R 14:45	War II: Film
+GOVT	157	S	CM	1	Peter Uvin	1A2;2SS;4HSS;5SOC;AGPL;GOVT;IR;MES	T 9:35;R 9:35	Special Topics in Intl Relations
+GOVT	167		CM	1	Charles Kesler	1A2;2SS;4HSS;5SOC;AGPL;AMST;GOVT	T 11:00;R 11:00	The American Founding
+GOVT	174		CM	1	Charles Kesler	1A2;2SS;4HSS;5SOC;AGPL;GOVT	T 14:45	Topics in Political Philosophy
+GOVT	178		CM	1	Jean-Pierre Murray	1A2;2SS;3HHR;3IR;4HSS;5SOC;AGPL;GOVT;LGST	M 14:45;W 14:45	International Law
+GOVT	20		CM	1	Stephanie Muravchik	1A2;2SS;4HSS;5IUL;5SOC;AGPL;GOVT	T 13:15;R 13:15	Introduction American Politics
+GOVT	20		CM	2	Stephanie Muravchik	1A2;2SS;4HSS;5IUL;5SOC;AGPL;GOVT	T 14:45;R 14:45	Introduction American Politics
+GOVT	20		CM	3	Jon Shields	1A2;2SS;4HSS;5IUL;5SOC;AGPL;GOVT	T 11:00;R 11:00	Introduction American Politics
+GOVT	20		CM	4	Calvin TerBeek	1A2;2SS;4HSS;5IUL;5SOC;AGPL;GOVT	M 8:10;W 8:10	Introduction American Politics
+GOVT	20		CM	5	Emily Pears	1A2;2SS;4HSS;5IUL;5SOC;AGPL;GOVT	M 9:35;W 9:35	Introduction American Politics
+GOVT	20		CM	6	Levi Watts	1A2;2SS;4HSS;5IUL;5SOC;AGPL;GOVT	M 11:00;W 11:00	Introduction American Politics
+GOVT	20		CM	8	Mark Blitz	1A2;2SS;4HSS;5IUL;5SOC;AGPL;GOVT	T 11:00;R 11:00	Introduction American Politics
+GOVT	20		CM	7	Michael Fortner	1A2;2SS;4HSS;5IUL;5SOC;AGPL;GOVT	T 14:45;R 14:45	Introduction American Politics
+GOVT	41		CM	1	Marcie Gardner	3CC;4HSS;5SOC;AGPL;GOVT	T 18:30;R 18:30	Mock Trial
+GOVT	41	B	CM	1	Marcie Gardner	4HSS;AGPL;GOVT	T 18:30;R 18:30	Mock Trial (Non-Credit)
+GOVT	55		CM	1	Sophia Helland	1A2;2MTH;2SS;3PPO;3PPS;4HSS;5SOC;AGPL;DSCI;GOVT	T 11:00;R 11:00	Empirical Methods
+GOVT	60		CM	1	Minxin Pei	1A2;2SS;4HSS;5SOC;AGPL;GOVT;IR	M 14:45;W 14:45	Intro to Comparative Government
+GOVT	70		CM	1	Jordan Branch	1A2;2SS;4HSS;5SOC;AGPL;GOVT;IR	T 11:00;R 11:00	Introduction to Int'l Politics
+GOVT	70		CM	2	Jordan Branch	1A2;2SS;4HSS;5SOC;AGPL;GOVT;IR	T 13:15;R 13:15	Introduction to Int'l Politics
+GOVT	70	H	CM	1	Jean-Pierre Murray	1A2;2SS;4HSS;5SOC;AGPL;GOVT;IR	M 16:15;W 16:15	Intro to Int'l Politics (Honors)
+GOVT	80		CM	1	Susan McWilliams	1A2;2SS;3ETH;3HHR;3PPO;4HSS;5SOC;AGPL;GOVT;LEAD	M 9:35;W 9:35	Intro to Political Philosophy
+GOVT	80		CM	2	Susan McWilliams	1A2;2SS;3ETH;3HHR;3PPO;4HSS;5SOC;AGPL;GOVT;LEAD	M 11:00;W 11:00	Intro to Political Philosophy
+GOVT	80		CM	3	Ioannis Evrigenis	1A2;2SS;3ETH;3HHR;3PPO;4HSS;5SOC;AGPL;GOVT;LEAD	T 9:35;R 9:35	Intro to Political Philosophy
+GOVT	97		CM	1	Shanna Rose	1A2;2SS;3PPB;3PPO;3PPS;4HSS;5SOC;AGPL;ECON;GOVT	M 13:15;W 13:15	Public Policy Analysis
+GREK	22		PO	1	Alexis Whalen-Muse	4HSS;5HUM;ALAN;CLAS	M 9:00;W 9:00;T 8:35;R 8:35	Intro Classical Greek Accel
+GREK	33		SC	1	David Roselli	1FL;2FL;2FYA;4HSS;5HUM;ALAN;CLAS	T 11:00;R 11:00	Intermediate Classical Greek
+GREK	44		SC	1	David Roselli	1A1;4HSS;5HUM;ALAN;CLAS	T 13:15;R 13:15	Advanced Greek
+GRMT	117		SC	1	Cedar Lensing-Sharp	2LT;2WS;4HSS;ALNT;GERM;GRMT;HMSC	M 13:15;W 13:15	Unveiling the Erotic
+GRMT	147	A	PO	1	Hans Rindisbacher	1A1;4HSS;ALNT;GERM;GRMT;GRST	T 14:45;R 14:45	Screening Germany
+GWS	140		PO	1	Amira Lundy-Harris	1A3;1ADR;2WS;4HSS;AGFS;ENGL;GWFS;GWS	T 13:15	Queer Of Color Lit And Theory
+GWS	146		PO	1	Aimee Bahng	1A3;1SIR;GWS;STS	R 13:15	QF Science & Technology Studies
+GWS	162		PO	1	Aimee Bahng	1A3;1ADR;1WIR;2WS;4HSS;AGFS;AMST;ASAM;ENGL;FGSS;GWS;INDG	M 13:15	Decolonizing Gender/Sex Asian/Am
+GWS	166		PO	1	Aidyn Osgood	1A3;1SIR;2WS;4HSS;AGFS;GWS;HIST	M 11:00;W 11:00	Witchcraft
+GWS	183		PO	1	Esther Hernandez-Medina	1A3;1WIR;2WS;4HSS;AGFS;CHST;GWFS;GWS	T 14:45;R 14:45	Transnational Feminist Theories
+GWS	188		PO	1	Heidi Rhodes	1A3;4HSS;GWS	T 13:15	More-than-Human Worlds
+GWS	191		PO	1	Aimee Bahng	4HSS;AGFS;FGSS;GWFS;GWS		Senior Thesis
+GWS	191		PO	2	Amira Lundy-Harris	4HSS;AGFS;FGSS;GWFS;GWS		Senior Thesis
+GWS	191		PO	3	Esther Hernandez-Medina	4HSS;AGFS;FGSS;GWFS;GWS		Senior Thesis
+GWS	191		PO	4	Heidi Rhodes	4HSS;AGFS;FGSS;GWFS;GWS		Senior Thesis
+GWS	191		PO	5	Aidyn Osgood	4HSS;AGFS;FGSS;GWFS;GWS		Senior Thesis
+GWS	26		PO	1	Aidyn Osgood	1A3;1ADR;2WS;4HSS;5SJT;AGFS;FGSS;GWFS;GWS	M 13:15;W 13:15	Intro Gender and Women's Studies
+GWS	26		PO	2	Amira Lundy-Harris	1A3;1ADR;2WS;4HSS;5SJT;AGFS;FGSS;GWFS;GWS	T 9:35;R 9:35	Intro Gender and Women's Studies
+GWS	81		PO	1	Heidi Rhodes	1A3;2WS;4HSS;ASIA;GWS	W 13:15	Healing Justice and Care Praxis
+HIST	101	AD	PO	1	Maria del Pila Ramirez Restrepo	1A3;2SS;4HSS;5HUM;HIST	M 13:15	Age of Conquest and Continuity
+HIST	101	AD	PO	2	Maria del Pila Ramirez Restrepo	1A3;2SS;4HSS;5HUM;HIST	W 13:15	Age of Conquest and Continuity
+HIST	101	EJ	PO	1	Megan Gilbert	1A3;2SS;4HSS;5HUM;HIST	T 9:35;R 9:35	Early Modern Japan
+HIST	101	H	PO	1	Preston McBride	1A3;1WIR;2SS;4HSS;5HUM;AMST;HIST	W 13:15	American History, 1500-1900
+HIST	101	I	PO	1	Megan Gilbert	1A3;2SS;4HSS;5HUM;ASIA;HIST	M 13:15	Cities & Travelers in Asia
+HIST	101	Y	PO	1	Penny Sinanoglou	1A3;1WIR;2SS;4HSS;5HUM;HIST	W 13:15	Decolonization of Euro Empires
+HIST	102		PO	1	Nicolette Rohr	1A3;2SS;4HSS;5HUM;HIST	W 11:00;F 11:00	History of California
+HIST	102		SC	1	Julia Brown-Bernstein	2FYA;2SS;4HSS;AMST;HIST	T 14:45;R 14:45	Making It Work
+HIST	105		CM	1	Michael Bjornlie	3HGE;4HSS;CLAS;HIST;LEAD;LGST	M 14:45	Laying Down the Law: Roman Law
+HIST	109		CM	1	Devin Fergus	1A3;2SS;3HGE;3HUS;4HSS;5HUM;AFRI;HIST	M 11:00;W 11:00	Race and Money
+HIST	109		CM	2	Devin Fergus	1A3;2SS;3HGE;3HUS;4HSS;5HUM;AFRI;HIST	M 13:15;W 13:15	Race and Money
+HIST	11		PO	1	Kenneth Wolf	1A3;1P8;2SS;4HSS;5HUM;5IUG;HIST;JWST;LAMS;MENA;MES	T 8:10;R 8:10	Medieval Mediterranean
+HIST	113		CM	1	Tamara Venit-Shelton	1A3;2SS;3HGE;3HUS;4HSS;5HUM;AMST;EA;HIST	M 9:35;W 9:35	US Environmental History
+HIST	115		PO	1	Kenneth Wolf	1A3;2SS;4HSS;5HUM;HIST;LAMS;RLST	T 9:35;R 9:35	Early Christian Martyrdom
+HIST	116		CM	1	Daniel Livesay	1A3;2SS;3HGE;3HUS;4HSS;5HUM;AFRI;AMST;HIST	T 11:00;R 11:00	Slavery: A World History
+HIST	118		PO	1	Preston McBride	1A3;1ADR;2SS;4HSS;5HUM;5IUL;HIST;INDG	T 13:15;R 13:15	Native American History
+HIST	120		CM	1	Daniel Livesay	1A3;1ADR;2RES;2SS;3HGE;3HHR;3HPM;3HUS;4HSS;5HUM;AMST;HIST;INDG	T 14:45;R 14:45	Native American History
+HIST	120	E	CM	1	Lily Geismer	1A3;2SS;3HGE;3HUS;3PPB;3PPO;4HSS;5HUM;AMST;HIST	T 13:15;R 13:15	American Suburbia & Its Conseq
+HIST	122		CM	1	Diana Selig	1A3;2SS;3HGE;3HUS;4HSS;5HUM;AMST;HIST	T 11:00;R 11:00	Amer Schools: Race, Inequality
+HIST	124		SC	1	Andrew Aisenberg	2SS;4HSS;HIST;HMSC	M 11:00;W 11:00	Cult Crit Freud Edelman
+HIST	130		CH	1	Sergio Maldonado	1A3;1ADR;1CP;1SIR;1WIR;2SS;4HSS;5HUM;AMST;CHST;HIST;IR;LAST	M 11:00;W 11:00	Mexico-United States Border
+HIST	132		CM	1	Wendy Lower	1A3;2SS;3HEU;3HGE;3HHR;4HSS;5HUM;HIST;LGST	W 14:45	Genocide/Hum-Rights 20thC Europe
+HIST	133		AF	1	Makhroufi Traore	1A3;2RES;2SS;4HSS;5HUM;AFRI;AMST;HIST;LAST	W 13:15	Slavery & Freedom in New World
+HIST	133	B	CM	1	Gary Hamburg	1A3;2SS;3HEU;3HGE;4HSS;5HUM;HIST	T 13:15;R 13:15	Modern Russian Hist: 1917-Presnt
+HIST	134		CM	1	Gary Hamburg	1A3;2SS;3HEU;3HGE;4HSS;5HUM;HIST	T 14:45;R 14:45	Dostoevsky's Russia
+HIST	136	C	CM	1	Wendy Lower	1A3;2SS;3HGE;4HSS;5HUM;HIST;LGST	R 14:45	Objects of War and Genocide
+HIST	142		SC	1	Julia Brown-Bernstein	2FYA;2RES;2SS;4HSS;AMST;HIST	T 9:35;R 9:35	9/11: Histories and Afterlives
+HIST	143		SC	1	Cindy Forster	1A3;2FYA;2SS;4HSS;5HUM;HIST;LAST	M 13:15;W 13:15	Cuba/Bolivia/Vzla: Revolution
+HIST	146		PO	1	Arash Khazeni	1A3;2SS;4HSS;5HUM;HIST	R 13:15	Persian Book of Kings: Shahnameh
+HIST	146		SC	1	Cindy Forster	1A3;2SS;4HSS;5HUM;HIST;INDG;LAST	M 9:35;W 9:35	Zapatistas/Mayan Rebels
+HIST	153		PZ	1	Carina Johnson;William Barndt	5HUM;5SOC;GLAS;HIST;POST	W 14:45	Fascism: Politics and Histories
+HIST	154		CM	1	Ahona Panda	1A3;2SS;3HGE;3HNW;3LBR;4HSS;5HUM;ASIA;HIST;LEAD	M 16:15;W 16:15	Makers of Modern India/Pakistan
+HIST	155		CM	1	Diana Selig	3HGE;3HUS;4HSS;AMST;GFS;GWFS;GWS;HIST	T 13:15;R 13:15	Histories Second-Wave Feminism
+HIST	156		PZ	1	Aaron Aruck	4HSS;5HUM;5IUL;5SJT;AMST;GFS;HIST	M 11:00;W 11:00	Women, Gender, and US Imperialis
+HIST	157		CM	1	Sarah Sarzynski	1A3;2SS;2WS;3HGE;3HNW;4HSS;5HUM;AGFS;GFS;GWFS;HIST;LAST	M 14:45	Gender & Sexuality in Latin Amer
+HIST	158		CM	1	Albert Park	1A3;2SS;3HGE;3HNW;4HSS;5HUM;ASIA;HIST	M 11:00;W 11:00	Japanese Empire
+HIST	162		CM	1	Michael Bjornlie	3HGE;3HPM;4HSS;CLAS;HIST;LAMS	W 14:45	The Fall of Rome: End of Empire
+HIST	163		PO	1	Angelina Chin	1A3;2SS;4HSS;5HUM;ASIA;HIST	W 13:15	The Chinese Diaspora
+HIST	164		SC	1	Westenley Alcenat	2FYA;2RES;2SS;4HSS;5HUM;AFRI;AMST;HIST;POLI	T 14:45	Birthright Citizenship
+HIST	168		PO	1	Megan Gilbert	1A3;1P8;2SS;4HSS;5HUM;ASIA;HIST;IR	T 13:15;R 13:15	Modern Japan
+HIST	168		SC	1	Westenley Alcenat	2FYA;2SS;4HSS;AFRI;AMST;HIST	T 19:00	Medicine & American Slavery
+HIST	170		PO	1	Earl Hodil	1A3;2SS;4HSS;5HUM;HIST	T 13:15;R 13:15	Early Modern Russia
+HIST	176		PO	1	Penny Sinanoglou	1A3;4HSS;HIST	T 13:15	Legal Histories of Empire
+HIST	180		SC	1	Andrew Aisenberg	1A3;2FYA;2SS;4HSS;5HUM;HIST	M 13:15;W 13:15	Proseminar: What is History?
+HIST	181		CM	1	Niall Chithelen	3HAR;3HGE;HIST	R 14:45	Non-Human Histories
+HIST	186		PO	1	Pey-Yi Chu	1A3;1SIR;2SS;4HSS;5HUM;EA;HIST	T 14:45;R 14:45	Climate in History
+HIST	191		PO	1	Arash Khazeni	4HSS;5HUM;HIST		Senior Thesis
+HIST	191		SC	1	Scripps Staff	2THE;4HSS;5HUM;HIST		Senior Thesis in History
+HIST	192		PO	1	Arash Khazeni	4HSS;5HUM;HIST		Senior Essay
+HIST	192		SC	1	Andrew Aisenberg;Scripps Staff	2THE;4HSS;5HUM;HIST		Senior Thesis in History
+HIST	21		PO	1	Nicolette Rohr	1A3;1ADR;1DDP;1P8;2SS;4HSS;5HUM;AMST;HIST	T 14:45;R 14:45	US History: Civil War to Present
+HIST	25		CH	1	Tomas Summers Sandoval	1A3;1ADR;1DDP;2RES;2SS;4HSS;5HUM;AMST;CHST;HIST	T 9:35;R 9:35	All Power to the People
+HIST	29		PZ	2	Aaron Aruck	2SS;4HSS;5HUM;5IUL;5SJT;HIST	M 14:45;W 14:45	Queer Histories in the US
+HIST	29		PZ	1	Aaron Aruck	2SS;4HSS;5HUM;5IUL;5SJT;HIST	M 13:15;W 13:15	Queer Histories in the US
+HIST	31		CH	1	Maria del Pila Ramirez Restrepo	1A3;1P8;2SS;4HSS;5HUM;5IUG;CHST;HIST;LAST	M 11:00;W 11:00	Colonial Latin America
+HIST	34		CH	1	Sergio Maldonado	1A3;1DDP;2SS;4HSS;5HUM;CHST;HIST;LAST	M 13:15;W 13:15	History of Mexico
+HIST	48		SC	1	Cindy Forster	1A3;2FYA;2SS;2WS;4HSS;5HUM;AGFS;FGSS;HIST;LAST	M 11:00;W 11:00	Gndr/Tstmny in LatAm & Caribbean
+HIST	56		CM	1	Heather Ferguson	1A3;2SS;3HGE;3HNW;3HPM;4HSS;5HUM;CLAS;HIST;JWST;LAMS;LGST;MENA;MES	M 11:00;W 11:00	Middle East: Ottomans to Present
+HIST	59		CM	1	Niall Chithelen	1A3;2SS;3HGE;3HHR;3HNW;3HPM;4HSS;5HUM;ASIA;HIST	M 13:15;W 13:15	Civilizations of East Asia
+HIST	59		CM	2	Niall Chithelen	1A3;2SS;3HGE;3HHR;3HNW;3HPM;4HSS;5HUM;ASIA;HIST	M 14:45;W 14:45	Civilizations of East Asia
+HIST	62		PO	1	Angelina Chin	1A3;2SS;4HSS;5HUM;5IUG;ASIA;HIST	R 13:15	China, Japan, Korea in 20th Cent
+HIST	70		PZ	1	Harmony O'Rourke	4HSS;5HUM;5IUG;5SJT;CGS;EA;GLAS;HIST	W 9:35;F 9:35	Environ/Health/SouthernAfrica
+HIST	71		PO	1	Pey-Yi Chu	1A3;1P8;2SS;4HSS;5HUM;CLIT;FLNT;GERM;HIST;IR;RUSS;RUST	M 11:00;W 11:00	Modern Europe Since 1789
+HIST	88		PZ	1	Phil Zuckerman;Andre Wakefield	4HSS;5HUM;5SOC;HIST;SECU;SOC;STS	T 14:45	Science and Religion
+HIST	89		PZ	1	Andre Wakefield	4HSS;5HUM;5IUG;5SJT;HIST;HUM;STS	T 9:35;R 9:35	AI Futures Past
+HIST	96		CM	1	Sarah Sarzynski	1A3;2SS;3HGE;3HNW;4HSS;5HUM;AMST;HIST;LAST;MS	M 13:15;W 13:15	The Amazon
+HMSC	124		SC	1	Andrew Aisenberg		M 11:00;W 11:00	Cult Crit Freud Edelman
+HMSC	191		SC	1	Scripps Staff	2THE;4HSS;HMSC		Sr Thesis: Humanities Major
+HSA	10		HM	1	Erika Dyson	4COR;4HSS;HHSS	M 14:45;W 14:45	Critical Inquiry
+HSA	10		HM	2	Paul Steinberg	4COR;4HSS;HHSS	T 9:35;R 9:35	Critical Inquiry
+HSA	10		HM	3	David Wilson	4COR;4HSS;HHSS	M 16:15;W 16:15	Critical Inquiry
+HSA	10		HM	4	Hae-Seo Kim	4COR;4HSS;HHSS	T 9:35;R 9:35	Critical Inquiry
+HSA	10		HM	5	Ambereen Dadabhoy	4COR;4HSS;HHSS	T 9:35;R 9:35	Critical Inquiry
+HSA	10		HM	6	Ken Fandell	4COR;4HSS;HHSS	T 9:35;R 9:35	Critical Inquiry
+HSA	10		HM	7	Alfred Flores	4COR;4HSS;HHSS	T 9:35;R 9:35	Critical Inquiry
+HSA	10		HM	8	Dede Long	4COR;4HSS;HHSS	T 9:35;R 9:35	Critical Inquiry
+HSA	10		HM	9	Isabel Balseiro	4COR;4HSS;HHSS	T 9:35;R 9:35	Critical Inquiry
+HSA	10		HM	10	Salvador Plascencia	4COR;4HSS;HHSS	T 9:35;R 9:35	Critical Inquiry
+HSA	10		HM	11	Jia Yi Gu	4COR;4HSS;HHSS	T 9:35;R 9:35	Critical Inquiry
+HSA	10		HM	12	David Seitz	4COR;4HSS;HHSS	T 9:35;R 9:35	Critical Inquiry
+HSA	10		HM	13	David Seitz	4COR;4HSS;HHSS	T 13:15;R 13:15	Critical Inquiry
+HSA	10		HM	14	Salvador Plascencia	4COR;4HSS;HHSS	T 13:15;R 13:15	Critical Inquiry
+HSA	10		HM	15	Sarah Stefanos	4COR;4HSS;HHSS	T 9:35;R 9:35	Critical Inquiry
+HUM	195	J	SC	1	Gabriela Morales	4HSS;HUM	R 14:45	Fellowship in Humanities Inst
+ID	150		CM	1	Dionne Bensonsmith	2WS;AGFS;GFS;ID;LEAD;ORST	T 9:35;R 9:35	Interdisciplinary Special Topics
+ID	49	G	HM	1	Elizabeth Connolly	ID	T 9:35	Core Skills Workshop
+ID	49	G	HM	2	Elizabeth Connolly	ID	T 11:00	Core Skills Workshop
+ID	49	G	HM	3	Elizabeth Connolly	ID		Core Skills Workshop
+ID	81		CM	1	Cameron Hajialiakbar	3CC;ID	F 14:45	Essential Legal Issues Startups
+IR	100		PO	1	Colin Beck	1A2;1SIR;1WIR;4HSS;AGPL;IR	T 14:45;R 14:45	Intermediate IR Seminar
+IR	191		PO	1	Colin Beck	4HSS;AGPL;IR		Senior Thesis
+IR	75		PO	1	Colin Beck	1A2;IR	T 13:15;R 13:15	Global Social Movements
+ITAL	138		SC	1	Sabrina Ovan	1A1;2LT;4HSS;ALAN;ITAL	T 9:35;R 9:35	La Commedia in Italia
+ITAL	191		SC	1	Scripps Staff	2THE;4HSS;5HUM;ITAL		Senior Thesis in Italian
+ITAL	2		SC	1	Sara Mattavelli	2FYA;4HSS;5HUM;ALAN;ITAL	M 10:00;W 10:00;T 9:35;R 9:35	Continued Introductory Italian
+ITAL	2		SC	2	Sara Mattavelli	2FYA;4HSS;5HUM;ALAN;ITAL	M 11:00;W 11:00;T 11:00;R 11:00	Continued Introductory Italian
+ITAL	22		SC	1	Sara Mattavelli	2FYA;4HSS;5HUM;ALAN;ITAL	M 13:15;W 13:15;T 13:15;R 13:15	Intensive Introductory Italian
+ITAL	44		SC	1	Sabrina Ovan	1FL;2FYA;4HSS;5HUM;ALAN;ITAL	T 11:00;R 11:00	Advanced Italian
+JAPN	11		PO	1	Adan Gallardo	3CC;4HSS;5HUM;ALAN;ASIA;JAPN	M 16:15;W 16:15	Japanese Conversation, Intermed
+JAPN	111	B	PO	1	Peter Flueckiger	1A1;1FL;1SIR;4HSS;5HUM;ALAN;ASIA;JAPN	M 11:00;W 11:00;F 11:00	Advanced Japanese
+JAPN	127		PO	1	Kyoko Kurita	1A3;1SIR;1WIR;4HSS;5HUM;5IUG;ALAN;ASIA;JAPN	M 11:00;W 11:00	Contemporary Japan
+JAPN	12	B	PO	1	Aya Nakagoshi	3CC;4HSS;5HUM;ALAN;ASIA;JAPN;MES	M 20:00;W 20:00	Intermediate Kanji
+JAPN	13		PO	1	Adan Gallardo	3CC;4HSS;5HUM;ALAN;ASIA;JAPN	T 16:15;R 16:15	Japanese Conversation, Advanced
+JAPN	14	B	PO	1	Aya Nakagoshi	3CC;4HSS;5HUM;ALAN;ASIA;JAPN	M 19:00;W 19:00	Advanced Kanji
+JAPN	1	B	PO	1	Kazumi Takahashi	4HSS;5HUM;ALAN;ASIA;JAPN	M 13:30;T 13:30;W 13:30;R 13:30;F 13:30	Elementary Japanese
+JAPN	1	B	PO	2	Yuki Arita	4HSS;5HUM;ALAN;ASIA;JAPN	M 9:00;W 9:00;F 9:00;T 8:10;R 8:10	Elementary Japanese
+JAPN	1	B	PO	3	Yuki Arita	4HSS;5HUM;ALAN;ASIA;JAPN	M 10:00;W 10:00;F 10:00;T 9:35;R 9:35	Elementary Japanese
+JAPN	51	B	PO	1	Kazumi Takahashi	1FL;4HSS;5HUM;5IUG;ALAN;ASIA;JAPN	M 10:00;W 10:00;T 9:35;R 9:35	Intermediate Japanese
+JPNT	171		PO	1	Peter Flueckiger	4HSS;5HUM;ALNT;ASIA;JAPN;JPNT;LIT	M 14:45;W 14:45	Lit Aesthetics of Pre-Mod Japan
+JPNT	176		PO	1	Kyoko Kurita	1A1;1P1;1SIR;4HSS;5HUM;ALNT;ASIA;CLIT;FLNT;JAPN;JPNT;MS	T 14:45;R 14:45	Time & Space in Modern Japan
+KORE	2		CM	1	Minju Kim	4HSS;5HUM;ALAN;ASIA;KORE	M 9:00;T 9:00;W 9:00;R 9:00	Continuing Introductory Korean
+KORE	2		CM	2	Minju Kim	4HSS;5HUM;ALAN;ASIA;KORE	M 10:00;T 10:00;W 10:00;R 10:00	Continuing Introductory Korean
+KORE	44		CM	1	Sooran Pak	1FL;4HSS;5HUM;ALAN;ASIA;KORE	M 10:00;T 10:00;W 10:00;R 10:00	Continuing Intermediate Korean
+KRNT	130		CM	1	Sooran Pak	1A1;4HSS;5HUM;ALNT;ASIA;FLNT;KORE;MS	M 14:45;W 14:45	Korean Cinema & Culture
+LAMS	191		PO	4	Kenneth Wolf	4HSS;5HUM;LAMS		Senior Thesis in LAMS
+LAST	184		PO	1	Esther Hernandez-Medina	1A3;4HSS;GWS;IR;LAST;SOC	T 13:15;R 13:15	Citizen Participation in Lat Am
+LAST	191		PO	1	Fernando Lozano	4HSS;LAST		Senior Thesis
+LAST	191		SC	1	Scripps Staff	2THE;4HSS;LAST		Senior Thesis:Latin American St
+LATN	22		PO	1	Alexis Whalen-Muse	4HSS;5HUM;ALAN;CLAS	M 10:00;T 10:00;W 10:00;R 10:00	Introductory Latin Accelerated
+LATN	33		SC	1	Ryan Milov-Cordoba	1FL;2FL;4HSS;5HUM;ALAN;CLAS	M 9:35;W 9:35	Intermediate Latin
+LATN	44		PO	1	Emmanouela Schoinoplokaki	1A1;1FL;4HSS;5HUM;ALAN;CLAS	T 9:35;R 9:35	Advanced Latin Readings
+LEAD	10		CM	1	Piyush Prakash	ID;LEAD	T 14:45	Foundations of Leadership
+LEAD	10		CM	2	Laura Dannhaeuser	ID;LEAD	M 14:45	Foundations of Leadership
+LEAD	143		CM	1	Sherylle Tan	3LBR;AGFS;AGPL;ID;LEAD;PSYC	T 14:45	Women and Leadership
+LEAD	144		CM	1	Jay Conger	LEAD;PSYC	M 14:45	Leadership and Persuasion
+LEAD	41		CM	1	Paul Settles	3CC;3LBR;ID;LEAD	M 18:30	Leadership in Sports
+LGCS	10		PO	1	Kelsey Sasaki	1A2;1P7;2SS;4HSS;5SOC;LGCS	M 11:00;W 11:00	Introduction to Linguistics
+LGCS	10		PO	2	Toni Cook	1A2;1P7;2SS;4HSS;5SOC;LGCS	T 14:45;R 14:45	Introduction to Linguistics
+LGCS	101		PO	1	Toni Cook	1A2;4HSS;5SOC;LGCS	T 13:15;R 13:15	Comparative/Historical Ling.
+LGCS	104		PO	1	Ernesto Gutierrez Topete	1A2;4HSS;5SOC;LGCS	M 14:45;W 14:45	Phonetics
+LGCS	108		PO	1	Toni Cook	1A2;1WIR;4HSS;5SOC;LGCS	T 9:35;R 9:35	Phonology
+LGCS	11		PO	1	Megan Zirnstein	1A2;1P7;4HSS;5HUM;5SOC;LGCS	M 11:00;W 11:00	Intro to Cognitive Science
+LGCS	11		PO	2	Lise Abrams	1A2;1P7;4HSS;5HUM;5SOC;LGCS	M 13:15;W 13:15	Intro to Cognitive Science
+LGCS	112		PZ	1	Carmen Fought	1A2;1ADR;4HSS;5HUM;5IUL;5SOC;COGS;LGCS;LING	T 13:15;R 13:15	Language and Society
+LGCS	115		PZ	1	Carmen Fought	1A2;4HSS;5HUM;5SOC;COGS;LGCS;LING	M 14:45;W 14:45	Bilingualism
+LGCS	118		PO	1	Michael Diercks	1A2;1SIR;4HSS;5SOC;LGCS	T 11:00;R 11:00	Morphosyntax
+LGCS	121		PO	1	Kelsey Sasaki	1A2;4HSS;5SOC;LGCS	M 13:15;W 13:15	Psycholinguistics
+LGCS	135		PO	1	Megan Zirnstein	1A2;4HSS;5SOC;LGCS	M 13:15;W 13:15	Bilingual Cognition
+LGCS	166		PZ	1	Carmen Fought	1A2;4HSS;5HUM;5IUG;5SOC;COGS;LGCS;LING;MENA	T 11:00;R 11:00	Topics in Sociolinguistics
+LGCS	183		PO	1	Michael Diercks	1A2;4HSS;5SOC;LGCS	M 14:45;W 14:45	Topics in Generative Syntax
+LGCS	188		PO	1	Ernesto Gutierrez Topete	1A2;4HSS;5SOC;LGCS	M 9:35;W 9:35	Topics in Phonetics
+LGCS	191		PO	1	Lise Abrams;Megan Zirnstein	LGCS		Senior Thesis in Ling & Cog Sci
+LIT	110		HM	1	Ambereen Dadabhoy;Ben Wiedermann	1A1;2LT;4HSA;4HSS;5HUM;ENGL;LIT	W 14:45	Performing Shakespeare
+LIT	119		CM	1	Nicholas Warner	1A1;1WIR;2LT;3LIT;4HSS;5HUM;ENGL;LIT;RUSS	M 13:15;W 13:15	19th Century Russian Novel
+LIT	129	IO	CM	1	Derik Smith	2LT;3LIT;4HSS;5HUM;AFRI;AMST;INSO;LIT	T 15:00	African American Literature
+LIT	130		CM	1	Thomas Connelly	1A1;3LIT;4HSS;5HUM;ENGL;LIT;MS	W 14:45	Introduction to Film
+LIT	134		CM	1	Thomas Connelly	1A1;2LT;3LIT;4HSS;5HUM;ENGL;LIT;MS	M 14:45	Special Studies in Film
+LIT	135		CM	1	James Morrison	1A1;2LT;3LIT;4HSS;5HUM;LIT;MS	T 14:45;R 14:45	Alfred Hitchcock
+LIT	141		HM	1	Ambereen Dadabhoy	1A1;2LT;4HSA;4HSS;4WRT;5HUM;LIT	T 13:15;R 13:15	Monsters in Literature
+LIT	143		CM	1	Nicholas Warner	3LIT;4HSS;5HUM;LIT;MS	M 14:45;W 14:45	Art & Politics Hollywood Western
+LIT	145		CM	1	Robert von Hallberg	1A1;2LT;3LIT;3SA;4HSS;5HUM;AGFS;ENGL;GWFS;LIT	M 16:15;W 16:15	California Poets
+LIT	148		CM	1	Radhika Koul	2LT;3LIT;4HSS;5HUM;COGS;LGCS;LIT	M 14:45;W 14:45	Literature and the Brain
+LIT	156		HM	1	Isabel Balseiro	2LT;4HSA;4HSS;4WRT;5HUM;FLAN;LING;LIT	W 13:15	Translation/Foreignness of Lang
+LIT	162		AF	1	Marie-Denise Shelton	1A1;2LT;2RES;2WS;3LIT;4HSS;5HUM;AFRI;ENGL;LIT	T 13:15;R 13:15	African Literature
+LIT	164		CM	1	Leland de la Durantaye	3LIT;4HSS;LIT	T 11:00;R 11:00	Friedrich Nietzsche
+LIT	164		CM	2	Leland de la Durantaye	3LIT;4HSS;LIT	T 13:15;R 13:15	Friedrich Nietzsche
+LIT	179	AL	HM	1	Salvador Plascencia	4HSA;4HSS;4WRT;LIT	W 14:45	Climate Fiction Workshop
+LIT	183		CM	1	Maya Binyam	1A6;3LIT;4HSS;5HUM;ENGL;LIT	W 14:45	Advanced Fiction Writing
+LIT	195		CM	1	Robert Faggen	2LT;3LIT;3SA;4HSS;5HUM;ENGL;LIT	T 11:00;R 11:00	Studies in Literature: Frost
+LIT	31		CM	1	Jessica Laser	1A6;1WIR;3LIT;4HSS;5HUM;ENGL;LIT	M 13:15;W 13:15	Intro to Creative Writing
+LIT	36		CM	1	Belinda Tang	1A6;3LIT;4HSS;5HUM;ENGL;LIT;MS	M 14:45	Screenwriting
+LIT	37		CM	1	Henri Cole	1A6;3LIT;4HSS;5HUM;LIT	M 18:00	Poetry Writing I
+LIT	58		CM	1	Joan Etskovitz	1A1;2LT;3LIT;4HSS;5HUM;ENGL;LIT	T 14:45;R 14:45	British Writers II
+LIT	60		CM	1	Robert Faggen	1A1;2LT;3LIT;4HSS;5HUM;AMST;ENGL;LIT	T 13:15;R 13:15	American Writers to 1900
+LIT	67		CM	1	Seth Lobis	1A1;2LT;3LIT;3SA;4HSS;5HUM;ENGL;LIT	T 14:45;R 14:45	Milton
+LIT	84		CM	1	James Morrison	1A1;2LT;3LIT;4HSS;5HUM;AMST;LIT;MS	W 14:45	Lyric Voice in Mod Amer Lit/Film
+LIT	98		CM	1	Blanford Parker	1A1;2LT;3LIT;4HSS;5HUM;ENGL;LIT	T 14:45	Delphic Oracle: Anc. Greek Lit
+LIT	99		CM	1	Derik Smith	1A1;2LT;3LIT;4HSS;5HUM;5IUL;ENGL;LIT	M 11:00;W 11:00	Special Topics in Literature
+LIT	99	A	CM	1	Joan Etskovitz	1A1;2LT;3LIT;4HSS;5HUM;ENGL;LIT	T 16:15;R 16:15	Special Topics in Literature
+MATH	101		PO	1	Max Hlavacek	1A5;1SIR;5QUA;MATH	M 13:15;W 13:15	Introduction to Analysis
+MATH	102		PO	1	Adam Yassine	1A5;1P3;5QUA;MATH	M 13:15;W 13:15	Differential Equations/Modeling
+MATH	102		PZ	1	David Bachman	1A5;5QUA;MATH	T 9:35;R 9:35	Differential Equations/Modeling
+MATH	102		SC	1	Christina Edholm	1A5;2DS;5QUA;DSCI;MATH	T 13:15;R 13:15	Differential Equations+Modeling
+MATH	103		PO	1	Vin De Silva	1A5;5QUA;MATH	M 11:00;W 11:00	Combinatorial Mathematics
+MATH	104		HM	1	Andrés Vindas Meléndez	1A5;5QUA;MATH	M 9:35;W 9:35	Graph Theory
+MATH	111		CM	1	Michael O'Neill	1A5;5QUA;MATH	T 11:00;R 11:00	Differential Equations
+MATH	112		PO	1	Ami Radunskaya	1A5;5QUA;MATH	M 14:45;W 14:45	Discrete Dynamical Sys & Chaos
+MATH	126		CM	1	Raylen Witter	DSCI;MATH	M 14:45;W 14:45	Randomized Algorithms Data Sci
+MATH	127		HM	1	Jamie Haddock	MATH	M 11:00;W 11:00	Math Methods in Data Science
+MATH	131		CM	1	Asuman Aksoy	1A5;5QUA;MATH	M 9:35;W 9:35	Math Analysis I
+MATH	131		HM	1	Alfonso Castro	1A5;5QUA;MATH	M 14:45;W 14:45	Mathematical Analysis I
+MATH	131		HM	2	Lisette dePillis	1A5;5QUA;MATH	T 14:45;R 14:45	Mathematical Analysis I
+MATH	132		PO	1	Konrad Aguilar	1A5;5QUA;MATH	T 9:35;R 9:35	Principles of Real Analysis II
+MATH	135		SC	1	Winston Ou	1A5;5QUA;MATH	M 13:15;W 13:15	Complex Analysis
+MATH	136		HM	1	Alfonso Castro	1A5;5QUA;MATH	M 8:10;W 8:10	Cmplx Variables/Integral Trnsfrm
+MATH	138		PO	1	Stephan Garcia	1A5;5QUA;MATH	T 11:00;R 11:00	Real & Functional Analysis II
+MATH	145		PO	1	Vin De Silva	1A5;5QUA;MATH	W 19:00	Topics in Geometry and Topology
+MATH	145	A	PZ	1	Bahar Acu	5QUA;MATH	T 14:45;R 14:45	Geometric Topology
+MATH	151		CM	1	Staff	1A5;5QUA;DSCI;MATH	T 9:35;R 9:35	Probability
+MATH	151		HM	1	Jamie Haddock	MATH	M 13:15;W 13:15	Probability
+MATH	151		PO	1	Johanna Hardin	1A5;5QUA;DSCI;MATH	M 9:00;W 9:00;F 9:00	Probability
+MATH	152		CM	1	Mark Huber	1A5;1P4;5QUA;DSCI;MATH	M 10:00;W 10:00;F 10:00	Statistical Inference
+MATH	152		HM	1	Harrison Li	1A5;5QUA;MATH	T 9:35;R 9:35	Statistical Inference
+MATH	153		PO	1	Gabriel Chandler	1A5;5QUA;MATH	T 14:45;R 14:45	Bayesian Statistics
+MATH	155		HM	1	Talithia Williams	1A5;5QUA;DSCI;MATH	T 8:10;R 8:10	Time Series
+MATH	158		PO	1	Alejandra Castillo	1A5;1P4;5QUA;MATH	M 10:00;W 10:00;F 10:00	Statistical Linear Models
+MATH	160		CM	1	Mark Huber	1A5;5QUA;DSCI;MATH	M 11:00;W 11:00;F 11:00	Monte Carlo Methods
+MATH	163		CM	1	Helen Wong	3MAT;5QUA;MATH	M 11:00;W 11:00	Quantum Computation
+MATH	168		HM	1	Tim Randolph	1A5;5QUA;MATH	M 9:35;W 9:35	Algorithms
+MATH	171		HM	1	Haydee Lindo	1A5;5QUA;MATH	T 14:45;R 14:45	Abstract Algebra I
+MATH	171		PO	1	Gizem Karaali	1A5;5QUA;MATH	M 11:00;W 11:00	Abstract Algebra I:Groups&Rings
+MATH	172		CM	1	Robert Cass	1A5;5QUA;MATH	M 9:35;W 9:35	Abstract Algebra II: Galois Thry
+MATH	173		PO	1	Stephan Garcia	1A5;5QUA;MATH	T 13:15;R 13:15	Advanced Linear Algebra
+MATH	176		PO	1	Edray Goins	1A5;5QUA;MATH	M 9:00;W 9:00;F 9:00	Algebraic Geometry
+MATH	178		HM	1	Haydee Lindo	1A5;5QUA;MATH	T 13:15;R 13:15	Commutative Algebra
+MATH	180		CM	1	Chiu-Yen Kao	1A5;5QUA;FINA;MATH	M 9:35;W 9:35	Partial Differential Equations
+MATH	181		PO	1	Adolfo Rumbos	1A5;5QUA;MATH	M 9:00;W 9:00;F 9:00	Dynamical Systems
+MATH	182		PZ	1	Shriya Nagpal	5QUA;MATH	T 11:00;R 11:00	Social Networks and Modeling Cli
+MATH	185		PO	1	Ami Radunskaya	1A5;5QUA;MATH	M 13:15;W 13:15	Methods in Modern Modeling
+MATH	188		CM	1	Michael O'Neill	1A5;5QUA;FINA;MATH	T 13:15;R 13:15	Game Theory
+MATH	189	AL	HM	1	Andrés Vindas Meléndez	MATH	M 13:15;W 13:15	Polyhedral Combinatorics
+MATH	189	AM	HM	1	Robert Sanchez	MATH	M 14:45;W 14:45	Numerical Differential Equations
+MATH	189	AN	HM	1	Harrison Li	MATH	T 13:15;R 13:15	Design & Analysis of Experiments
+MATH	189	D	HM	1	Francis Su	1A5;5QUA;MATH	M 9:35;W 9:35	Algebraic Topology
+MATH	190		CM	1	Sarah Cannon	3CC;MATH	M 16:15	Math Majors Seminar
+MATH	191		CM	1	Sarah Cannon	3CC;MATH	M 16:15	Math Majors Senior Seminar
+MATH	191		PO	1	Gizem Karaali	1SIR;MATH	F 13:15	Senior Thesis in Mathematics
+MATH	193		HM	1	Jon Jacobsen	MATH	T 11:00;T 8:10;R 8:10	Mathematics Clinic
+MATH	195		CM	1	Leonid Fukshansky	5QUA;5SJT;MATH	T 9:35;R 9:35	Advanced Topics in Mathematics
+MATH	196		SC	1	Christina Edholm			Mathematics Research I
+MATH	197		HM	10	Robert Sanchez	MATH	T 11:00	Senior Thesis in Mathematics
+MATH	197		HM	1	Lisette dePillis	MATH	T 11:00	Senior Thesis in Mathematics
+MATH	197		HM	2	Christina Edholm	MATH	T 11:00	Senior Thesis in Mathematics
+MATH	197		HM	3	Jamie Haddock	MATH	T 11:00	Senior Thesis in Mathematics
+MATH	197		HM	4	Dagan Karp	MATH	T 11:00	Senior Thesis in Mathematics
+MATH	197		HM	5	Haydee Lindo	MATH	T 11:00	Senior Thesis in Mathematics
+MATH	197		HM	6	Francis Su	MATH	T 11:00	Senior Thesis in Mathematics
+MATH	197		HM	7	Andrés Vindas Meléndez	MATH	T 11:00	Senior Thesis in Mathematics
+MATH	197		HM	8	Talithia Williams	MATH	T 11:00	Senior Thesis in Mathematics
+MATH	197		HM	9	David Harris	MATH	T 11:00	Senior Thesis in Mathematics
+MATH	197		SC	1	Christina Edholm			Mathematics Research II
+MATH	198		HM	2	Shanna Dobson	MATH	M 11:00	Undergraduate Mathematics Forum
+MATH	198		HM	1	Lisette dePillis	MATH	T 16:00	Undergraduate Mathematics Forum
+MATH	198		HM	3	Jamie Haddock	MATH	M 14:45	Undergraduate Mathematics Forum
+MATH	198		PZ	1	Bahar Acu	5QUA;MATH		Math Forum
+MATH	22		SC	1	Christopher Towse	1A5;2MTH;5QUA;MATH	M 13:15;W 13:15	Modern Mathematics
+MATH	30		CM	1	Bhaven Amritlal Mistry	1A5;1P3;2MTH;3MAT;5QUA;MATH	T 14:45;R 14:45	Calculus I
+MATH	30		CM	3	Zair Ibragimov	1A5;1P3;2MTH;3MAT;5QUA;MATH	T 11:00;R 11:00	Calculus I
+MATH	30		CM	2	Zair Ibragimov	1A5;1P3;2MTH;3MAT;5QUA;MATH	T 9:35;R 9:35	Calculus I
+MATH	30		CM	4	Leonid Fukshansky	1A5;1P3;2MTH;3MAT;5QUA;MATH	T 14:45;R 14:45	Calculus I
+MATH	30		PO	1	Ghassan Sarkis	1A5;1P3;2MTH;3MAT;5QUA;MATH;MOBI;NEUR	T 13:15;R 13:15	Calculus I
+MATH	30		PO	2	Registrar Staff	1A5;1P3;2MTH;3MAT;5QUA;MATH;MOBI;NEUR	M 10:00;W 10:00;F 10:00	Calculus I
+MATH	30		PZ	1	Puttipong Pongtanapaisan	1A5;2MTH;3MAT;5QUA;MATH	M 9:35;W 9:35	Calculus I
+MATH	30		PZ	2	Puttipong Pongtanapaisan	1A5;2MTH;3MAT;5QUA;MATH	M 13:15;W 13:15	Calculus I
+MATH	30		SC	1	Scripps Staff	1A5;1P3;2FYA;2MTH;3MAT;5QUA;MATH;NEUR	M 11:00;W 11:00;F 11:00	Calculus I
+MATH	31		CM	1	Sehun Jeong	1A5;1P3;2MTH;3MAT;5QUA;MATH	M 13:15;W 13:15	Calculus II
+MATH	31		CM	2	Sehun Jeong	1A5;1P3;2MTH;3MAT;5QUA;MATH	M 14:45;W 14:45	Calculus II
+MATH	31		PO	1	Max Hlavacek	1A5;1P3;2MTH;3MAT;5QUA;MATH;MOBI;NEUR	M 14:45;W 14:45	Calculus II
+MATH	31		PO	2	Jasmine Camero	1A5;1P3;2MTH;3MAT;5QUA;MATH;MOBI;NEUR	T 9:35;R 9:35	Calculus II
+MATH	31		PZ	1	Shriya Nagpal	1A5;1P3;2MTH;3MAT;5QUA;MATH	M 11:00;W 11:00	Calculus II
+MATH	31		PZ	2	Shriya Nagpal	1A5;1P3;2MTH;3MAT;5QUA;MATH	T 13:15;R 13:15	Calculus II
+MATH	31		SC	1	Winston Ou	1A5;1P3;2FYA;2MTH;3MAT;5QUA;MATH;NEUR	M 10:00;W 10:00;F 10:00	Calculus II
+MATH	32		CM	1	Robert Cass	1A5;1P3;2MTH;3MAT;5QUA;MATH	M 11:00;W 11:00	Calculus III
+MATH	32		PO	1	Konrad Aguilar	1A5;1P3;2MTH;3MAT;5QUA;MATH;NEUR	T 14:45;R 14:45	Calculus III
+MATH	32		PZ	1	David Bachman	1A5;1P3;2MTH;3MAT;5QUA;MATH	T 13:15;R 13:15	Calculus III
+MATH	32		SC	1	Christopher Towse	1A5;2FYA;2MTH;3MAT;5QUA;MATH;NEUR	M 10:00;W 10:00;F 10:00	Calculus III
+MATH	32	S	PO	1	Adam Yassine	1A5;5QUA;MATH;MOBI	M 14:45;W 14:45	Calc III w/Apps to the Sciences
+MATH	52		PZ	1	Puttipong Pongtanapaisan	1A5;2MTH;5QUA;MATH	M 11:00;W 11:00	Introduction to Statistics
+MATH	55		CM	1	Mark Huber	1A5;3MAT;5QUA;DSCI;MATH	M 9:00;W 9:00;F 9:00	Discrete Mathematics
+MATH	55		HM	1	Francis Su	1A5;5QUA;MATH	M 13:15;W 13:15	Discrete Mathematics
+MATH	55		HM	2	Michael Orrison	1A5;5QUA;MATH	M 14:45;W 14:45	Discrete Mathematics
+MATH	55		PZ	1	Bahar Acu	1A5;5QUA;MATH	T 9:35;R 9:35	Discrete Mathematics
+MATH	55		SC	1	Anie Chaderjian	1A5;2DS;5QUA;DSCI;MATH	T 11:00;R 11:00	Discrete Mathematics
+MATH	58		PO	1	Gabriel Chandler	1A5;1P4;2MTH;5QUA;MATH;NEUR	T 9:35;R 9:35;F 11:00	Intro to Statistics w/Lab
+MATH	58	B	PO	1	Alejandra Castillo	1A5;2MTH;5QUA;MATH	M 11:00;W 11:00;F 11:00	Intro to Biostatistics w/ lab
+MATH	60		CM	1	Helen Wong	1A5;3MAT;5QUA;DSCI;MATH	M 9:35;W 9:35	Linear Algebra
+MATH	60		CM	2	Asuman Aksoy	1A5;3MAT;5QUA;DSCI;MATH	M 13:15;W 13:15	Linear Algebra
+MATH	60		PO	1	Adolfo Rumbos	1A5;1P3;5QUA;DSCI;MATH	M 11:00;W 11:00;F 11:00	Linear Algebra
+MATH	60		PO	2	Ghassan Sarkis	1A5;1P3;5QUA;DSCI;MATH	T 14:45;R 14:45	Linear Algebra
+MATH	60		PO	3	Jasmine Camero	1A5;1P3;5QUA;DSCI;MATH	T 13:15;R 13:15	Linear Algebra
+MATH	60		PZ	1	Bahar Acu	1A5;5QUA;MATH	T 13:15;R 13:15	Linear Algebra
+MATH	60		SC	1	Anie Chaderjian	1A5;2DS;2FYA;5QUA;DSCI;MATH	T 9:35;R 9:35	Linear Algebra
+MATH	62		HM	1	Omid Khormali	1A5;5QUA;MATH	T 13:15;R 13:15	Introduction to Statistics
+MATH	62		HM	2	Omid Khormali	1A5;5QUA;MATH	T 14:45;R 14:45	Introduction to Statistics
+MATH	67		PO	1	Edray Goins	1A5;5QUA;MATH	M 11:00;W 11:00;F 11:00	Vector Calculus
+MATH	73		HM	1	Weiqing Gu	1A5;4COR;5QUA;MATH	M 8:10;W 8:10	Linear Algebra
+MATH	73		HM	2	Weiqing Gu	1A5;4COR;5QUA;MATH	M 9:35;W 9:35	Linear Algebra
+MATH	73		HM	3	Shanna Dobson	1A5;4COR;5QUA;MATH	M 8:10;W 8:10	Linear Algebra
+MATH	73		HM	4	Shanna Dobson	1A5;4COR;5QUA;MATH	M 9:35;W 9:35	Linear Algebra
+MATH	73		HM	5	Robert Sanchez	1A5;4COR;5QUA;MATH	M 8:10;W 8:10	Linear Algebra
+MATH	73		HM	6	Robert Sanchez	1A5;4COR;5QUA;MATH	M 9:35;W 9:35	Linear Algebra
+MATH	73		HM	7	Dagan Karp	1A5;4COR;5QUA;MATH	M 8:10;W 8:10	Linear Algebra
+MATH	73		HM	8	Dagan Karp	1A5;4COR;5QUA;MATH	M 9:35;W 9:35	Linear Algebra
+MCBI	118	A	HM	1	Matina Donaldson-Matasci;Lisette dePillis	5QUA;BIOL;CSCI;MATH;MCBI	T 9:35;R 9:35	Intro to Mathematical Biology
+MCBI	118	B	HM	1	Matina Donaldson-Matasci	5QUA;BIOL;CSCI;MATH;MCBI	T 9:35;R 9:35	Intro to Computational Biology
+MCBI	199		HM	1	Jessica Guo	BIOL;MATH;MCBI		Math/Comput Biology Colloquium
+MLLC	100		PZ	1	Faculty TBD	4HSS;5HUM;5IUL;5SJT;5SOC;5SRX;5WRI;MLLC	W 19:00	Lang and Community:Teaching ESL
+MLLC	122		PZ	1	Faculty TBD	4HSS;5HUM;5IUL;5SJT;5WRI;MLLC	T 13:15;R 13:15	Critical Analysis Through Lit
+MLLC	144		PZ	1	Faculty TBD	4HSS;5HUM;5SOC;MLLC	M 19:00	Adv Speech & Rhetoric: Debate
+MLLC	21		PZ	1	Faculty TBD;Juanita Aristizabal	4HSS;5HUM;MLLC	M 19:00;T 19:00;W 19:00;R 19:00	Vietnamese Language and Culture
+MOBI	188		PO	1	M. Negritto	1A4;MOBI	R 13:15;F 13:15	Adv Molecular Biology w/Lab
+MOBI	191	B	PO	1	M. Negritto	MOBI		Sr Libry Thesis-Res & Grant Prop
+MOBI	191	B	PO	2	Andre Cavalcanti	MOBI		Sr Libry Thesis-Res & Grant Prop
+MOBI	191	B	PO	3	Edward Crane	MOBI		Sr Libry Thesis-Res & Grant Prop
+MOBI	191	B	PO	4	Malkiat Johal	MOBI		Sr Libry Thesis-Res & Grant Prop
+MOBI	191	B	PO	5	Jane Liu	MOBI		Sr Libry Thesis-Res & Grant Prop
+MOBI	191	B	PO	6	Daniel Martinez	MOBI		Sr Libry Thesis-Res & Grant Prop
+MOBI	191	B	PO	7	Kaley McCluskey	MOBI		Sr Libry Thesis-Res & Grant Prop
+MOBI	191	B	PO	8	Jonathan Moore	MOBI		Sr Libry Thesis-Res & Grant Prop
+MOBI	191	B	PO	9	Daniel O'Leary	MOBI		Sr Libry Thesis-Res & Grant Prop
+MOBI	191	B	PO	10	Sara Olson	MOBI		Sr Libry Thesis-Res & Grant Prop
+MOBI	191	B	PO	11	Matthew Sazinsky	MOBI		Sr Libry Thesis-Res & Grant Prop
+MOBI	191	B	PO	12	Lenny Seligman	MOBI		Sr Libry Thesis-Res & Grant Prop
+MOBI	191	B	PO	13	Sharon Stranford	MOBI		Sr Libry Thesis-Res & Grant Prop
+MOBI	194	B	PO	1	M. Negritto	MOBI		Experimental Sen Thesis-2nd Sem.
+MOBI	194	B	PO	2	Andre Cavalcanti	MOBI		Experimental Sen Thesis-2nd Sem.
+MOBI	194	B	PO	3	Edward Crane	MOBI		Experimental Sen Thesis-2nd Sem.
+MOBI	194	B	PO	4	Malkiat Johal	MOBI		Experimental Sen Thesis-2nd Sem.
+MOBI	194	B	PO	5	Jane Liu	MOBI		Experimental Sen Thesis-2nd Sem.
+MOBI	194	B	PO	6	Daniel Martinez	MOBI		Experimental Sen Thesis-2nd Sem.
+MOBI	194	B	PO	7	Kaley McCluskey	MOBI		Experimental Sen Thesis-2nd Sem.
+MOBI	194	B	PO	8	Jonathan Moore	MOBI		Experimental Sen Thesis-2nd Sem.
+MOBI	194	B	PO	9	Daniel O'Leary	MOBI		Experimental Sen Thesis-2nd Sem.
+MOBI	194	B	PO	10	Sara Olson	MOBI		Experimental Sen Thesis-2nd Sem.
+MOBI	194	B	PO	11	Matthew Sazinsky	MOBI		Experimental Sen Thesis-2nd Sem.
+MOBI	194	B	PO	12	Lenny Seligman	MOBI		Experimental Sen Thesis-2nd Sem.
+MOBI	194	B	PO	13	Sharon Stranford	MOBI		Experimental Sen Thesis-2nd Sem.
+MS	115		PZ	1	Ming-Yuen Ma	1A1;4HSS;5HUM;MS	T 11:00;R 11:00	Sound, Art, and Power
+MS	124		PZ	1	Andrea Acosta	1A1;2RES;4HSS;5HUM;5IUG;MS	W 14:45	K-pop and Digital Culture
+MS	137		PO	1	Ryan Engley	1A1;4HSS;MS	F 13:15	Video Games in Memory
+MS	141		PZ	1	Elizabeth Affuso	5HUM;MS	M 14:45	Reality TV
+MS	148	H	PO	1	Zala Volcic	1A1;4HSS;MS	W 11:00;F 11:00	Media and Nationalism
+MS	172		HM	1	Isabel Balseiro	4HSA;4HSS;5HUM;AFRI;LAST;LIT;MS	T 8:10;R 8:10	Third Cinema
+MS	175		PO	1	Kevin Wynter	1A1;4HSS;5HUM;MS	M 13:15;W 19:00	"Horror" and The American Horror
+MS	175		PZ	1	Alessia Cecchet	4HSS;5HUM;5SJT;ART;MS	M 14:45	Animation: Art and Motion
+MS	183		PO	1	Kevin Wynter	1A1;4HSS;MS	M 19:00;F 19:00	Cinema and AI
+MS	190	S	JT	1	Ryan Engley	2THE;4HSS;MS	T 13:15;R 13:15	Spring Senior Seminar
+MS	190	S	JT	2	Jesse Lerner	2THE;4HSS;MS	T 13:15;R 13:15	Spring Senior Seminar
+MS	196		PZ	1	Elizabeth Affuso	4HSS;5HUM;MS		Media Internship
+MS	45		PZ	1	Jesse Lerner	1A6;4HSS;5HUM;MS	T 9:35;R 9:35	Documentary Media
+MS	49		PO	1	Mark Andrejevic	1A1;1P5;4HSS;5HUM;MS	T 9:35;R 9:35	Intro to Media Studies
+MS	49		PO	2	Mark Andrejevic	1A1;1P5;4HSS;5HUM;MS	T 13:15;R 13:15	Intro to Media Studies
+MS	49		PZ	1	Andrea Acosta	1A1;4HSS;5HUM;MS	T 11:00;R 11:00	Introduction to Media Studies
+MS	49		PZ	2	Andrea Acosta	1A1;4HSS;5HUM;MS	T 14:45;R 14:45	Introduction to Media Studies
+MS	50		PO	1	Andrew Long	1A1;4HSS;5HUM;MS	M 11:00;W 11:00;W 19:00	Introduction to Film
+MS	50		PZ	1	Ming-Yuen Ma	1A1;4HSS;5HUM;5IUG;MS	T 14:45;R 14:45	Intro to Film
+MS	52		PO	1	Zala Volcic	1A1;MS	W 13:15	Global Europe
+MS	55		SC	1	Vincent Roca	2FA;2FYA;4HSS;ART;MS	T 10:00;R 10:00	3D Modeling and Animation
+MS	57		SC	1	Vincent Roca	1A6;2FYA;4HSS;5HUM;ART;MS	T 13:15;R 13:15	Game Design
+MS	71		PZ	1	Edward Gonzalez	4HSS;5HUM;5SRX;MS	F 13:15	Creative Community Practices
+MS	73		PO	1	William Boyer	1A1;4HSS;5HUM;MS	T 14:45;R 14:45	Capitalism, Technology & Race
+MS	75		PO	1	Mark Andrejevic	1A1;4HSS;MS	M 13:15;W 19:00	Critical Theory and Pop Culture
+MS	75		PZ	1	Alessia Cecchet	4HSS;5HUM;ART;MS	W 14:45	Exploring Media Storytelling
+MS	79		PO	1	Andrew Long	1A1;4HSS;MS	M 13:15;W 13:15	Media and Counter Culture
+MS	82		SC	2	Carlin Wing	2FA;4HSS;5HUM;ART;MS	M 13:15;W 13:15	Introduction to Video Art
+MS	82		SC	1	Vivian Charlesworth	2FA;4HSS;5HUM;ART;MS	M 10:00;W 10:00	Introduction to Video Art
+MSL	101	B	CM	1	Bryanna Dunavan;Jonathan Allen	MSL	F 6:30;F 10:00	Basics of Leadership IB
+MSL	102	B	CM	1	Jonathan Allen;Bryanna Dunavan	3CC;LEAD;MSL	F 8:00;F 10:00	Mil Operations & Leadership IB
+MSL	103	B	CM	1	Bryanna Dunavan;Jonathan Allen	3CC;LEAD;MSL	F 6:15;F 10:00	Intermediate Leadership & Mgt IB
+MSL	104	A	CM	1	Bryanna Dunavan	3CC;LEAD;MSL	F 5:00	Adv Leadership & Management IA
+MSL	104	B	CM	1	Cameron Turner;Bryanna Dunavan	3CC;LEAD;MSL	F 6:15;F 10:00	Adv. Leadership & Management IB
+MSL	1	A	CM	1	Bryanna Dunavan;Aaron Montes;Cameron Turner	3CC;HIST;MSL	F 10:00	Amer Mil Hist; Civil War-Present
+MSL	99		CM	1	Jonathan Allen;Bryanna Dunavan	1PE;MSL;PE	T 6:30;R 6:30	Army Physical Training
+MUS	10		PO	1	Registrar Staff	1A6;3CC;4HSS;5HUM;MUS		Individual Instruction, Level I
+MUS	100		PO	1	Registrar Staff	1A6;3CC;4HSS;5HUM;MUS		Individual Instruction, Level II
+MUS	102		SC	1	David Cubek	1A1;2FA;4HSA;4HSS;5HUM;MUS	M 14:45;W 14:45	Music Theory II
+MUS	110	B	SC	1	Hao Huang	1A1;2FA;4HSS;5HUM;EURO;MUS	T 9:35;R 9:35	Music in Western Civilization II
+MUS	112		SC	1	Candida Jaquez	1A1;2FA;4HSS;5HUM;ANTH;MUS	T 14:45	Intro to Ethnomusicology
+MUS	120		SC	1	YouYoung Kang	1A1;2FA;4HSS;5HUM;MUS;RLST	M 13:15;W 13:15	Music in Christian Practice
+MUS	121		PO	1	Malachai Bandy	1A1;1WIR;2FA;4HSS;5HUM;MUS	T 9:35;R 9:35	Sem in Music Hist (Pre-1750)
+MUS	128		SC	1	YouYoung Kang	2FA;2FYA;4HSS;MUS	M 11:00;W 11:00	History of the Broadway Musical
+MUS	130		SC	1	Candida Jaquez	1A1;2FA;2RES;2WS;4HSS;5HUM;AGFS;AMST;CHST;FGSS;MUS	T 19:00	Rhythm & the Latina Body Politic
+MUS	135		HM	1	David Wilson	4HSA;4HSS;MUS	M 13:15;W 13:15	Music and Nationalism
+MUS	14		PO	1	Registrar Staff	1A6;MUS		Individual Instruction, Level I+
+MUS	140		PO	1	Genevieve Lee	3CC;4HSS;5HUM;MUS		Chamber Music
+MUS	145		HM	1	David Wilson	4HSA;4HSS;MUS	M 9:35;W 9:35	PopMusEastAsia: Political&SocHis
+MUS	170	F	SC	1	Scripps Staff	1A6;2FYA;4HSS;5HUM;MUS		Voice
+MUS	170	F	SC	2	Emily Thebaut	1A6;2FYA;4HSS;5HUM;MUS		Voice
+MUS	170	F	SC	3	Sean Stanton	1A6;2FYA;4HSS;5HUM;MUS		Voice
+MUS	170	H	SC	1	Scripps Staff	2FYA;3CC;4HSS;5HUM;MUS		Voice
+MUS	170	H	SC	2	Emily Thebaut	2FYA;3CC;4HSS;5HUM;MUS		Voice
+MUS	170	H	SC	3	Sean Stanton	2FYA;3CC;4HSS;5HUM;MUS		Voice
+MUS	171	F	SC	1	Hao Huang	2FYA;3CC;4HSS;5HUM;MUS		Piano
+MUS	171	F	SC	2	Jennie Jung	2FYA;3CC;4HSS;5HUM;MUS		Piano
+MUS	171	F	SC	3	Aron Kallay	2FYA;3CC;4HSS;5HUM;MUS		Piano
+MUS	171	H	SC	1	Hao Huang	2FYA;3CC;4HSS;5HUM;MUS		Piano
+MUS	171	H	SC	2	Jennie Jung	2FYA;3CC;4HSS;5HUM;MUS		Piano
+MUS	171	H	SC	3	Aron Kallay	2FYA;3CC;4HSS;5HUM;MUS		Piano
+MUS	172		SC	1	Rachel Huang	3CC;4HSS;5HUM;MUS		Chamber Music
+MUS	173		JM	1	Tzu Han Chen	2FYA;3CC;4HSA;4HSS;5HUM;MUS	M 19:00;W 19:00	Claremont Concert Choir
+MUS	175		JM	1	David Cubek	2FYA;3CC;4HSA;4HSS;5HUM;MUS	M 18:45	Claremont Concert Orchestra
+MUS	176		JM	1	Tzu Han Chen	2FYA;3CC;4HSA;4HSS;5HUM;MUS	M 17:30;W 17:30	Claremont Treble Singers
+MUS	177	F	SC	1	Rachel Huang	1A6;2FYA;4HSS;5HUM;MUS		Violin
+MUS	177	H	SC	1	Rachel Huang	3CC;4HSS;5HUM;MUS		Violin
+MUS	180	F	SC	1	Scripps Staff	3CC;4HSS;5HUM;MUS;THEA		Voice For Musical Theatre
+MUS	180	F	SC	2	Emily Thebaut	3CC;4HSS;5HUM;MUS;THEA		Voice For Musical Theatre
+MUS	180	F	SC	3	Sean Stanton	3CC;4HSS;5HUM;MUS;THEA		Voice For Musical Theatre
+MUS	180	H	SC	1	Scripps Staff	3CC;4HSS;5HUM;MUS;THEA		Voice For Musical Theatre
+MUS	180	H	SC	2	Emily Thebaut	3CC;4HSS;5HUM;MUS;THEA		Voice For Musical Theatre
+MUS	180	H	SC	3	Sean Stanton	3CC;4HSS;5HUM;MUS;THEA		Voice For Musical Theatre
+MUS	189		SC	1	Scripps Staff	3CC;4HSS;5HUM;MUS		Junior Recital
+MUS	189		SC	3	Sean Stanton	3CC;4HSS;5HUM;MUS		Junior Recital
+MUS	189		SC	2	Emily Thebaut	3CC;4HSS;5HUM;MUS		Junior Recital
+MUS	191		SC	2	Emily Thebaut	2THE;4HSS;5HUM;MUS		Senior Thesis in Music
+MUS	191		SC	3	Sean Stanton	2THE;4HSS;5HUM;MUS		Senior Thesis in Music
+MUS	191		SC	1	Hao Huang	2THE;4HSS;5HUM;MUS		Senior Thesis in Music
+MUS	192	H	PO	1	Melissa Givens	MUS		Senior Project
+MUS	20		PO	1	Registrar Staff	1A6;3CC;4HSS;5HUM;MUS		Individual Instruction, Level II
+MUS	31		PO	1	Donna Di Grazia	1A6;3CC;4HSS;5HUM;MUS	T 18:30;R 18:30	Pomona College Choir
+MUS	32		PO	1	Donna Di Grazia	1A6;3CC;4HSS;5HUM;MUS	T 11:10;R 16:10	Pomona College Glee Club
+MUS	33		PO	1	Eric Lindholm	1A6;3CC;4HSS;5HUM;MUS	T 18:30;R 18:30	Pomona College Orchestra
+MUS	35		PO	1	Graydon Beeks	1A6;3CC;4HSS;5HUM;MUS	M 18:30;W 18:30	Pomona College Band
+MUS	37		PO	1	Barbara Catlin	1A6;3CC;4HSS;5HUM;MUS	T 16:15;R 16:15	Jazz Ensemble
+MUS	4		PO	1	Alfred Cramer	1A1;1P5;2FA;4HSS;5HUM;MUS	M 10:00;W 10:00;F 10:00	Materials of Music
+MUS	40		PO	1	Genevieve Lee	3CC;4HSS;5HUM;MUS		Chamber Music
+MUS	41		PO	1	Nyoman Wenten	1A6;3CC;4HSS;5HUM;ASIA;MUS	M 16:15	Balinese Gamelan Ensemble
+MUS	42	B	PO	1	Patrick Addington	1A6;3CC;4HSS;5HUM;MUS	M 18:30	Afro-Cuban Music Ensemble
+MUS	51		PO	1	Malachai Bandy	1A1;2FA;4HSS;5HUM;MUS	T 13:15;R 13:15	Engaging Music
+MUS	60		PO	1	Barbara Catlin	1A1;1P5;2FA;4HSS;5HUM;AMST;MUS	T 14:45;R 14:45	History of Jazz
+MUS	65		PO	1	Gibb Schreffler	1A1;2FA;4HSS;5HUM;ASIA;MUS	T 13:15;R 13:15	Introduction to World Music
+MUS	7		PO	1	Aron Kallay	1A6;3CC;4HSS;5HUM;MUS		Group Piano
+MUS	7		PO	2	Aron Kallay	1A6;3CC;4HSS;5HUM;MUS	M 14:45;W 14:45	Group Piano
+MUS	71		PO	1	Gibb Schreffler	1A1;1SIR;2FA;4HSS;5HUM;ASIA;MES;MUS	M 14:45;W 14:45	Music in Punjabi Culture
+MUS	72		SC	1	Russell Knight	3CC;4HSS;5HUM;MUS	F 13:15	Musicianship II
+MUS	8		PO	1	Connie Sheu	1A6;3CC;4HSS;5HUM;MUS	T 9:35;R 9:35	Group Guitar
+MUS	8		PO	2	Connie Sheu	1A6;3CC;4HSS;5HUM;MUS	T 10:40;R 10:40	Group Guitar
+MUS	80		PO	1	Anh Dang Minh Vu	1A1;1P5;2FA;4HSS;5HUM;MUS	M 10:00;W 10:00;F 10:00	Music Theory I
+MUS	80	L	PO	1	Ursula Kleinecke	4HSS;5HUM;MUS	T 8:30;R 8:30	Lab, Theory I
+MUS	80	L	PO	2	Rosa Li	4HSS;5HUM;MUS	M 11:00;W 11:00	Lab, Theory I
+MUS	81		JM	1	Russell Knight	1A1;2FA;2FYA;4HSA;4HSS;5HUM;MUS	M 13:15;W 13:15	Intro to Music in  Western World
+MUS	82		PO	1	Christopher Rockwell	1A1;1P5;1SIR;2FA;4HSS;5HUM;MUS	M 13:15;W 13:15	Advanced Music Theory Topics
+MUS	82	L	PO	1	Linda Dallimore	4HSS;5HUM;MUS	T 8:30;R 8:30	Lab, Advanced Topics in Theory
+MUS	85		SC	1	Jennie Jung	2FYA;3CC;4HSS;5HUM;MUS		Group Piano
+MUS	85		SC	2	Aron Kallay	2FYA;3CC;4HSS;5HUM;MUS		Group Piano
+MUS	85		SC	3	Nicolas Gerpe	2FYA;3CC;4HSS;5HUM;MUS		Group Piano
+MUS	85		SC	4	Nicolas Gerpe	2FYA;3CC;4HSS;5HUM;MUS		Group Piano
+MUS	85		SC	5	Nicolas Gerpe	2FYA;3CC;4HSS;5HUM;MUS		Group Piano
+MUS	89		SC	1	Emily Thebaut	2FYA;3CC;4HSS;5HUM;MUS		Group Voice
+MUS	89		SC	2	Sean Stanton	2FYA;3CC;4HSS;5HUM;MUS		Group Voice
+MUS	92		PO	1	Alfred Cramer	1A1;2FA;4HSS;5HUM;LGCS;MUS	M 13:15;W 13:15	Linguistic Elements of Music
+MUS	93		PO	1	Anh Dang Minh Vu	1A1;MUS	M 14:45;W 14:45	Music Comp in Trad and Pop Forms
+MUS	95		PO	1	Christopher Rockwell	1A1;1SIR;4HSS;5HUM;MUS	M 11:00;W 11:00	Musical Mathematics
+NEUR	100		KS	1	Gautam Agarwal	2DS;2MTH;DSCI;NEUR	T 11:00;R 11:00	Statistics for Neuroscience
+NEUR	101	B	PO	1	Richard Lewis	1A4;5NAT;NEUR	T 9:35;R 9:35	Human Brain: Neurons-Behav w/Lab
+NEUR	101	BL	PO	1	Richard Lewis	5NAT;NEUR	W 13:15	Lab, Human Brain
+NEUR	101	BL	PO	2	Richard Lewis	5NAT;NEUR	R 13:15	Lab, Human Brain
+NEUR	103		KS	1	Sandra Watson	5NAT;NEUR	M 11:00;W 11:00	Neurobiol Motiv,Reward,Addiction
+NEUR	118		PO	1	Benjamin Rosenberg	1A4;5NAT;LGCS;NEUR	T 9:35;R 9:35;R 13:15	Neuroimaging with fMRI
+NEUR	123		PO	1	Jonathan King	1A4;1SIR;5NAT;NEUR	W 11:00;F 11:00	The Stressed Brain
+NEUR	140		PO	1	Louise Ince	1A4;NEUR	M 11:00;W 11:00	The Rhythmic Brain w/Lab
+NEUR	140	L	PO	1	Louise Ince	NEUR	T 13:15	Laboratory, The Rhythmic Brain
+NEUR	140	L	PO	2	Louise Ince	NEUR	R 13:15	Laboratory, The Rhythmic Brain
+NEUR	147	L	KS	1	Sandra Watson	5NAT;NEUR	M 13:15	Adv. Lab in Neuroscience
+NEUR	148	L	KS	1	Xiao Zhang	1A4;5NAT;NEUR	M 9:35;W 9:35;W 13:15	Cell and Molecular Neuroscience
+NEUR	149		KS	1	Tessa Solomon-Lane	1A4;5NAT;NEUR	M 9:35;W 9:35	Systems & Behavioral Neuroscienc
+NEUR	151		PO	1	Yuqing Zhu	1A4;NEUR	R 13:15	Neural Computation
+NEUR	155	L	KS	1	Gautam Agarwal	1A4;2DS;5NAT;BIOL;DSCI;NEUR	R 13:15	Topics in Computational Neuro
+NEUR	168		PO	1	Elizabeth Glater	1A4;1WIR;5NAT;BIOL;MOBI;NEUR	T 9:35;R 9:35	Genes and Behavior w/ Lab
+NEUR	168	L	PO	1	Elizabeth Glater	5NAT;NEUR	T 13:15	Genes and Behavior Lab
+NEUR	172		PO	1	Ricardo Frausto	1A4;NEUR	M 13:15	Context Shapes Behavior
+NEUR	188	L	KS	1	Kyle Jay	1A4;2THE;5NAT;NEUR		Senior Thesis Proj Neuroscience
+NEUR	190	L	KS	1	Kyle Jay	2THE;NEUR		Senior Experimental Thesis
+NEUR	191		KS	3	Christopher Dettmar	2THE;NEUR	W 14:45	One-Sem Thesis in Neuroscience
+NEUR	191		KS	1	Kyle Jay	2THE;NEUR	M 13:15	One-Sem Thesis in Neuroscience
+NEUR	191		KS	2	Xiao Zhang	2THE;NEUR	T 13:15	One-Sem Thesis in Neuroscience
+NEUR	191		PO	1	Shannon Burns	NEUR		Senior Library Thesis
+NEUR	191		PO	2	Ricardo Frausto	NEUR		Senior Library Thesis
+NEUR	191		PO	3	Elizabeth Glater	NEUR		Senior Library Thesis
+NEUR	191		PO	4	Louise Ince	NEUR		Senior Library Thesis
+NEUR	191		PO	5	Jonathan King	NEUR		Senior Library Thesis
+NEUR	191		PO	6	Richard Lewis	NEUR		Senior Library Thesis
+NEUR	191		PO	7	Benjamin Rosenberg	NEUR		Senior Library Thesis
+NEUR	191		PO	8	Yuqing Zhu	NEUR		Senior Library Thesis
+NEUR	192		PO	1	Jonathan King	NEUR	M 13:15	Neuroscience Senior Project
+NEUR	194	B	PO	1	Shannon Burns	NEUR		Senior Experimental Thesis
+NEUR	194	B	PO	2	Ricardo Frausto	NEUR		Senior Experimental Thesis
+NEUR	194	B	PO	3	Elizabeth Glater	NEUR		Senior Experimental Thesis
+NEUR	194	B	PO	4	Louise Ince	NEUR		Senior Experimental Thesis
+NEUR	194	B	PO	5	Jonathan King	NEUR		Senior Experimental Thesis
+NEUR	194	B	PO	6	Richard Lewis	NEUR		Senior Experimental Thesis
+NEUR	194	B	PO	7	Benjamin Rosenberg	NEUR		Senior Experimental Thesis
+NEUR	194	B	PO	8	Yuqing Zhu	NEUR		Senior Experimental Thesis
+NEUR	196		KS	1	Scripps Staff	3CC;5NAT;BIOL;CHEM;EA;NEUR;PHYS		Natural Science Research I
+NEUR	197		KS	1	Scripps Staff	3CC;5NAT;BIOL;CHEM;EA;NEUR;PHYS		Natural Science Research II
+NEUR	42		PO	1	Yuqing Zhu	1A4;NEUR	M 11:00;W 11:00	Seeing & Believing
+NEUR	48		PO	1	Ricardo Frausto	1A4;NEUR	T 9:35;R 9:35	The Hungry Brain
+NEUR	95	L	JT	1	Scripps Staff;Thomas Borowski;Brian Keeley;Michael Spezio;Tessa Solomon-Lane	1A4;2NS;3SCI;5NAT;BIOL;COGS;NEUR;NSCI;PSYC	T 9:35;R 9:35;R 13:30	Foundations of Neuroscience
+ORST	102		PZ	1	Jill Jensen	5HUM;5SJT;5SOC;CGS;ORST	M 11:00;W 11:00	Global Leadership
+ORST	110		PZ	1	Barbara Junisbai	1A2;4HSS;5SJT;5SOC;5SRX;ORST	R 19:00	Fieldwork in Organizations
+ORST	135		PZ	1	Jeffrey Lewis	1A2;4HSS;5SOC;ORST;PSYC	T 13:15;R 13:15	Organizational Behavior
+ORST	148		PZ	1	Jeffrey Lewis	1A2;4HSS;5SOC;ORST	T 14:45	Nature of Work
+ORST	151		PZ	1	Barbara Junisbai	5IUL;5SJT;5SOC;5SRX;CASA;GLAS;ORST	F 13:15	Participatory Action Research
+ORST	170		PZ	1	Jill Jensen	1A2;5SOC;ORST	M 13:15	Science & Tech in Organizations
+ORST	50		PZ	1	Jeffrey Lewis	1A2;4HSS;5SOC;ORST	T 11:00;R 11:00	Organizational Life
+PE	10		PO	1	Kirk Reynolds	1PE;PE	F 10:00	Hiking/Geocaching
+PE	100		JP	1	William Walkenbach	4PTC;CMS;PE		Baseball Team
+PE	105		JP	1	Ken Scalmanini	4PTC;CMS;PE		Basketball Team-Men
+PE	107		JP	1	Chanel Murchison	4PTC;CMS;PE		Basketball Team-Women
+PE	115		JP	1	Charles Griffiths	4PTC;CMS;PE		Diving Team-Men/Women
+PE	11	A	JP	1	Edward Cartee	1PE;PE	T 10:00;R 10:00	Run-Walk-Jog
+PE	12		JP	1	Christopher Sundberg	1PE;PE		Run with the Dean
+PE	125		JP	1	Mitchell Fedorka	4PTC;CMS;PE		Golf Team-Men
+PE	125	W	PO	1	Alexander Rodriguez	1PE;PE		Vars Team: Water Polo Women
+PE	127		JP	1	Lexi Nielsen	4PTC;CMS;PE		Golf Team-Women
+PE	130		JP	1	Lauren Uhr	4PTC;CMS;PE		Lacrosse Team-Women
+PE	130	M	PO	1	Charles Katsiaficas	1PE;PE		Vars Team: Basketball Men
+PE	130	W	PO	1	Alaina Woo	1PE;PE		Vars Team: Basketball Women
+PE	137		JP	1	Skania Valencia	4PTC;CMS;PE		Softball Team-Women
+PE	140	M	PO	1	Jean-Paul Gowdy	1PE;PE		Vars Team: Swim/Diving Men
+PE	140	W	PO	1	Jean-Paul Gowdy	1PE;PE		Vars Team: Swim/Diving Women
+PE	145		JP	1	Charles Griffiths	4PTC;CMS;PE		Swimming Team-Men/Women
+PE	15		JP	1	Charles Griffiths	1PE;PE	T 11:00;R 11:00	Swim Conditioning
+PE	15		JP	2	Charles Griffiths	1PE;PE		Swim Conditioning
+PE	15		PO	1	Alex La	1PE;PE	M 10:00;W 10:00	Swim Fitness
+PE	150		JP	1	Paul Settles	4PTC;CMS;PE		Tennis Team-Men
+PE	150		PO	1	Frank Pericolosi	1PE;PE		Vars Team: Baseball
+PE	152		JP	1	David Schwarz	4PTC;CMS;PE		Tennis Team-Women
+PE	155		JP	1	Glenn Stewart	4PTC;CMS;PE		Track & Field-Men/Women
+PE	155	M	PO	1	Registrar Staff	1PE;PE		Vars Team: Golf Men
+PE	155	W	PO	1	Registrar Staff	1PE;PE		Vars Team: Golf Women
+PE	16		PO	1	William Swartz	1PE;PE	M 13:15;W 13:15	Weight Training
+PE	16		PO	2	William Swartz	1PE;PE	M 14:45;W 14:45	Weight Training
+PE	160	W	PO	1	Sarah Queener	1PE;PE		Vars Team: Lacrosse Women
+PE	165		PO	1	Joanne Ferguson	1PE;PE		Vars Team: Softball
+PE	166		JP	1	Gregory Lonzo	4PTC;CMS;PE		Water Polo Team-Women
+PE	170	M	PO	1	Steve Bickham	1PE;PE		Vars Team: Tennis Men
+PE	170	W	PO	1	Michael Morgan	1PE;PE		Vars Team: Tennis Women
+PE	175	M	PO	1	Amber Williams	1PE;PE		Vars Team: Track & Field Men
+PE	175	W	PO	1	Amber Williams	1PE;PE		Vars Team: Track & Field Women
+PE	18		JP	1	Brian Weir	1PE;PE	T 16:30;R 16:30	Self-Defense
+PE	18		PO	1	Clint Moore	1PE;PE	M 11:00;W 11:00	Weight Training & Cardio
+PE	18		PO	2	Alaina Woo	1PE;PE	T 8:35;R 8:35	Weight Training & Cardio
+PE	19		PO	1	Michael Morgan	1PE;PE	M 6:50;W 6:50	Circuit Strength Training
+PE	1	D	PO	1	Amber Williams	1PE;PE	M 11:00;W 11:00	Cardio Kickboxing
+PE	2		PO	1	Marisa Gamans	1PE;PE	M 10:00;W 10:00	Pilates Method
+PE	20	B	PO	1	Julie Smith	1PE;PE	T 10:00;R 10:00	Body&Strength Interval Training
+PE	21		JP	1	Winston Ou	1PE;PE	M 16:00;F 16:00	Kokikai-ryu Aikido
+PE	211		JP	1	Randall Town	PE	R 19:00;U 14:00	Tennis Club
+PE	220		JP	1	Randall Town	PE		Equestrian Club
+PE	225		JP	1	John Faranda	PE		Lacrosse Club-Men
+PE	22	A	PO	1	Tracy Brennan	1PE;PE	T 13:15;R 13:15	Yoga - I
+PE	22	A	PO	2	Tracy Brennan	1PE;PE	F 10:00	Yoga - I
+PE	23		PO	1	Karen May	1PE;PE	T 19:00	Yoga - Kundalini
+PE	230		JP	1	Jeremy Ognall	PE	T 17:00;W 17:00	Rugby Club-Touch or Full-Contact
+PE	232		JP	1	Evan Wollen	PE		Rugby Club-Women
+PE	237		JP	1	Randall Town	PE		Soccer Club-Women
+PE	240		JP	1	Randall Town	PE		Ultimate Frisbee-Men
+PE	242		JP	1	Randall Town	PE		Ultimate Frisbee-Women
+PE	245		JP	1	Randall Town	PE		Volleyball Club-Men
+PE	247		JP	1	Randall Town	PE	S 10:00;T 19:00;R 19:00	Volleyball Club-Women
+PE	25		JP	1	Christopher Becker	1PE;PE	T 18:00;R 18:00	Karate-Shotokan
+PE	25		PO	1	Clint Moore	1PE;PE	M 9:00;W 9:00	Introduction to the Weight Room
+PE	25		PO	2	Charles Katsiaficas	1PE;PE	M 10:00;W 10:00	Introduction to the Weight Room
+PE	250		JP	1	Randall Town	PE		Ski and Snowboard Club
+PE	255		JP	2	Randall Town	PE		Basketball Club-Men
+PE	257		JP	1	Randall Town	PE		Basketball Club-Women
+PE	26		PO	1	Ty Aponte	1PE;PE	M 19:00;W 19:00	Shotokan Karate
+PE	26	A	PO	1	Ty Aponte	1PE;PE	M 20:00;W 20:00	Shotokan Karate Int/Adv
+PE	29		PO	1	Marisa Gamans	1PE;PE	M 11:00;W 11:00	Pilates-Yoga Blend
+PE	29		PO	2	Marisa Gamans	1PE;PE	T 10:00;R 10:00	Pilates-Yoga Blend
+PE	29	A	JP	1	Kin Lam	1PE;PE	M 17:35	Tai Chi - Beginning
+PE	29	A	JP	2	Kin Lam	1PE;PE	T 16:15	Tai Chi - Beginning
+PE	29	C	JP	1	Kin Lam	1PE;PE	M 16:15	Tai Chi-Sword Class
+PE	29	C	JP	2	Kin Lam	1PE;PE	T 14:50	Tai Chi-Sword Class
+PE	3		PO	1	Alaina Woo	1PE;PE	T 9:35;R 9:35	Introduction to Fitness
+PE	30		JP	1	Damian Ross	1PE;PE	T 13:00	Fly Fishing
+PE	30		PO	1	Jodi Postlmayr	1PE;PE	T 15:10;R 15:10	Line Dancing
+PE	32		PO	1	Don Sevilla	1PE;PE	T 21:00;R 21:00	Dance - Hip Hop
+PE	33	B	PO	1	Denise Machin	1PE;PE	M 21:00;W 21:00	Dance - Intl Latin Intermediate
+PE	35	B	PO	1	Denise Machin	1PE;PE	F 13:15	Dance - Night Club
+PE	37	B	PO	1	Denise Machin	1PE;PE	M 20:00;W 20:00	Dance - Inter American Smooth
+PE	37	C	PO	1	Denise Machin	1PE;PE	M 18:00;W 18:00	Dance- American Smooth Advanced
+PE	38	A	PO	1	Denise Machin	1PE;PE	M 19:00;W 19:00	Dance-Intl Ballroom Dance Beg
+PE	4		JP	1	Don Sevilla	1PE;PE	U 19:00	Breakdancing/Hip Hop
+PE	40		JP	1	Randall Town	1PE;PE	M 11:00;W 11:00	Archery
+PE	40		PO	1	John Walsh	1PE;PE	M 9:00;W 9:00	Pickleball - Beginner
+PE	40		PO	2	Miranda Armstrong	1PE;PE	T 14:45;R 14:45	Pickleball - Beginner
+PE	40		PO	3	Sylvia Queener	1PE;PE	F 10:00	Pickleball - Beginner
+PE	40	A	PO	1	Miranda Armstrong	1PE;PE	T 13:15;R 13:15	Pickleball - Intermediate
+PE	41		JP	1	Gregory Lonzo	1PE;PE	M 10:00;W 10:00	Badminton
+PE	41		JP	2	William Walkenbach	1PE;PE	T 10:00;R 10:00	Badminton
+PE	42		JP	1	Ken Scalmanini	1PE;PE	M 11:00;W 11:00	Basketball Skills & Conditioning
+PE	43		JP	1	Christopher Sundberg	1PE;PE	R 21:00	Basketball
+PE	45		JP	1	Kurt Vlasich	1PE;PE	M 10:00;W 10:00	Pickleball
+PE	45		JP	2	Chanel Murchison	1PE;PE	M 11:00;W 11:00	Pickleball
+PE	47		JP	1	Kelsey Robertson	PE	T 16:00;R 16:00	Flag Football
+PE	48		JP	1	Lexi Nielsen	1PE;PE	T 10:00;R 10:00	Golf
+PE	48		JP	2	Mitchell Fedorka	1PE;PE	M 9:00;W 9:00	Golf
+PE	48		PO	1	Bernard Hoffrogge	1PE;PE	M 14:45;W 14:45	Badminton
+PE	5		JP	1	Kyle Sweeney	1PE;PE		Fitness Walking
+PE	51		PO	1	Joseph Gonzalez	PE	T 9:35;R 9:35	Care & Prev of Athletic Injuries
+PE	55	A	PO	1	Paul Rosse	1PE;PE	M 13:30;W 13:30	Fencing I
+PE	55	B	PO	1	Paul Rosse	1PE;PE	M 14:45;W 14:45	Fencing II
+PE	56		JP	1	Edward Cartee	1PE;PE	T 11:00;R 11:00	Soccer Int/Adv
+PE	56	E	JP	1	David Nolan	PE	M 11:00;W 11:00	Futsal (indoor soccer)
+PE	57	E	JP	1	Lauren Uhr	1PE;PE		Independent Fitness
+PE	59		JP	1	Glenn Stewart	1PE;PE	W 10:00;F 10:00	Ping Pong
+PE	5	A	JP	1	Marina Muncan	1PE;PE	T 9:35;R 9:35	Couch to 5K
+PE	5	D	JP	1	Ken Scalmanini	1PE;PE		Hiking
+PE	5	F	JP	1	Chanel Murchison	1PE;PE	M 10:00;W 10:00	Walking for Wellness
+PE	60	C	JP	1	David Schwarz	1PE;PE	M 9:00;W 9:00	Tennis-Advanced
+PE	62	B	JP	1	Kurt Vlasich	1PE;PE	T 11:00;R 11:00	Volleyball-Adv
+PE	69		PO	1	Registrar Staff	1PE;PE	F 13:15	Soccer
+PE	6	B	PO	1	Caleb Millikan	1PE;PE	M 11:00;W 11:00	TRX-Total Body Resistance
+PE	7		JP	1	Marina Muncan	1PE;PE	T 11:00;R 11:00	Cardio Fitness
+PE	7		PO	1	Jean-Paul Gowdy	1PE;PE	T 9:35;R 9:35	Triathlon Training
+PE	73		JP	1	Ana Dorrance	1PE;PE	T 19:30	Intro to Meditation
+PE	73		PO	1	Brian Carroll	1PE;PE	F 13:15	Basketball: Full Court 5 on 5
+PE	73	D	JP	1	Ana Dorrance	1PE;PE	T 17:30	Mindfulness-Based Emotnl Intlgnc
+PE	74		JP	1	Steve Hsu	1PE;PE	M 20:00	Yoga-Power
+PE	75	A	PO	1	Alexander Rodriguez	1PE;PE	T 10:00;R 10:00	Swimming - Beginning
+PE	75	B	PO	1	Jenel Lopez	1PE;PE	T 13:15;R 13:15	Swimming - Intermediate
+PE	76	A	PO	1	Alexandria Iannone	1PE;PE	M 13:15;W 13:15	Table Tennis - Beginning
+PE	77	A	PO	1	John Walsh	1PE;PE	M 11:00;W 11:00	Tennis - Beginning
+PE	77	B	PO	1	Michael Morgan	1PE;PE	M 13:15;W 13:15	Tennis - Intermediate
+PE	77	D	PO	1	Steve Bickham	1PE;PE	F 10:00	Advanced Tennis - Match Play
+PE	79		PO	1	Cassidy Gonzales	1PE;PE	T 14:45;R 14:45	Volleyball
+PE	80		JP	1	David Nolan	1PE;PE	T 11:00;R 11:00	Free Weights
+PE	82		JP	1	Skania Valencia	1PE;PE		Weights-Nakasone Fitness Room
+PE	84		JP	1	Ken Scalmanini	1PE;PE		Weights-Free Weights
+PE	85		PO	1	Valerie Townsend	1PE;PE		Adapted Physical Education
+PE	86		JP	1	Kyle Sweeney	1PE;PE	T 8:00;R 8:00	Adv Weights & Power Training
+PE	87		PO	1	Joanne Ferguson	1PE;PE	T 13:15;R 13:15	Fitness & Wellness
+PE	9		PO	1	Emmanuelle De Lira	1PE;PE	M 10:00;W 10:00	Jogging/Running
+PE	95	AA	JP	1	Yolanda Macias;Rita Inchausti	1PE;PE		Studio: The Body Center-Pilates
+PE	95	B	JP	1	Tracy Brennan	1PE;PE	T 17:45;R 17:45	Studio: Claremont Yoga
+PE	95	B	JP	2	Tracy Brennan	1PE;PE	F 18:00	Studio: Claremont Yoga
+PE	95	B	JP	3	Tracy Brennan	1PE;PE	M 19:00;W 19:00	Studio: Claremont Yoga
+PE	95	B	JP	4	Tracy Brennan	1PE;PE	U 18:00;F 18:00	Studio: Claremont Yoga
+PE	95	B	JP	5	Tracy Brennan	1PE;PE		Studio: Claremont Yoga
+PE	95	B	JP	6	Tracy Brennan	1PE;PE		Studio: Claremont Yoga
+PE	95	BA	JP	1	Tracy Brennan	1PE;PE		Studio: Claremont Yoga-Unlimited
+PE	95	CB	JP	1	Johannah Bradley	1PE;PE	M 16:30;T 16:30	Studio: Mpower Yoga-Pilates
+PE	95	CC	JP	1	Johannah Bradley	1PE;PE	M 18:00;W 18:00	Studio: Mpower Yoga-Sculpt
+PE	95	CD	JP	1	Johannah Bradley	1PE;PE	M 19:15;W 19:15	Studio: Mpower Yoga-Power
+PE	95	CE	JP	1	Johannah Bradley	1PE;PE	T 15:00;R 15:00	Studio: Mpower Yoga-Gentle
+PE	95	DA	JP	1	Rusty Berry	1PE;PE		Studio: SCUBA - Beginner
+PE	95	DB	JP	1	Rusty Berry	1PE;PE		Studio: SCUBA - Adv Open Water
+PE	95	DB	JP	2	Rusty Berry	1PE;PE		Studio: SCUBA - Adv Open Water
+PE	95	DC	JP	1	Rusty Berry	1PE;PE		Studio: SCUBA-FreeDive Spearfish
+PE	95	FC	JP	1	Vanessa Gomez Hauck	1PE;PE		Studio: SweatLogic -Hot Pilates
+PE	95	G	JP	1	Bernadette LeGrant	PE		Studio: Fit Rituals
+PE	95	H	JP	1	Anne Ebele	1PE;PE		Studio: Hot Yoga Clrmt
+PE	95	J	JP	1	Jaso Sanchez	1PE;PE		Studio: Brazilian Jiu Jitsu
+PE	95	M	JP	1	Gary Goltz	1PE;PE		Studio: Goltz Judo
+PE	95	N	JP	1	Jodi Day	1PE;PE	M 19:00;W 19:00	Studio: Day Fitness
+PE	95	N	JP	2	Jodi Day	1PE;PE	T 19:00;R 19:00	Studio: Day Fitness
+PE	95	NA	JP	1	Jodi Day	PE	T 6:00;R 6:00	Studio: Day Fitness-Climb
+PE	95	NB	JP	1	Jodi Day	PE	T 18:00;R 18:00	Studio: Day Fitness-Strength
+PE	95	NB	JP	2	Jodi Day	PE	T 5:00;R 5:00	Studio: Day Fitness-Strength
+PE	95	NB	JP	3	Jodi Day	PE	T 7:00;R 7:00	Studio: Day Fitness-Strength
+PE	95	NB	JP	4	Jodi Day	PE	M 17:00;W 17:00	Studio: Day Fitness-Strength
+PE	95	NC	JP	1	Jodi Day	1PE;PE	M 18:00;W 18:00	Studio: Day Fitness-Pilates
+PE	95	OA	JP	1	Christina Yassa	PE		Studio: House of Pole Fitness
+PE	9	A	PO	1	Charles Katsiaficas	1PE;PE	M 9:00;W 9:00	Walking: Get your steps in
+PE	9	A	PO	2	Frank Pericolosi	1PE;PE	T 10:00;R 10:00	Walking: Get your steps in
+PE	9	A	PO	3	Valerie Townsend	1PE;PE	T 15:10;R 15:10	Walking: Get your steps in
+PHIL	1		PO	1	Michael Green	1A3;1P10;1WIR;2LT;4HSS;5HUM;PHIL	M 11:00;W 11:00	Problems of Philosophy
+PHIL	1		PO	2	Peter Thielke	1A3;1P10;1WIR;2LT;4HSS;5HUM;PHIL	T 14:45;R 14:45	Problems of Philosophy
+PHIL	101	D	CM	1	Suzanne Obdrzalek	2LT;4HSS;5HUM;PHIL	M 13:15;W 13:15	Stoics, Skeptics, and Epicureans
+PHIL	125		JT	1	Lucas Bang;Brian Keeley	4HSS;5HUM;COGS;CSCI;PHIL;STS	W 14:45	Design, Comp. & Human Experience
+PHIL	131		SC	1	Yuval Avnur	2LT;4HSS;PHIL	T 11:00;R 11:00	Wittgenstein
+PHIL	135		CM	1	Amy Kind	1A3;2LT;4HSS;5HUM;LGCS;NEUR;PHIL	M 14:45;W 14:45	Philosophy of Mind
+PHIL	141		CM	1	Kevin Busch	1A3;2LT;4HSS;5HUM;PHIL	T 16:15;R 16:15	Free Will, Respons, Determinism
+PHIL	144		SC	1	Martin Glazier	1A5;2FYA;2MTH;4HSS;5QUA;PHIL	T 13:15;R 13:15	Logic
+PHIL	150		SC	1	Susan Castagnetto	1A3;2FYA;2LT;2WS;4HSS;5HUM;5IUL;AGFS;FGSS;GWFS;GWS;PHIL	T 14:45;R 14:45	Philosophy of Feminism
+PHIL	158		CM	1	Rima Basu	1A3;2LT;3ETH;3HHR;3PPO;4HSS;5HUM;LEAD;PHIL	T 14:45;R 14:45	Ethical Theory
+PHIL	160		SC	1	Rivka Weinberg	1A3;2FYA;2LT;4HSS;5HUM;PHIL	M 9:35;W 9:35	Ethical Theory
+PHIL	163		PO	1	Andrew Law	1A3;2MTH;4HSS;5HUM;CSCI;MATH;PHIL	T 9:35;R 9:35	Advanced Logic
+PHIL	164		CM	1	Joseph Frigault	1A3;2LT;3ETH;3PPB;3PPO;4HSS;5HUM;PHIL	M 9:35;W 9:35	Political Phil: Current Debates
+PHIL	172		HM	1	Kyle Thompson	2LT;4HSA;4HSS;5HUM;PHIL	R 19:00	AI and Ethics
+PHIL	179	G	HM	1	Aaron West	4HSA;4HSS;PHIL	M 14:45;W 14:45	EchoChambers,Attention,Authority
+PHIL	179	I	HM	1	Aaron West	2LT;4HSA;4HSS;PHIL	M 13:15;W 13:15	KnowledgeUnderstanding&CogSucces
+PHIL	185	L	PO	1	Andrew Law	1A3;1P10;1WIR;2LT;4HSS;5HUM;PHIL	T 13:15;R 13:15	Topics: Epistem/Metaphysics/Mind
+PHIL	185	N	PZ	1	Brian Keeley	2LT;4HSS;5HUM;COGS;PHIL;STS	M 9:35;W 9:35	Topics in Phil of Neuroscience
+PHIL	186	A	PO	1	Chuyu Tian	1A2;4HSS;PHIL	M 14:45;W 14:45	Topics in Aristotle: Eth & Pol
+PHIL	188		PZ	1	Ahmed Alwishah	4HSS;5HUM;PHIL	M 19:00	Philosophy in Claremont
+PHIL	191		SC	1	Scripps Staff	2THE;4HSS;5HUM;PHIL		Senior Thesis in Philosophy
+PHIL	192		CM	1	Briana Toole	2LT;4HSS;5HUM;AGFS;PHIL	W 14:45	Feminist Philosophy
+PHIL	198		CM	1	Alex Rajczi	2LT;4HSS;5HUM;PHIL	T 9:35;R 9:35	Advanced Seminar in Philosophy
+PHIL	2		PO	1	Julie Tannenbaum	1A3;1SIR;2LT;4HSS;5HUM;PHIL	M 14:45;W 14:45	Introduction to Ethics
+PHIL	30		CM	1	Kevin Busch	1A3;2LT;3PHI;4HSS;5HUM;PHIL	T 11:00;R 11:00	Intro: Philosophical Questions
+PHIL	30		CM	2	Suzanne Obdrzalek	1A3;2LT;3PHI;4HSS;5HUM;PHIL	M 11:00;W 11:00	Intro: Philosophical Questions
+PHIL	30		CM	3	Briana Toole	1A3;2LT;3PHI;4HSS;5HUM;PHIL	T 14:45	Intro: Philosophical Questions
+PHIL	30		PZ	1	Andrew Proulx	1A3;1P10;2LT;4HSS;5HUM;COGS;LGCS;PHIL	M 14:45;W 14:45	Knowledge, Mind & Existence
+PHIL	33		CM	1	S. Schroeder	1A3;2LT;3PHI;4HSS;5HUM;LEAD;PHIL	M 10:00;W 10:00;F 10:00	Intro: Political Philosophy
+PHIL	34		PO	1	Michael Green	1A3;1P10;1WIR;2LT;4HSS;5HUM;PHIL;PPE	M 13:15;W 13:15	Philosophy of Law
+PHIL	35		PO	1	Julie Tannenbaum	1A3;1SIR;2LT;4HSS;5HUM;EA;PHIL;PPE	M 11:00;W 11:00	Well-being and Autonomy
+PHIL	37		CM	1	Joseph Frigault	1A3;2LT;3PHI;4HSS;5HUM;PHIL	M 13:15;W 13:15	Intro:Happiness, Meaning, Morals
+PHIL	37		CM	2	Alex Rajczi	1A3;2LT;3PHI;4HSS;5HUM;PHIL	T 13:15;R 13:15	Intro:Happiness, Meaning, Morals
+PHIL	37		CM	3	Alex Rajczi	1A3;2LT;3PHI;4HSS;5HUM;PHIL	T 14:45;R 14:45	Intro:Happiness, Meaning, Morals
+PHIL	38		CM	1	Dustin Locke	1A3;2LT;3PHI;4HSS;5HUM;PHIL	T 13:15;R 13:15	Intro: Reason and Reality
+PHIL	38		CM	2	Dustin Locke	1A3;2LT;3PHI;4HSS;5HUM;PHIL	T 14:45;R 14:45	Intro: Reason and Reality
+PHIL	42		PO	1	Peter Thielke	1A3;1P10;2LT;4HSS;5HUM;PHIL;PPE	T 13:15;R 13:15	History of Modern Philosophy
+PHIL	43		PO	1	Ellie Anderson	1A3;1P10;2LT;4HSS;5HUM;PHIL;PPE	R 13:15	Continental Thought
+PHIL	46		PO	1	Susan Castagnetto	1A3;1ADR;1CP;2LT;2WS;4HSS;5HUM;AGFS;FGSS;GWFS;GWS;PHIL	M 14:45;W 14:45	Feminism and Science (CP)
+PHIL	49		PO	1	Chuyu Tian	1A3;4HSS;PHIL	M 11:00;W 11:00	Classical Buddhist Philosophy
+PHIL	55		PZ	1	Thomas Lambert	1A3;2LT;4HSS;5HUM;5SJT;PHIL	M 13:15;W 13:15	Philosophical Ethics
+PHIL	55		PZ	2	Thomas Lambert	1A3;2LT;4HSS;5HUM;5SJT;PHIL	M 14:45;W 14:45	Philosophical Ethics
+PHIL	70		PO	1	Ellie Anderson	1A3;2LT;4HSS;5HUM;PHIL	W 13:15	Art and Aesthetics
+PHIL	95		CM	1	Amy Kind	1A5;2MTH;4HSS;5QUA;PHIL	M 11:00;W 11:00	Fundamentals of Logic
+PHYS	100		KS	1	Sarah Marzen	1A4;2DS;5NAT;DSCI;PHYS	M 13:15;M 18:30	Computational Phys/Engineering
+PHYS	102		KS	1	Trung Phan	1A4;5NAT;PHYS	T 11:00;R 11:00	Electromagnetism
+PHYS	109	L	KS	1	Trung Phan;Janet Sheung	2DS;DSCI;PHYS	T 13:15;R 13:15	Advanced Laboratory in Physics
+PHYS	114		KS	1	Kevin Setter	1A4;5NAT;PHYS	M 16:15;W 16:15	Quantum Mechanics Computal Appls
+PHYS	116		HM	1	Jason Gallicchio	1A4;5NAT;PHYS	M 11:00;W 11:00;F 11:00	Quantum Mechanics
+PHYS	125		PO	1	Newshaw Bahreyni	1A4;5NAT;PHYS	M 11:00;W 11:00	Mechanics
+PHYS	128		PO	1	Janice Hudgings	1A4;1CP;5NAT;PHYS	T 13:15;R 13:15	Electronics with Laboratory (CP)
+PHYS	134		HM	1	Theresa Lynn;Nicholas Breznay	5NAT;PHYS	W 14:45;M 10:00;W 10:00;F 10:00	Optics Laboratory
+PHYS	134		HM	3	Theresa Lynn;Jason Gallicchio	5NAT;PHYS	F 13:15;M 10:00;W 10:00;F 10:00	Optics Laboratory
+PHYS	142		PO	1	Cyril Creque-Sarbinowski	1A4;5NAT;PHYS	T 9:35;R 9:35	Electricity & Magnetism
+PHYS	152		HM	1	Sheena Patel;Nicholas Breznay	PHYS	M 13:15;W 13:15	Contemporary Solid State Physics
+PHYS	154		HM	1	Mark Ilton	1A4;5NAT;PHYS	M 14:45;W 14:45	Fields & Waves
+PHYS	155		PO	1	Dwight Whitaker	1A4;5NAT;PHYS	M 19:00	Experimental Optics
+PHYS	164		HM	1	Brian Shuve	5NAT;PHYS	T 14:45;R 14:45	Particle Physics
+PHYS	17		PO	1	Elijah Quetin	1A4;1P10;1WIR;5NAT;EA;PHYS;STS	T 9:35;R 9:35	Phys in Society: Energy Policy
+PHYS	170		HM	1	Eduardo Ibarra García Padilla	5NAT;PHYS	T 13:15;R 13:15	Computational Methods in Physics
+PHYS	170	X	HM	1	Eduardo Ibarra García Padilla	5NAT;PHYS	T 13:15;R 13:15	Computational Physics
+PHYS	174		HM	1	Mark Ilton	5NAT;PHYS	T 14:45;R 14:45	Biophysics
+PHYS	174		PO	1	Gordon Stecklein;David Tanenbaum	1A4;5NAT;PHYS	M 13:15	Contemporary Experimental Phys
+PHYS	174	L	PO	1	David Tanenbaum;Gordon Stecklein	5NAT;PHYS	W 13:15	Lab, Contemp Experimental Phys
+PHYS	175		PO	1	Newshaw Bahreyni	1A4;5NAT;PHYS	T 8:10;R 8:10	Thermodynamics/Statistical Mech
+PHYS	178		KS	1	Sarah Marzen	1A4;2DS;5NAT;BIOL;DSCI;PHYS	M 11:00;W 11:00	Biophysics
+PHYS	188	L	KS	1	Kyle Jay	1A4;2THE;5NAT;PHYS		Sr Thesis Rsrch Project in Phys
+PHYS	190	L	KS	1	Kyle Jay	2THE;5NAT;PHYS		Sr Thes Rsrch Proj Phys-2nd Sem
+PHYS	191		HM	1	Staff	PHYS		Research in Physics
+PHYS	191		KS	3	Christopher Dettmar	2THE;5NAT;PHYS	W 14:45	One-Semester Thesis in Physics
+PHYS	191		KS	1	Kyle Jay	2THE;5NAT;PHYS	M 13:15	One-Semester Thesis in Physics
+PHYS	191		KS	2	Xiao Zhang	2THE;5NAT;PHYS	T 13:15	One-Semester Thesis in Physics
+PHYS	191	E	PO	1	Philip Choi	PHYS		Senior Thesis (Experimental)
+PHYS	191	E	PO	2	Dwight Whitaker	PHYS		Senior Thesis (Experimental)
+PHYS	191	E	PO	3	Richard Mawhorter	PHYS		Senior Thesis (Experimental)
+PHYS	191	E	PO	4	Janice Hudgings	PHYS		Senior Thesis (Experimental)
+PHYS	191	E	PO	5	David Tanenbaum	PHYS		Senior Thesis (Experimental)
+PHYS	191	E	PO	6	Jorge Moreno	PHYS		Senior Thesis (Experimental)
+PHYS	191	E	PO	7	Cyril Creque-Sarbinowski	PHYS		Senior Thesis (Experimental)
+PHYS	191	E	PO	8	Kaley McCluskey	PHYS		Senior Thesis (Experimental)
+PHYS	191	L	PO	1	Philip Choi	PHYS		Senior Thesis (Library)
+PHYS	191	L	PO	2	Dwight Whitaker	PHYS		Senior Thesis (Library)
+PHYS	191	L	PO	3	Richard Mawhorter	PHYS		Senior Thesis (Library)
+PHYS	191	L	PO	4	Janice Hudgings	PHYS		Senior Thesis (Library)
+PHYS	191	L	PO	5	David Tanenbaum	PHYS		Senior Thesis (Library)
+PHYS	191	L	PO	6	Jorge Moreno	PHYS		Senior Thesis (Library)
+PHYS	191	L	PO	7	Cyril Creque-Sarbinowski	PHYS		Senior Thesis (Library)
+PHYS	191	L	PO	8	Kaley McCluskey	PHYS		Senior Thesis (Library)
+PHYS	194		HM	1	Jason Gallicchio;Staff	PHYS	T 11:00;T 8:10;R 8:10	Physics Clinic
+PHYS	195		HM	1	Daniel Tamayo	PHYS	T 16:30	Physics Colloquium
+PHYS	196		KS	1	Janet Sheung	3CC;BIOL;CHEM;EA;NEUR;PHYS		Natural Science Research I
+PHYS	197		HM	1	Staff	PHYS		Readings in Physics
+PHYS	197		KS	1	Janet Sheung	3CC;BIOL;CHEM;EA;NEUR;PHYS		Natural Science Research II
+PHYS	199		HM	12	Daniel Tamayo	PHYS		Senior Thesis in Physics
+PHYS	199		HM	13	Hal Van Ryswyk	PHYS		Senior Thesis in Physics
+PHYS	199		HM	14	Leah Mendelson	PHYS		Senior Thesis in Physics
+PHYS	199		HM	1	Nicholas Breznay	PHYS		Senior Thesis in Physics
+PHYS	199		HM	2	Jim Eckert	PHYS		Senior Thesis in Physics
+PHYS	199		HM	3	Ann Esin	PHYS		Senior Thesis in Physics
+PHYS	199		HM	4	Jason Gallicchio	PHYS		Senior Thesis in Physics
+PHYS	199		HM	5	Sharon Gerbode	PHYS		Senior Thesis in Physics
+PHYS	199		HM	6	Eduardo Ibarra García Padilla	PHYS		Senior Thesis in Physics
+PHYS	199		HM	7	Mark Ilton	PHYS		Senior Thesis in Physics
+PHYS	199		HM	8	Theresa Lynn	PHYS		Senior Thesis in Physics
+PHYS	199		HM	9	Peter Saeta	PHYS		Senior Thesis in Physics
+PHYS	199		HM	10	Vatche Sahakian	PHYS		Senior Thesis in Physics
+PHYS	199		HM	11	Brian Shuve	PHYS		Senior Thesis in Physics
+PHYS	24		HM	1	Peter Saeta;Theresa Lynn;Nicholas Breznay	1A4;4COR;5NAT;PHYS	M 8:35;W 8:35;T 8:10;R 8:10	Mechanics & Wave Motion
+PHYS	24		HM	2	Peter Saeta;Theresa Lynn;Jim Eckert	1A4;4COR;5NAT;PHYS	M 8:35;W 8:35;T 8:10;R 8:10	Mechanics & Wave Motion
+PHYS	24		HM	3	Eduardo Ibarra García Padilla;Peter Saeta;Theresa Lynn	1A4;4COR;5NAT;PHYS	M 8:35;W 8:35;T 8:10;R 8:10	Mechanics & Wave Motion
+PHYS	24		HM	4	Theresa Lynn;Peter Saeta	1A4;4COR;5NAT;PHYS	M 8:35;W 8:35;T 8:10;R 8:10	Mechanics & Wave Motion
+PHYS	24		HM	5	Sheena Patel;Peter Saeta;Theresa Lynn	1A4;4COR;5NAT;PHYS	M 8:35;W 8:35;T 8:10;R 8:10	Mechanics & Wave Motion
+PHYS	24		HM	6	Theresa Lynn;Peter Saeta	1A4;4COR;5NAT;PHYS	M 8:35;W 8:35;T 8:10;R 8:10	Mechanics & Wave Motion
+PHYS	24		HM	7	Nicholas Breznay;Peter Saeta;Theresa Lynn	1A4;4COR;5NAT;PHYS	M 9:35;W 9:35;T 8:10;R 8:10	Mechanics & Wave Motion
+PHYS	24		HM	8	Peter Saeta;Theresa Lynn;Jim Eckert	1A4;4COR;5NAT;PHYS	M 9:35;W 9:35;T 8:10;R 8:10	Mechanics & Wave Motion
+PHYS	24		HM	9	Theresa Lynn;Eduardo Ibarra García Padilla;Peter Saeta	1A4;4COR;5NAT;PHYS	M 9:35;W 9:35;T 8:10;R 8:10	Mechanics & Wave Motion
+PHYS	24		HM	10	Peter Saeta;Theresa Lynn;Vatche Sahakian	1A4;4COR;5NAT;PHYS	T 8:10;R 8:10;M 9:35;W 9:35	Mechanics & Wave Motion
+PHYS	24		HM	11	Peter Saeta;Theresa Lynn;Sheena Patel	1A4;4COR;5NAT;PHYS	M 9:35;W 9:35;T 8:10;R 8:10	Mechanics & Wave Motion
+PHYS	24		HM	12	Peter Saeta;Theresa Lynn	1A4;4COR;5NAT;PHYS	M 9:35;W 9:35;T 8:10;R 8:10	Mechanics & Wave Motion
+PHYS	24	A	HM	1	Vatche Sahakian	1A4;4COR;5NAT;PHYS	M 8:35;W 8:35;T 8:10;R 8:10	Mechanics & Wave Motion
+PHYS	31	L	KS	1	Scripps Staff	1A4;5NAT;NEUR;PHYS;SCPB	M 10:00;W 10:00;F 10:00	General Physics Life Sciences
+PHYS	31	L	KS	2	Scripps Staff	1A4;5NAT;NEUR;PHYS;SCPB	M 11:00;W 11:00;F 11:00	General Physics Life Sciences
+PHYS	31	L	KS	3	Scripps Staff	1A4;5NAT;NEUR;PHYS;SCPB	T 9:35;R 9:35	General Physics Life Sciences
+PHYS	31	LX	KS	1	Scripps Staff	5NAT;KLAB;PHYS;SCPB	M 15:15	General Physics Lab
+PHYS	31	LX	KS	2	Scripps Staff	5NAT;KLAB;PHYS;SCPB	W 15:15	General Physics Lab
+PHYS	31	LX	KS	3	Scripps Staff	5NAT;KLAB;PHYS;SCPB	T 13:15	General Physics Lab
+PHYS	31	LX	KS	4	Scripps Staff	5NAT;KLAB;PHYS;SCPB	R 13:15	General Physics Lab
+PHYS	31	LX	KS	5	Scripps Staff	5NAT;KLAB;PHYS;SCPB	T 18:00	General Physics Lab
+PHYS	34	L	KS	1	Scripps Staff	1A4;5NAT;NEUR;PHYS	M 10:00;W 10:00;F 10:00	Principles of Physics
+PHYS	34	L	KS	2	Scripps Staff	1A4;5NAT;NEUR;PHYS	M 13:15;W 13:15;F 13:15	Principles of Physics
+PHYS	42		PO	1	Natalie Mashian	1A4;5NAT;MOBI;PHYS	T 8:10;R 8:10	General Physics w/Lab
+PHYS	42		PO	2	Natalie Mashian	1A4;5NAT;MOBI;PHYS	T 9:35;R 9:35	General Physics w/Lab
+PHYS	42	L	PO	1	Natalie Mashian	5NAT;MOBI;PHYS	R 13:15	Lab, General Physics
+PHYS	42	L	PO	2	Dwight Whitaker	5NAT;MOBI;PHYS	M 13:15	Lab, General Physics
+PHYS	42	L	PO	3	Cyril Creque-Sarbinowski	5NAT;MOBI;PHYS	T 13:15	Lab, General Physics
+PHYS	42	L	PO	4	Newshaw Bahreyni	5NAT;MOBI;PHYS	W 13:15	Lab, General Physics
+PHYS	48		HM	1	Jim Eckert	PHYS	W 18:00	The Physics of Cooking
+PHYS	50		HM	5	Sharon Gerbode	4COR;5NAT;PHYS	R 15:15	Physics Laboratory
+PHYS	50		HM	1	Sheena Patel	4COR;5NAT;PHYS	M 15:15	Physics Laboratory
+PHYS	50		HM	2	Vatche Sahakian	4COR;5NAT;PHYS	W 12:40	Physics Laboratory
+PHYS	50		HM	3	Sharon Gerbode	4COR;5NAT;PHYS	W 15:15	Physics Laboratory
+PHYS	50		HM	4	Vatche Sahakian	4COR;5NAT;PHYS	R 12:40	Physics Laboratory
+PHYS	52		HM	1	Brian Shuve;Ann Esin	1A4;5NAT;PHYS	M 10:00;W 10:00;F 10:00;T 8:10	Quantum Physics
+PHYS	52		HM	2	Brian Shuve;Ann Esin	1A4;5NAT;PHYS	T 9:35;M 10:00;W 10:00;F 10:00	Quantum Physics
+PHYS	54		HM	1	Jim Eckert	5NAT;PHYS	M 13:15	Modern Physics Laboratory
+PHYS	54		HM	2	Jim Eckert	5NAT;PHYS	M 18:00	Modern Physics Laboratory
+PHYS	54		HM	3	Jim Eckert	5NAT;PHYS	T 18:00	Modern Physics Laboratory
+PHYS	54		HM	4	Jim Eckert	5NAT;PHYS	W 13:15	Modern Physics Laboratory
+PHYS	64		HM	1	Peter Saeta	5NAT;PHYS	T 13:15;R 13:15	Math/Comp Methods for Physicists
+PHYS	71		PO	1	Jorge Moreno	5NAT;PHYS	M 9:00;W 9:00;F 9:00	Introductory Classical Mechanics
+PHYS	73		PO	1	Jorge Moreno	1A4;PHYS	M 11:00;W 11:00;F 11:00	Enhanced Intro Mechanics
+PHYS	75		PO	1	David Tanenbaum	1A4;PHYS	M 10:00;W 10:00;F 10:00	Foundations of Elec and Mag
+PHYS	79	L	KS	1	Janet Sheung	1A4;2NS;5NAT;NSCI;PHYS	M 9:35;W 9:35	Energy & the Environment
+PHYS	79	LX	KS	1	Janet Sheung	KLAB;PHYS	M 13:15	Energy & the Environment Lab
+PHYS	79	LX	KS	2	Janet Sheung	KLAB;PHYS	W 13:15	Energy & the Environment Lab
+POLI	104		SC	1	Myriam Amri	2FYA;2SS;AGPL;POLI	W 14:45	Follow the Money
+POLI	105		SC	1	Myriam Amri	2SS;4HSS;AGPL;POLI	T 14:45	The Age of Catastrophes
+POLI	111		PO	1	John Seery	1A2;2SS;4HSS;5SOC;AGPL;EA;POLI	T 9:35;R 9:35	Green Political Theory
+POLI	116		SC	1	Sumita Pahwa	1A2;2SS;4HSS;5SOC;AGPL;POLI;RLST	T 9:35;R 9:35	The Politics of God
+POLI	116		SC	2	Sumita Pahwa	1A2;2SS;4HSS;5SOC;AGPL;POLI;RLST	T 14:45;R 14:45	The Politics of God
+POLI	123		SC	1	Thomas Kim	1A2;2SS;4HSS;5SJT;5SOC;5SRX;AGPL;ORST;POLI	T 9:35;R 9:35	Power, Justice & the Environment
+POLI	124		SC	1	Thomas Kim	1A2;2RES;2SS;4HSS;5SOC;AGPL;AMST;POLI	T 14:45;R 14:45	Race in American Politics
+POLI	130		SC	1	Nancy Neiman	1A2;2SS;4HSS;5SOC;AGPL;POLI	M 13:15;W 13:15	Intro to Political Economy
+POLI	133		PO	1	Amanda Hollis-Brusky	1A2;2SS;4HSS;5SOC;AGPL;POLI	T 14:45;R 14:45	Law and Politics
+POLI	134		PO	1	Sara Sadhwani	1A2;1ADR;2SS;4HSS;5SOC;AGPL;POLI	T 9:35;R 9:35	Politics of Race and Ethnicity
+POLI	135		SC	1	Nancy Neiman	1A2;2SS;4HSS;5SJT;5SOC;5SRX;AGPL;POLI	M 14:45	Political Economy of Food
+POLI	135	L	SC	1	Nancy Neiman	4HSS;5SOC;POLI		Political Economy of Food Lab
+POLI	142		SC	1	Mar Golub	1A2;4HSS;5SOC;AGPL;HMSC;POLI	T 13:15;R 13:15	Marxism and Post-Marxism
+POLI	149		SC	1	Mar Golub	2SS;4HSS;AGPL;POLI	T 11:00;R 11:00	Underworlds and Otherworlds
+POLI	150		SC	1	Kelly Stone	1A2;2FYA;2SS;4HSS;5SOC;AGPL;POLI	M 11:00;W 11:00	Intro to Public Policy
+POLI	151		SC	1	Kelly Stone	1A2;2SS;2WS;4HSS;5SOC;AGFS;AGPL;FGSS;POLI	M 9:35;W 9:35	Women and Public Policy
+POLI	162		PO	1	Pierre Englebert	1A2;1P9;2SS;4HSS;5SOC;AGPL;IR;MENA;MES;POLI	T 13:15;R 13:15	Comparative Politics of Africa
+POLI	166		PO	1	Tom Le	1A2;POLI	T 14:45;R 14:45	Comp Politics of East Asia
+POLI	168		PO	1	Tom Le	1A2;1SIR;2SS;4HSS;5SOC;AGPL;ASIA;IR;POLI	T 13:15;R 13:15	Int'l Relations of East Asia
+POLI	172		PO	1	Heidi Haddad	1A2;2SS;4HSS;5SOC;AGPL;IR;POLI	W 13:15	City Research Task Force
+POLI	189	D	PO	2	Claudia Alegre	1A2;4HSS;5IUL;POLI	T 13:15;R 13:15	Latino Politics
+POLI	189	E	PO	1	Mieczyslaw Boduszynski;Brandon Archuleta	1A2;4HSS;POLI	M 13:15	Major Issues in Foreign Policy
+POLI	189	J	PO	1	Claudia Alegre	1A2;4HSS;POLI	T 9:35;R 9:35	Political Psychology
+POLI	189	J	PO	2	Claudia Alegre	1A2;4HSS;POLI	T 14:45;R 14:45	Political Psychology
+POLI	189	V	PO	1	Eric Benjamin Mackey	1A2;POLI	T 13:15	Economic Democracy
+POLI	190	B	PO	1	Heather Williams	1DDP;4HSS;5SOC;AGPL;IR;POLI	M 19:00	Sr Sem: Comparativ/Intl Politics
+POLI	191		PO	1	Tom Le	4HSS;5SOC;AGPL;POLI		Senior Thesis
+POLI	193		PO	1	Tom Le	4HSS;5SOC;AGPL;POLI		Senior Capstone
+POLI	195		PO	1	Tom Le	4HSS;5SOC;AGPL;POLI		Subfield Specialization
+POLI	195		PO	2	Tom Le	4HSS;5SOC;AGPL;POLI		Subfield Specialization
+POLI	195		PO	3	Tom Le	4HSS;5SOC;AGPL;POLI		Subfield Specialization
+POLI	195		PO	4	Tom Le	4HSS;5SOC;AGPL;POLI		Subfield Specialization
+POLI	1	B	PO	1	Eric Benjamin Mackey	1A2;1P10;2SS;4HSS;5SOC;AGPL;POLI;PPE	M 13:15;W 13:15	Modern Political Theory
+POLI	1	B	PO	2	John Seery	1A2;1P10;2SS;4HSS;5SOC;AGPL;POLI;PPE	M 10:00;W 10:00;F 10:00	Modern Political Theory
+POLI	3		PO	1	Brandon Archuleta	1A2;1P7;2SS;4HSS;5SOC;AGPL;AMST;POLI;PPE	M 11:00;W 11:00	Intro to American Politics
+POLI	31		PO	1	Sara Sadhwani	1A2;2LT;4HSS;5SOC;AGPL;POLI;PPA	T 13:15;R 13:15	California Politics and Policy
+POLI	33	B	PO	1	Amanda Hollis-Brusky	1A2;1ADR;2SS;4HSS;5SOC;AGPL;AMST;POLI;PPE	T 13:15;R 13:15	Amer Constit II: Rights/Liberty
+POLI	5		PO	1	Mieczyslaw Boduszynski	1A2;1P9;2SS;4HSS;5SOC;AGPL;MES;POLI;PPE	T 9:35;R 9:35	Intro to Comparative Politics
+POLI	7		PO	1	Robin Brooks	1A2;1P7;2SS;4HSS;5SOC;AGPL;MES;POLI	M 11:00;W 11:00	United States Foreign Policy
+POLI	8		PO	1	Heidi Haddad	1A2;1P7;2SS;4HSS;5SOC;AGPL;MES;POLI;PPE	M 11:00;W 11:00	Intro to International Relations
+POLI	89	C	PO	1	Eric Benjamin Mackey	1A2;4HSS;POLI	M 10:00;W 10:00;F 10:00	Ideology & Political Ideologies
+POLI	90		PO	1	Pierre Englebert	1A5;1P4;2MTH;5QUA;AGPL;IR;POLI	T 8:10;R 8:10	Statistics
+PORT	2		PZ	1	Faculty TBD	4HSS;5HUM;PORT	M 10:00;T 10:00;W 10:00;R 10:00	Introductory Portuguese 2
+PORT	22		PZ	1	Mara Barbosa	4HSS;5HUM;ALAN;PORT	M 10:00;T 10:00;W 10:00;R 10:00	Intensive Introductry Portuguese
+PORT	35		PZ	1	Faculty TBD	3CC;4HSS;5HUM;5IUG;ALAN;GLAS;PORT		Portuguese Virtual Learning Comm
+PORT	44		PZ	1	Mara Barbosa	2FL;4HSS;5HUM;ALAN;PORT	M 11:00;W 11:00	Advanced Portuguese
+POST	10		PZ	1	William Barndt	4HSS;5SOC;POST	T 11:00;R 11:00	Introduction to Political Studie
+POST	105		PZ	1	Geoffrey Herrera	1A2;2SS;4HSS;5IUG;5IUL;5SOC;AGPL;ORST;POLI;POST;STS	T 13:15	Nat'lism Populism & Social Media
+POST	106		PZ	1	Rachel VanSickle-Ward	1A2;2SS;4HSS;5SOC;5SRX;AGPL;ORST;POLI;POST	T 14:45;R 14:45	Law and Politics
+POST	114		HM	1	Paul Steinberg	1A2;2SS;4HSA;4HSS;5SOC;AGPL;EA;POLI;POST	M 14:45;W 14:45	Compar Environmental Politics
+POST	124		PZ	1	Victoria Chonn Ching	1A2;2SS;4HSS;5IUG;5SOC;AGPL;POLI;POST	T 13:15;R 13:15	Chinese Politics
+POST	130		PZ	1	David Goldblatt	5HUM;HIST;POST	W 19:00	Soccer and Society: Fascism, Com
+POST	153		PZ	1	Carina Johnson;William Barndt	1A2;2SS;4HSS;5HUM;5SJT;5SOC;AGPL;GLAS;HIST;POLI;POST	W 14:45	Fascism: Politics and Histories
+POST	173		PZ	1	Victoria Chonn Ching	4HSS;5HUM;5IUG;POST	W 13:15	China-Latin America Relations in
+POST	174		PZ	1	Adrian Pantoja	1A2;2SS;4HSS;5IUL;5SOC;AGPL;CHLT;CHST;POLI;POST	M 13:15;W 13:15	US Immigration Policy
+POST	179	E	HM	1	Jessica Geiger	4HSA;4HSS;POST	M 14:45;W 14:45	Climate Crisis&Disaster Politics
+POST	188		PZ	1	David Goldblatt	1A2;2SS;4HSS;5SOC;AGPL;HIST;POST	M 11:00;W 11:00	The Olympics: History & Politics
+POST	199		PZ	1	Geoffrey Herrera	4HSS;5SOC;AGPL;POLI;POST	R 13:15	Senior Thesis
+POST	30		PZ	1	Victoria Chonn Ching	1A2;2SS;4HSS;5IUG;5SOC;AGPL;POLI;POST	T 9:35;R 9:35	Intro to Comparative Politics
+POST	70		PZ	1	Adrian Pantoja	1A2;2SS;4HSS;5SOC;AGPL;POLI;POST	M 9:35;W 9:35	Research Methods in Polit Stdies
+POST	80		PZ	1	Ayantu Israel-Megerssa	4HSS;5HUM;5SOC;POST	T 14:45	Mommy Issues
+POST	85		PZ	1	Kathleen Yep;Rachel VanSickle-Ward	5IUL;5SOC;5SRX;ASAM;POST;SOC	T 9:35	Health Inequities
+POST	95		PZ	1	Ayantu Israel-Megerssa	4HSS;5SJT;5SOC;POST	M 14:45	Black Feminist Theory
+PPA	191		PO	1	Fernando Lozano	4HSS;AGPL;PPA		Senior Thesis
+PPE	110	A	CM	1	Eric Helland	4HSS;5SOC;PPE	M 9:35;W 9:35	Economics Seminar
+PPE	110	B	CM	1	Eric Helland	4HSS;PPE	M 11:00;W 11:00	Economics Tutorial
+PPE	11	A	CM	1	John Sinclair	4HSS;AGPL;PPE	T 13:15;R 13:15	Politics Seminar
+PPE	11	A	CM	2	Staff	4HSS;AGPL;PPE	T 13:15;R 13:15	Politics Seminar
+PPE	11	B	CM	1	John Sinclair	4HSS;AGPL;PPE	T 14:45;R 14:45	Politics Tutorial
+PPE	11	B	CM	2	Staff	4HSS;AGPL;PPE	T 14:45;R 14:45	Politics Tutorial
+PPE	195		PO	1	Michael Green	4HSS;AGPL;PPE		Philo/Politics/Econ Sr Exercise
+PPE	1	A	CM	1	Paul Hurley	4HSS;PPE	T 13:15;R 13:15	Philosophy Seminar
+PPE	1	A	CM	2	Adrienne Martin	4HSS;PPE	T 14:45;R 14:45	Philosophy Seminar
+PPE	1	B	CM	1	Paul Hurley	4HSS;PPE	T 14:45;R 14:45	Philosophy Tutorial
+PPE	1	B	CM	2	Adrienne Martin	4HSS;PPE	T 13:15;R 13:15	Philosophy Tutorial
+PSYC	10		PZ	1	Faculty TBD	1A2;2SS;4HSS;5SOC;NEUR;PSYC	M 11:00;W 11:00	Introduction to Psychology
+PSYC	101		PZ	1	Thomas Borowski	1A2;5NAT;5SOC;COGS;LGCS;NEUR;PSYC	M 13:15;W 13:15	Brain and Behavior
+PSYC	103		SC	1	Amy Lee	1A5;1P4;2DS;2FYA;2MTH;5QUA;5SOC;DSCI;NEUR;PSYC	T 14:45;R 14:45;R 16:15	Psychological Statistics
+PSYC	103		SC	2	Amy Lee	1A5;1P4;2DS;2FYA;2MTH;5QUA;5SOC;DSCI;NEUR;PSYC	T 13:15;R 13:15;F 13:15	Psychological Statistics
+PSYC	104		SC	1	Heejung Park	1A2;5SOC;NEUR;PSYC	T 9:35;R 9:35	Research Design in Psychology
+PSYC	104	L	SC	1	Heejung Park	5SOC;NEUR;PSYC	R 11:00	Research Design in Psyc Lab
+PSYC	105		PZ	1	Mita Banerjee	1A2;2SS;4HSS;5SOC;5SRX;PSYC	T 13:15;R 13:15	Child Development
+PSYC	107		CM	1	Alison Harris	1A2;3PPO;5SOC;PSYC	T 14:45;R 14:45	Neuroeconomics
+PSYC	109		CM	1	Steven Zhou	1A5;2MTH;5SOC;DSCI;PSYC	M 11:00;W 11:00	Stats for Psychological Science
+PSYC	110		CM	1	Stacey Doan	1A2;5SOC;PSYC	T 9:35;R 9:35	Research Methods
+PSYC	110		CM	2	Wendy de los Reyes	1A2;5SOC;PSYC	M 13:15;W 13:15	Research Methods
+PSYC	111		CM	1	Stacey Doan	5SOC;DSCI;PSYC	T 13:15;R 13:15	Research Methods Practicum
+PSYC	111		CM	2	Wendy de los Reyes	5SOC;DSCI;PSYC	M 14:45;W 14:45	Research Methods Practicum
+PSYC	114		SC	1	Heejung Park	2RES;4HSS;5SOC;ASAM;PSYC	T 13:15;R 13:15	Asian American Child Development
+PSYC	116		PZ	1	Mita Banerjee	1A2;5SJT;5SOC;5SRP;5SRX;5WRI;CASA;INSO;PSYC	W 11:00	Risk and Resilience
+PSYC	12		AF	1	Shelva Hurley	5SOC;AFRI;PSYC	M 14:45;W 14:45	Intro African American Psych
+PSYC	120		CM	1	Rachel Fenning	1A2;5SOC;PSYC	T 15:00;R 16:00	Sem:Behavr Modification w/Pract
+PSYC	121		PZ	1	Faculty TBD	1A2;5SOC;5WRI;PSYC	M 13:15;W 13:15	Cognitive Psychology
+PSYC	122		SC	1	Michael Erickson	1A2;4HSS;5SOC;NEUR;PSYC	T 11:00;R 11:00	Cognitive Psychology
+PSYC	123		PZ	1	Allen Omoto	5SOC;PSYC;SOC	R 13:15	Interpersonal Relationships
+PSYC	123	P	PZ	1	Allen Omoto	5SOC;PSYC;SOC	T 14:45	Interpersonal Relationships Prac
+PSYC	124		SC	1	Theodore Bartholomew	1A2;4HSS;5SOC;PSYC	M 14:45	Basic Helping Skills
+PSYC	125		AF	1	Eric Hurley	1A2;1ADR;1SIR;1WIR;4HSS;5SOC;AFRI;PSYC	T 9:35;R 9:35	Culture/Hum Dev:African Diaspora
+PSYC	128		CM	1	Mark Costanzo	3HHR;3PPO;4HSS;5SOC;AMST;LGST;PSYC	M 14:45	Psychology and Law
+PSYC	131		CM	1	Heidi Blocker	4HSS;5SOC;PSYC	T 9:35;R 9:35	Special Topics in Psychology
+PSYC	131		PO	1	Mary Vitello	1A2;4HSS;5SOC;NEUR;PSYC	M 9:00;W 9:00;F 9:00	Psychological Disorders
+PSYC	131		SC	1	Stacey Wood	1A2;5SOC;NEUR;PSYC	T 9:35;R 9:35	Clinical Neuropsychology
+PSYC	134		SC	1	Stacey Wood	5SOC;PSYC	T 14:45	Memory Disorders and Dementia
+PSYC	137		CM	1	Steven Zhou	PSYC	M 9:35;W 9:35	Adv Stats/Psychometrics & Multiv
+PSYC	138		PO	1	Mary Peterson	1A2;PSYC	W 11:00;F 11:00	Social Identity
+PSYC	141		PO	1	Laura Johnson	1A2;5SOC;LGCS;NEUR;PSYC	M 14:45;W 14:45	Human Neuroscience
+PSYC	142		CM	1	David Day	1A2;5SOC;LEAD;PSYC	T 14:45	Becoming a Leader:Sem in Ldr Dev
+PSYC	143		CM	1	Sherylle Tan	1A2;3LBR;4HSS;5SOC;AGFS;LEAD;PSYC	T 14:45	Women and Leadership
+PSYC	144		CM	1	Jay Conger	5SOC;LEAD;PSYC	M 14:45	Leadership and Persuasion
+PSYC	146		SC	1	Theodore Bartholomew	PSYC	M 8:10;W 8:10	Qualitative Methods
+PSYC	146	L	SC	1	Theodore Bartholomew	PSYC	W 9:35	Qualitative Methods Lab
+PSYC	150		AF	1	Eric Hurley	1A2;1ADR;1WIR;2RES;4HSS;5IUL;5SOC;AFRI;AMST;PSYC	T 8:10;R 8:10	Psych of the Black Experience
+PSYC	154		CM	1	Wei-Chin Hwang	1A2;4HSS;5SOC;PSYC	M 14:45;W 14:45	Sem: Meditation/Mindfulness
+PSYC	157		PO	1	Adam Pearson	1A2;5SOC;PSYC	T 9:35;R 9:35;W 19:00	Research Design/Methodlgy w/Lab
+PSYC	160		CM	1	Sharda Umanath	4HSS;5SOC;PSYC	M 11:00;W 11:00	Effective Learning Across Life
+PSYC	162		SC	1	Jennifer Groscup	1A2;4HSS;5SOC;LGST;PSYC	M 9:35;W 9:35	Psychology and Law
+PSYC	163		PO	1	Shannon Burns	1A2;4HSS;5SOC;PSYC	M 11:00;W 11:00;T 13:15	Emotion & Motivation with Lab
+PSYC	164		PO	1	Jessica Stern	1A2;4HSS;PSYC	M 13:15;W 13:15;R 13:15	Human Relationships with Lab
+PSYC	165		PO	1	Shlomo Sher	1A2;PSYC	T 14:45;R 14:45	Perspectives on Rationality
+PSYC	167		CM	1	Gabriel Cook	5SOC;DSCI;PSYC	T 9:35;R 9:35	Data Visualization
+PSYC	168		SC	1	Jennifer Ma	1A2;2SS;4HSS;5SOC;PSYC	T 11:00;R 11:00	Social Psychology
+PSYC	169		SC	1	Jennifer Ma	1A2;4HSS;5IUL;5SJT;5SOC;PSYC	T 13:15;R 13:15	Topics: Stereotyping & Prejudice
+PSYC	176		PZ	1	Faculty TBD	5SOC;PSYC;SOC	W 14:45	Psychology and Law
+PSYC	180		CM	1	Daniel Krauss	1A2;3HHR;3PPB;3PPO;5SOC;LGST;PSYC	T 14:45	Forensic Psychology
+PSYC	180	C	PO	1	Adam Pearson	1A2;1SIR;4HSS;5SOC;PSYC	W 13:15	Psychology of Climate Change
+PSYC	180	H	PO	1	Shlomo Sher	1A2;1WIR;2SS;4HSS;5SOC;LGCS;PSYC	T 9:35;R 9:35	Sem: Consciousness & Cognition
+PSYC	180	I	PO	1	Mary Vitello	1A2;4HSS;PSYC	M 13:15	Narrating The Self
+PSYC	180	N	CH	1	Yazmin Meza	1A2;1ADR;1WIR;4HSS;5SOC;CHST;PSYC	T 19:00	Latinx Mental Health
+PSYC	181		PZ	1	Faculty TBD	1A2;2SS;5SOC;NEUR;PSYC	M 9:35;W 9:35	Psychological Disorders
+PSYC	183		SC	1	Michael Spezio	1A2;1WIR;2DS;2SS;4HSS;5SOC;CSCI;DSCI;PSYC;STS	T 8:10;R 8:10	AI/DS Ethics & Justice
+PSYC	189		PZ	1	Steffanie Guillermo	1A2;4HSS;5SJT;5SOC;PSYC	W 14:45	Ethical Issues in Psychology
+PSYC	189	C	PO	1	Michael Erickson	1A2;4HSS;PSYC	T 13:15;R 13:15	Cognition and Concepts
+PSYC	191		PO	1	Shannon Burns	PSYC		Senior Thesis
+PSYC	191		PO	2	Michael Erickson	PSYC		Senior Thesis
+PSYC	191		PO	3	Eric Hurley	PSYC		Senior Thesis
+PSYC	191		PO	4	Sara Masland	PSYC		Senior Thesis
+PSYC	191		PO	5	Adam Pearson	PSYC		Senior Thesis
+PSYC	191		PO	6	Shlomo Sher	PSYC		Senior Thesis
+PSYC	191		PO	7	Jessica Stern	PSYC		Senior Thesis
+PSYC	191		PO	8	Richard Lewis	PSYC		Senior Thesis
+PSYC	191		PZ	1	Allen Omoto	5SOC;PSYC	W 14:45	Senior Thesis in Psychology
+PSYC	197	A	CM	1	Rachel Fenning	3CC;4HSS;PSYC		Directed Research in Psychology
+PSYC	197	A	CM	2	Mark Costanzo	3CC;4HSS;PSYC		Directed Research in Psychology
+PSYC	197	A	CM	3	Alison Harris	3CC;4HSS;PSYC		Directed Research in Psychology
+PSYC	197	A	CM	4	Heidi Blocker	3CC;4HSS;PSYC		Directed Research in Psychology
+PSYC	197	A	CM	5	Daniel Krauss	3CC;4HSS;PSYC		Directed Research in Psychology
+PSYC	197	A	CM	6	Shana Levin	3CC;4HSS;PSYC		Directed Research in Psychology
+PSYC	197	A	CM	7	Gabriel Cook	3CC;4HSS;PSYC		Directed Research in Psychology
+PSYC	197	A	CM	8	Sharda Umanath	3CC;4HSS;PSYC		Directed Research in Psychology
+PSYC	197	A	CM	9	Wei-Chin Hwang	3CC;4HSS;PSYC		Directed Research in Psychology
+PSYC	197	A	CM	10	Catherine Reed	3CC;4HSS;PSYC		Directed Research in Psychology
+PSYC	197	A	CM	11	Tomoe Kanaya	3CC;4HSS;PSYC		Directed Research in Psychology
+PSYC	197	A	CM	12	Steven Zhou	3CC;4HSS;PSYC		Directed Research in Psychology
+PSYC	197	A	CM	13	Wendy de los Reyes	3CC;4HSS;PSYC		Directed Research in Psychology
+PSYC	197	A	CM	14	Jennifer Feitosa	3CC;4HSS;PSYC		Directed Research in Psychology
+PSYC	197	A	CM	15	Ronald Riggio	3CC;4HSS;PSYC		Directed Research in Psychology
+PSYC	197	B	CM	1	Rachel Fenning	4HSS;PSYC		Directed Research in Psychology
+PSYC	197	B	CM	2	Mark Costanzo	4HSS;PSYC		Directed Research in Psychology
+PSYC	197	B	CM	3	Alison Harris	4HSS;PSYC		Directed Research in Psychology
+PSYC	197	B	CM	4	Heidi Blocker	4HSS;PSYC		Directed Research in Psychology
+PSYC	197	B	CM	5	Daniel Krauss	4HSS;PSYC		Directed Research in Psychology
+PSYC	197	B	CM	6	Shana Levin	4HSS;PSYC		Directed Research in Psychology
+PSYC	197	B	CM	7	Gabriel Cook	4HSS;PSYC		Directed Research in Psychology
+PSYC	197	B	CM	8	Sharda Umanath	4HSS;PSYC		Directed Research in Psychology
+PSYC	197	B	CM	9	Wei-Chin Hwang	4HSS;PSYC		Directed Research in Psychology
+PSYC	197	B	CM	10	Catherine Reed	4HSS;PSYC		Directed Research in Psychology
+PSYC	197	B	CM	11	Tomoe Kanaya	4HSS;PSYC		Directed Research in Psychology
+PSYC	197	B	CM	12	Steven Zhou	4HSS;PSYC		Directed Research in Psychology
+PSYC	197	B	CM	13	Wendy de los Reyes	4HSS;PSYC		Directed Research in Psychology
+PSYC	197	B	CM	14	Jennifer Feitosa	4HSS;PSYC		Directed Research in Psychology
+PSYC	197	B	CM	15	Ronald Riggio	4HSS;PSYC		Directed Research in Psychology
+PSYC	30		CM	1	Tomoe Kanaya	1A2;2SS;3PSY;4HSS;5SOC;PSYC	M 9:35;W 9:35	Introduction to Psychology
+PSYC	30		CM	2	Tomoe Kanaya	1A2;2SS;3PSY;4HSS;5SOC;PSYC	M 13:15;W 13:15	Introduction to Psychology
+PSYC	30		CM	3	Catherine Reed	1A2;2SS;3PSY;4HSS;5SOC;PSYC	T 8:10;R 8:10	Introduction to Psychology
+PSYC	30		CM	4	Catherine Reed	1A2;2SS;3PSY;4HSS;5SOC;PSYC	T 9:35;R 9:35	Introduction to Psychology
+PSYC	30		CM	5	Alison Harris	1A2;2SS;3PSY;4HSS;5SOC;PSYC	T 13:15;R 13:15	Introduction to Psychology
+PSYC	30		CM	6	Gabriel Cook	1A2;2SS;3PSY;4HSS;5SOC;PSYC	T 14:45;R 14:45	Introduction to Psychology
+PSYC	37		CM	1	Jennifer Feitosa	1A2;3LBR;3PSY;4HSS;5SOC;LEAD;PSYC	M 9:35;W 9:35	Organizational Psychology
+PSYC	37		CM	2	Jennifer Feitosa	1A2;3LBR;3PSY;4HSS;5SOC;LEAD;PSYC	M 11:00;W 11:00	Organizational Psychology
+PSYC	37		CM	3	Ronald Riggio	1A2;3LBR;3PSY;4HSS;5SOC;LEAD;PSYC	M 13:15;W 13:15	Organizational Psychology
+PSYC	40		CM	1	Sharda Umanath	1A2;3PSY;4HSS;5SOC;PSYC	M 14:45;W 14:45	Cognitive Psychology
+PSYC	51		PO	1	Sara Masland	1A2;1P7;2SS;4HSS;5SOC;NEUR;PSYC	T 9:35;R 9:35	Intro to Psychological Science
+PSYC	51		PO	2	Michael Erickson	1A2;1P7;2SS;4HSS;5SOC;NEUR;PSYC	T 14:45;R 14:45	Intro to Psychological Science
+PSYC	51		PO	3	Mary Vitello	1A2;1P7;2SS;4HSS;5SOC;NEUR;PSYC	W 11:00;F 11:00	Intro to Psychological Science
+PSYC	51	L	PO	1	Laura Johnson	PSYC	R 16:10	Lab, Intro to Psych Sci
+PSYC	51	L	PO	2	Laura Johnson	PSYC	F 13:15	Lab, Intro to Psych Sci
+PSYC	51	L	PO	3	Laura Johnson	PSYC	W 16:10	Lab, Intro to Psych Sci
+PSYC	52		SC	1	Lahnna Catalino	1A2;2FYA;2SS;4HSS;5SOC;NEUR;PSYC;SCPB	F 13:15	Introduction to Psychology
+PSYC	65		CM	1	Rachel Fenning	1A2;3PSY;4HSS;5SOC;PSYC	T 13:15;R 13:15	Behavioral Psychology
+PSYC	70		CM	1	Daniel Krauss	1A2;2SS;3PSY;4HSS;5SOC;PSYC	M 8:10;W 8:10	Psychological Disorders
+PSYC	70		CM	2	Wei-Chin Hwang	1A2;2SS;3PSY;4HSS;5SOC;PSYC	M 13:15;W 13:15	Psychological Disorders
+PSYC	91		PZ	2	Steffanie Guillermo	1A5;1P4;2MTH;5QUA;5SOC;NEUR;PSYC	T 11:00;R 11:00	Psychological Statistics
+PSYC	91	P	PZ	2	Steffanie Guillermo	PSYC	W 11:00	Psychological Stats Practicum
+PSYC	92		CM	1	Heidi Blocker	1A2;2SS;3HHR;3PSY;4HSS;5SOC;PSYC	T 13:15;R 13:15	Social Psychology
+PSYC	92		CM	2	Heidi Blocker	1A2;2SS;3HHR;3PSY;4HSS;5SOC;PSYC	T 14:45;R 14:45	Social Psychology
+PSYC	92		PZ	1	Norma Rodriguez	1A2;5SOC;PSYC	T 11:00;R 11:00	Research Methods
+PSYC	92	P	PZ	1	Norma Rodriguez	5SOC;PSYC	R 14:45	Research Methods Practicum
+PSYC	96		CM	1	Catherine Reed	1A2;3PSY;5NAT;LGCS;NEUR;PSYC	T 13:15;R 13:15	Neuropsychology
+RLST	100		PO	1	Zhiru Ng	1A3;1P8;2LT;4HSS;5HUM;5IUG;ASIA;RLST	M 14:45;W 14:45	Worlds of Buddhism
+RLST	102		CM	1	Daniel Michon	1A3;2LT;3REL;4HSS;5HUM;ASIA;RLST	T 8:10;R 8:10	Introduction to Hinduism
+RLST	106		PO	1	Daniel Watling	1A3;RLST	T 14:45;R 14:45	Readings in Islamic Philosophy
+RLST	126		CM	1	Jamel Velji	2LT;3REL;4HSS;5HUM;RLST	T 18:00	Islam and the End of Time
+RLST	137		CM	1	Gary Gilbert	1A3;2LT;3HHR;3REL;4HSS;5HUM;JWST;LAMS;RLST	T 13:15;R 13:15	Jewish-Christian Relations
+RLST	139		PO	1	Oona Eisenstadt	1A3;1P8;2LT;4HSS;5HUM;JWST;MES;RLST	T 13:15;R 13:15	Benjamin, Levinas, Derrida
+RLST	142		AF	1	Darryl Smith	1A3;2LT;2RES;4HSS;5HUM;AFRI;AMST;RLST	F 13:15	Prob of Evil: Afr-Amer Engagmnts
+RLST	150		AF	1	Darryl Smith	1A3;1ADR;2LT;2RES;4HSS;5HUM;AFRI;RLST	F 19:00	Eye of God: Race and Empire
+RLST	158		PO	1	Oona Eisenstadt	1A3;1P8;1WIR;2LT;4HSS;5HUM;JWST;MES;RLST	T 9:35;R 9:35	Jewish Mysticism
+RLST	160		PO	1	Daniel Watling	1A3;2LT;4HSS;5HUM;RLST	M 13:15;W 13:15	Maimonides
+RLST	180		SC	1	Luis Sales	1A3;2LT;4HSS;5HUM;RLST	T 11:00;R 11:00	Interpreting Religious Worlds
+RLST	183	T	SC	1	Luis Sales	2LT;2WS;4HSS;POLI;RLST		Christianity, Women, & Politics
+RLST	191		PO	1	Oona Eisenstadt	4HSS;5HUM;RLST		Senior Thesis
+RLST	191		PO	2	Darryl Smith	4HSS;5HUM;RLST		Senior Thesis
+RLST	191		PO	3	Zhiru Ng	4HSS;5HUM;RLST		Senior Thesis
+RLST	191		PO	4	Daniel Watling	4HSS;5HUM;RLST		Senior Thesis
+RLST	191		SC	1	Scripps Staff	2THE;4HSS;5HUM;RLST		Senior Thesis: Religious Studies
+RLST	196	L	SC	1	Luis Sales	2FL;2FYA;4HSS;ALAN;RLST		Languages for Religious Studies
+RLST	197	L	SC	1	Luis Sales	2FL;4HSS;ALAN;RLST		Languages for Religious Studies
+RLST	197	L	SC	2	Luis Sales	2FL;4HSS;ALAN;RLST		Languages for Religious Studies
+RLST	199	C	SC	1	Luis Sales	4HSS;RLST	M 14:45	Careers and Religious Studies
+RLST	37		CM	1	Esther Chung-Kim	1A3;2LT;3HHR;3REL;4HSS;5SOC;LAMS;RLST	M 13:15;W 13:15	History of World Christianity
+RLST	38		CM	1	Esther Chung-Kim	1A3;2LT;3REL;4HSS;5HUM;RLST	M 11:00;W 11:00	Christianity and Medicine
+RLST	45		CM	1	Chloe Martinez	1A3;2LT;3REL;4HSS;5HUM;ASIA;RLST	T 9:35;R 9:35	Sikhism
+RLST	48		PO	1	Zhiru Ng	1A3;1SIR;1WIR;2LT;4HSS;5HUM;ASIA;RLST	M 11:00;W 11:00	Nourishing Life
+RLST	56		CM	1	Gary Gilbert	2LT;3REL;4HSS;5HUM;CLAS;RLST	T 14:45;R 14:45	Jews Among Greeks and Romans
+RLST	64		CM	1	Jamel Velji	1A3;2LT;3REL;4HSS;5HUM;ASIA;MENA;MES;RLST	W 14:45	Islam in Motion
+RLST	82		CM	1	Jauhara Ferguson	1A3;2LT;2RES;3REL;4HSS;5HUM;AMST;RLST	T 11:00;R 11:00	African-American Religions
+RUSS	11		PO	1	Adan Gallardo	3CC;4HSS;5HUM;ALAN;RUSS	M 16:15;W 16:15	Russian Conversation, Intermed
+RUSS	13		PO	1	Adan Gallardo	3CC;4HSS;5HUM;ALAN;RUSS	T 16:15;R 16:15	Russian Conversation, Advanced
+RUSS	181		PO	1	Larissa Rudova	1A1;1FL;1P1;2LT;4HSS;5HUM;ALAN;RUSS	T 14:45;R 14:45	Readings in Modern Russian Lit
+RUSS	191		PO	1	Larissa Rudova	4HSS;5HUM;ALAN;RUSS		Senior Thesis in Russian
+RUSS	2		PO	1	Anne Dwyer	4HSS;5HUM;ALAN;RUSS	M 10:00;W 10:00;T 9:35;R 9:35	Elementary Russian 2
+RUSS	44		PO	1	Larissa Rudova	1FL;4HSS;5HUM;ALAN;RUSS	T 9:35;R 9:35;M 11:00;W 11:00	Advanced Russian
+RUST	185		PO	1	Anne Dwyer	1A1;2LT;4HSS;5HUM;ALNT;CLIT;ENGL;RUST	M 14:45;W 14:45	The Novels of Vladimir Nabokov
+SCI	10	L	CM	1	Shibu Yooseph;Emily Ho	2NS;3LAB;3SCI;5NAT;NSCI;SCI	T 11:00;R 11:00;W 13:15	Codes
+SCI	10	L	CM	2	Staff	2NS;3LAB;3SCI;5NAT;NSCI;SCI	M 11:00;W 11:00;R 13:15	Codes
+SCI	10	L	CM	3	Lars Schmitz	2NS;3LAB;3SCI;5NAT;NSCI;SCI	T 9:35;R 9:35;R 13:15	Codes
+SCI	10	L	CM	4	Diana Williams	2NS;3LAB;3SCI;5NAT;NSCI;SCI	M 9:35;W 9:35;T 13:15	Codes
+SCI	10	L	CM	5	Eric Schuppe	2NS;3LAB;3SCI;5NAT;NSCI;SCI	M 13:15;W 13:15;T 9:35	Codes
+SCI	10	L	CM	6	Akachukwu Obi	2NS;3LAB;3SCI;5NAT;NSCI;SCI	M 14:45;W 14:45;T 9:35	Codes
+SCI	10	L	CM	7	Nia Walker;Jason Keller	2NS;3LAB;3SCI;5NAT;NSCI;SCI	M 9:35;W 9:35;T 13:15	Codes
+SCI	10	L	CM	8	Branwen Williams	2NS;3LAB;3SCI;5NAT;NSCI;SCI	T 13:15;R 13:15;W 9:35	Codes
+SCI	10	L	CM	9	Nia Walker	2NS;3LAB;3SCI;5NAT;NSCI;SCI	T 11:00;R 11:00;W 13:15	Codes
+SCI	111	L	CM	1	Erica Moscarello	SCI	T 11:00;R 11:00;W 13:15	Organic Chemistry
+SCI	111	L	CM	2	Staff;Erica Moscarello	SCI	T 11:00;R 11:00;R 13:15	Organic Chemistry
+SCI	112	L	CM	1	Dail Chapman	SCI	T 11:00;R 11:00;M 13:15	Biochemistry
+SCI	118		CM	1	Emily Ho	SCI	M 9:35;W 9:35	Developmental Cell Biology
+SCI	120	L	CM	1	Shaun Lee	SCI	M 11:00;W 11:00;T 13:15	Medical Microbiology & Infection
+SCI	14		CM	1	David Nembhard	SCI	M 16:15;W 16:15	Intro: Design Applied Sciences
+SCI	171		CM	1	Paul Nerenberg	SCI	M 14:45;W 14:45	Mathematical Modeling for Scient
+SCI	196		CM	1	Diana Williams	3CC;SCI		Integrated Sci Research I
+SCI	196		CM	2	Akachukwu Obi	3CC;SCI		Integrated Sci Research I
+SCI	196		CM	3	Shaun Lee	3CC;SCI		Integrated Sci Research I
+SCI	196		CM	4	Jonathan Henrik Raberg	3CC;SCI		Integrated Sci Research I
+SCI	197		CM	1	Nia Walker	3CC;SCI		Integrated Sci Research II
+SCI	197		CM	2	Diana Williams	3CC;SCI		Integrated Sci Research II
+SCI	197		CM	3	Akachukwu Obi	3CC;SCI		Integrated Sci Research II
+SCI	197		CM	4	Shaun Lee	3CC;SCI		Integrated Sci Research II
+SCI	197		CM	5	Jonathan Henrik Raberg	3CC;SCI		Integrated Sci Research II
+SCI	30	LA	CM	1	Ariana Gray Be;Erica Moscarello	SCI	M 9:35;W 9:35;W 13:15	Integrated Sciences I-A
+SCI	30	LA	CM	2	Jonathan Henrik Raberg	SCI	M 14:45;W 14:45;R 9:35	Integrated Sciences I-A
+SCI	30	LA	CM	3	Dail Chapman;Niels Hauksson	SCI	M 9:35;W 9:35;R 13:15	Integrated Sciences I-A
+SCI	30	LB	CM	1	Pranav Khandelwal	SCI	M 13:15;T 9:35;R 9:35	Integrated Sciences I-B
+SCI	30	LB	CM	2	Rui Cheng	SCI	T 14:45;R 14:45;T 9:35	Integrated Sciences I-B
+SCI	30	LB	CM	3	Niels Hauksson;Paul Nerenberg	SCI	T 9:35;R 9:35;T 13:15	Integrated Sciences I-B
+SCI	40	L	CM	1	Avaneesh Narla	SCI	M 9:35;W 9:35;W 13:15	Fields and Waves
+SCI	40	L	CM	2	Najva Akbari	SCI	T 9:35;R 9:35;R 13:15	Fields and Waves
+SCI	50	L	CM	1	Shibu Yooseph	SCI	M 11:00;W 11:00;T 13:15	Computing for Discovery
+SCI	50	L	CM	2	Zeynep Enkavi	SCI	M 11:00;W 11:00;T 13:15	Computing for Discovery
+SOC	1		PZ	1	Alicia Bonaparte	1A2;1ADR;2SS;4HSS;5SOC;SOC	T 11:00;R 11:00	Introduction to Sociology
+SOC	1		PZ	2	Ryan Fisher	1A2;1ADR;2SS;4HSS;5SOC;SOC	T 13:15;R 13:15	Introduction to Sociology
+SOC	101		PZ	1	Azamat Junisbai	1A5;2MTH;4HSS;5QUA;5SOC;SOC	T 14:45	Quantitative Research Methods
+SOC	102		PZ	1	Phil Zuckerman	1A2;4HSS;5SOC;SOC	W 19:00	Qualitative Research Methods
+SOC	112		PZ	1	Phil Zuckerman	4HSS;5SOC;SOC	R 13:15	Contemporary Sociological Theory
+SOC	126		AA	1	Hung Thai	1A2;1ADR;1DDP;1SIR;1WIR;2RES;2SS;4HSS;5SOC;AMST;ASAM;ASIA;SOC	M 13:15	Immigration & Second Generation
+SOC	13		PZ	1	Denise Ambriz	4HSS;5IUL;5SOC;ORST;SOC	T 13:15;R 13:15	Sociology of Immigration
+SOC	147		PO	1	Hung Thai	1A2;1ADR;1SIR;4HSS;5SOC;5SRX;AMST;SOC	W 13:15	Sociology of Poverty
+SOC	154		PO	1	Pamela Prickett	1A2;1ADR;1P10;4HSS;5SOC;SOC	R 13:15	Hist/Devel Sociological Thry I
+SOC	170		PZ	1	Alicia Bonaparte	1A2;4HSS;5SOC;5SRX;SOC;STS	W 14:45	Internship: Soc of Health & Med
+SOC	179	D	HM	1	Sarah Stefanos	4HSA;4HSS;4WRT;SOC	T 13:15;R 13:15	Sociology of Waste
+SOC	179	G	HM	1	Sarah Stefanos	4HSA;4HSS;SOC	T 14:45;R 14:45	Sociology of Friendship
+SOC	189	A	PO	1	Gary Yeritsian	1A2;4HSS;5SOC;MS;SOC	T 9:35;R 9:35	Media and Society
+SOC	189	O	PO	1	Kit Myers	1A2;4HSS;5SOC;SOC	T 13:15	Gender and Embodiment
+SOC	189	R	PO	1	Gary Yeritsian	1A2;SOC	T 14:45;R 14:45	Sociology of Religion
+SOC	191		PO	1	Pamela Prickett	4HSS;SOC		Senior Thesis
+SOC	191		PO	2	Kit Myers	4HSS;SOC		Senior Thesis
+SOC	191		PO	4	Hung Thai	4HSS;SOC		Senior Thesis
+SOC	191		PO	5	Gary Yeritsian	4HSS;SOC		Senior Thesis
+SOC	199	B	PZ	1	Azamat Junisbai;Denise Ambriz	4HSS;5SOC;SOC	M 14:45	Senior Thesis
+SOC	199	C	PZ	1	Erich Steinman	4HSS;SOC	R 13:15	Sociology Seminar
+SOC	51		PO	3	Gary Yeritsian	1A2;1ADR;1P7;2SS;4HSS;5SOC;AMST;SOC	T 13:15;R 13:15	Introduction to Sociology
+SOC	51		PO	4	Kit Myers	1A2;1ADR;1P7;2SS;4HSS;5SOC;AMST;SOC	M 11:00;W 11:00	Introduction to Sociology
+SOC	51		PO	5	Kit Myers	1A2;1ADR;1P7;2SS;4HSS;5SOC;AMST;SOC	M 13:15;W 13:15	Introduction to Sociology
+SOC	55		PZ	1	Alicia Bonaparte	1A2;2SS;4HSS;5SOC;AMST;SOC	T 14:45	Juvenile Delinquency
+SOC	59		PZ	1	Phil Zuckerman;Andre Wakefield	4HSS;5HUM;5SOC;HIST;SECU;SOC;STS	T 14:45	Science and Religion
+SOC	61		PZ	1	Erich Steinman	4HSS;5IUL;5SJT;5SOC;SOC	M 11:00;W 11:00	Environmental Sociology
+SOC	72		PZ	1	Azamat Junisbai;Erich Steinman	4HSS;5IUG;5IUL;5SJT;5SOC;SOC	W 14:45	Hidden: US & Soviet Colonialism
+SOC	83	X	PZ	1	Denise Ambriz	4HSS;5SOC;5SRX;ORST;SOC	T 9:35;R 9:35	Sociology of Education
+SOSC	150		HM	1	Paul Steinberg	1A2;4HSA;4HSS;IE;SOSC	M 11:00;W 11:00;F 11:00	Public Speaking/Sci & Citizenshp
+SPAN	100		PZ	1	Arianna Alfaro-Porras	1A1;1FL;2RES;4HSS;5HUM;5IUG;5IUL;5SJT;5SOC;5SRX;ALAN;SPAN	T 14:45;R 14:45	Spanish in the Community
+SPAN	101		PO	2	Paul Cahill	1A1;1FL;1P1;1WIR;2LT;4HSS;5HUM;ALAN;SPAN	T 9:35;R 9:35	Intro to Literary Analysis
+SPAN	101		PO	3	Nivia Montenegro	1A1;1FL;1P1;1WIR;2LT;4HSS;5HUM;ALAN;SPAN	M 11:00;W 11:00	Intro to Literary Analysis
+SPAN	101		SC	1	Barbara Galindo	1A1;1FL;1WIR;2FYA;2LT;4HSS;5HUM;ALAN;LAST;SPAN	T 11:00;R 11:00	Introduction Literary Analysis
+SPAN	102		CM	1	Salvador Velazco	1A1;1FL;4HSS;5HUM;ALAN;LAST;SPAN	T 13:15;R 13:15	Everyday Life in Latin America
+SPAN	108		PO	1	Suzanne Chavez Silverman	1A6;1DDP;1FL;4HSS;5HUM;ALAN;SPAN	M 11:00;W 11:00	Latin(o)Life Writing
+SPAN	11		PO	1	Adan Gallardo	3CC;4HSS;5HUM;ALAN;SPAN	M 16:15;W 16:15	Spanish Conversation, Intermed
+SPAN	11		PO	2	Adan Gallardo	3CC;4HSS;5HUM;ALAN;SPAN	M 16:15;W 16:15	Spanish Conversation, Intermed
+SPAN	120	B	PO	1	Paul Cahill	1A1;1FL;1P1;1WIR;4HSS;5HUM;ALAN;LAST;SPAN	T 14:45;R 14:45	Modern Spain as Contact Zone
+SPAN	125	B	CM	1	Salvador Velazco	1A1;1FL;2LT;4HSS;5HUM;ALAN;LAST;SPAN	T 14:45;R 14:45	Imagining Latin America II
+SPAN	127		CH	1	Rita Alcala	1A1;1FL;2FYA;2LT;2RES;2WS;4HSS;5HUM;AGFS;ALAN;AMST;CHST;FGSS;SPAN	M 14:45;W 14:45	Literatura Chicana en Espanol
+SPAN	127		PZ	1	Mara Barbosa	4HSS;5IUG;5IUL;5SRX;PORT;SPAN	T 13:15;R 13:15	Bilingual Lives Belonging & Comm
+SPAN	13		PO	1	Adan Gallardo	3CC;4HSS;5HUM;ALAN;SPAN	T 16:15;R 16:15	Spanish Conversation, Advanced
+SPAN	13		PO	2	Adan Gallardo	3CC;4HSS;5HUM;ALAN;SPAN	T 16:15;R 16:15	Spanish Conversation, Advanced
+SPAN	137		PZ	1	Paula Gutierrez	1FL;4HSS;5HUM;5IUG;5SJT;ALAN;LAST;SPAN	M 11:00;W 11:00	Strategies of Resistance in Lat
+SPAN	140		SC	1	Carmen Sanjuan	1A1;1FL;2FYA;2LT;2WS;4HSS;5HUM;AGFS;ALAN;FGSS;HMSC;MS;SPAN	M 9:35;W 9:35	Spanish Transition Almodovar
+SPAN	146		PO	1	Suzanne Chavez Silverman	1A1;1FL;2WS;4HSS;5HUM;AGFS;ALAN;FGSS;GWFS;GWS;LAST;SPAN	M 13:15;W 13:15	Latin Amer/Latin@ Poetry
+SPAN	153		PO	1	David Divita	1A1;1ADR;1FL;4HSS;5HUM;ALAN;CHST;SPAN	T 9:35;R 9:35	Spanglish in Context
+SPAN	163		PZ	1	Fely Catan	1FL;4HSS;5HUM;GLAS;SPAN	M 13:15;W 13:15	Afrolatinidades
+SPAN	173		SC	1	Claudia Arteaga	2LT;2RES;4HSS;ALAN;HMSC;LAST;SPAN	M 11:00;W 11:00	Peru at the crossroads
+SPAN	174		SC	1	Barbara Galindo	2RES;4HSS;SPAN	T 13:15;R 13:15	Nuclear Culture & Envir. Justice
+SPAN	189	C	PO	1	Oscar Ulloa	4HSS;SPAN	T 13:15;R 13:15	Fútbol, Mundo, Barrio y Pícaros
+SPAN	191		SC	1	Scripps Staff	2THE;4HSS;SPAN		Senior Thesis in Spanish
+SPAN	199		CM	1	Salvador Velazco	4HSS;ALAN;SPAN		Independent Study in Spanish
+SPAN	199		PZ	1	Juanita Aristizabal	4HSS;5HUM;ALAN;SPAN	F 13:15	Senior Research Project Seminar
+SPAN	2		CM	1	Nicole Altamirano	4HSS;5HUM;ALAN;SPAN	M 10:00;T 10:00;W 10:00;R 10:00	Continuing Introductory Spanish
+SPAN	2		CM	2	Nicole Altamirano	4HSS;5HUM;ALAN;SPAN	M 11:00;T 11:00;W 11:00;R 11:00	Continuing Introductory Spanish
+SPAN	2		PO	1	Oscar Ulloa	4HSS;5HUM;ALAN;SPAN	M 9:00;T 9:00;W 9:00;R 9:00	Continuing Elementary Spanish
+SPAN	2		PZ	1	Yuting Jia	4HSS;5HUM;ALAN;SPAN	M 8:00;T 8:00;W 8:00;R 8:00	Continuing Introductory Spanish
+SPAN	2		PZ	2	Yuting Jia	4HSS;5HUM;ALAN;SPAN	M 9:00;T 9:00;W 9:00;R 9:00	Continuing Introductory Spanish
+SPAN	2		PZ	3	Yuting Jia	4HSS;5HUM;ALAN;SPAN	M 10:00;T 10:00;W 10:00;R 10:00	Continuing Introductory Spanish
+SPAN	22		PZ	1	Yolanda Salazar de la Torre	4HSS;5HUM;ALAN;SPAN	M 9:00;T 9:00;W 9:00;R 9:00	Intensive Introductory Spanish
+SPAN	22		SC	1	Rita Alcala	2FYA;4HSS;5HUM;ALAN;SPAN	M 10:00;T 10:00;W 10:00;R 10:00	Intensive Introductory Spanish
+SPAN	31		PZ	1	Arianna Alfaro-Porras	3CC;4HSS;5HUM;5IUG;5IUL;ALAN;SPAN	R 19:00	Community-Based Spanish Practcm
+SPAN	33		CM	1	Juliana Fillies	1FL;2FL;4HSS;5HUM;ALAN;SPAN	M 10:00;T 10:00;W 10:00;R 10:00	Intermediate Spanish
+SPAN	33		CM	2	Makela Brizuela	1FL;2FL;4HSS;5HUM;ALAN;SPAN	M 11:00;T 11:00;W 11:00;R 11:00	Intermediate Spanish
+SPAN	33		PO	1	Marina Najera	1FL;2FL;4HSS;5HUM;ALAN;SPAN	M 9:00;T 9:00;W 9:00;R 9:00	Intermediate Spanish
+SPAN	33		PO	2	Marina Najera	1FL;2FL;4HSS;5HUM;ALAN;SPAN	M 10:00;T 10:00;W 10:00;R 10:00	Intermediate Spanish
+SPAN	33		PZ	1	Yolanda Salazar de la Torre	1FL;2FL;4HSS;5HUM;ALAN;SPAN	M 10:00;T 10:00;W 10:00;R 10:00	Intermediate Spanish
+SPAN	33		PZ	2	Yolanda Salazar de la Torre	1FL;2FL;4HSS;5HUM;ALAN;SPAN	M 11:00;T 11:00;W 11:00;R 11:00	Intermediate Spanish
+SPAN	33		PZ	3	Makela Brizuela	1FL;2FL;4HSS;5HUM;ALAN;SPAN	M 10:00;T 10:00;W 10:00;R 10:00	Intermediate Spanish
+SPAN	33		PZ	4	Faculty TBD	1FL;2FL;4HSS;5HUM;ALAN;SPAN	M 13:15;T 13:15;W 13:15;R 13:15	Intermediate Spanish
+SPAN	33		SC	1	Gabriela Bacsan	1FL;2FL;2FYA;4HSS;5HUM;ALAN;SPAN	T 9:35;R 9:35;F 10:00	Intermediate Spanish
+SPAN	33		SC	2	Gabriela Bacsan	1FL;2FL;2FYA;4HSS;5HUM;ALAN;SPAN	T 11:00;R 11:00;F 11:00	Intermediate Spanish
+SPAN	33		SC	3	Nelida Guillen	1FL;2FL;2FYA;4HSS;5HUM;ALAN;SPAN	M 9:35;W 9:35;F 9:00	Intermediate Spanish
+SPAN	33	L	CM	1	Mayerly Gomez Soto	4HSS;5HUM;SPLB	T 16:30	Int Spanish Conversation Class
+SPAN	33	L	CM	2	Mayerly Gomez Soto	4HSS;5HUM;SPLB	W 16:30	Int Spanish Conversation Class
+SPAN	33	L	CM	3	Mayerly Gomez Soto	4HSS;5HUM;SPLB	R 16:30	Int Spanish Conversation Class
+SPAN	35		PZ	1	Arianna Alfaro-Porras	4HSS;5HUM;5IUG;SPAN	W 19:00	Spanish Virtual Learning Commnty
+SPAN	44		CM	1	Juliana Fillies	1FL;4HSS;5HUM;ALAN;SPAN	T 11:00;R 11:00	Advanced Spanish: Culture & Soc
+SPAN	44		PO	1	Dalia Gomez	1FL;4HSS;5HUM;ALAN;SPAN	M 13:15;W 13:15	Advanced Spanish
+SPAN	44		PO	2	Dalia Gomez	1FL;4HSS;5HUM;ALAN;SPAN	T 14:45;R 14:45	Advanced Spanish
+SPAN	44		PZ	1	Arianna Alfaro-Porras	1FL;4HSS;5HUM;ALAN;SPAN	M 13:15;W 13:15	Adv. Spanish: Language & Culture
+SPAN	44		PZ	2	Paula Gutierrez	1FL;4HSS;5HUM;ALAN;SPAN	T 9:35;R 9:35	Adv. Spanish: Language & Culture
+SPAN	44		SC	1	Claudia Arteaga	1FL;2FYA;4HSS;5HUM;ALAN;SPAN	M 14:45;W 14:45	Advanced Spanish and Culture
+SPAN	44	L	CM	1	Mayerly Gomez Soto	4HSS;5HUM;SPLB	M 16:30	Adv Spanish Conversation Class
+SPAN	44	L	CM	2	Mayerly Gomez Soto	4HSS;5HUM;SPLB	T 17:30	Adv Spanish Conversation Class
+SPAN	50		CM	1	Salvador Velazco	1FL;2FL;4HSS;ALAN;SPAN	T 11:00;R 11:00	Adv Spanish for Heritge Speakers
+SPAN	55		PZ	1	Makela Brizuela	3CC;4HSS;5HUM;ALAN;SPAN	T 9:00;R 9:00	Advanced Conversation through Fi
+SPAN	55		PZ	2	Makela Brizuela	3CC;4HSS;5HUM;ALAN;SPAN	M 14:45;W 14:45	Advanced Conversation through Fi
+SPCH	61	A	CM	1	John Meany	1SIR;3CC;4HSS;SPCH	T 18:00	Speech and Debate
+SPCH	61	B	CM	1	John Meany	4HSS;SPCH	T 18:00	Speech and Debate
+STS	10		PO	1	Registrar Staff	1A2;4HSS;STS	T 13:15;R 13:15	Intro to Sci, Tech, and Society
+STS	191		SC	1	Scripps Staff	4HSS;STS		Sr Thesis:Sci,Technology+Society
+TEST	1		PZ	1	Mary Poppins			Test Course-Disregard
+TEST	2		PZ	1	Mary Poppins	5SOC;TNDY		Test Course--Disregard
+TEST	4		SC	1	Casey Arakawa			DNR: Concurrent Reg w/ TEST005
+TEST	5		SC	1	Casey Arakawa			DNR: Concurrent Reg w/ TEST004
+THEA	10		PO	1	Timothy Giles	1A6;2FA;4HSS;5HUM;THEA	M 13:15;W 13:15	Devising Theatre
+THEA	100	G	PO	1	Jessie Mills	1A6;2FA;4HSS;5HUM;THEA	T 13:15;R 13:15	Acting Studio: Performing Comedy
+THEA	115	O	PO	1	Joyce Lu	1A6;2FA;4HSS;5HUM;ASAM;THEA	M 10:00;W 10:00	Applied Theatre
+THEA	132		PO	1	Talya Klein	1A6;2FA;4HSS;5HUM;THEA	T 9:35;R 9:35	Advanced Directing
+THEA	142		PO	1	Amani Starnes	1A1;4HSS;5HUM;GWS;THEA		Intro to Performance Studies
+THEA	17		PO	1	Monica French	1A6;3CC;4HSS;5HUM;THEA	T 9:35;R 9:35	Make-up
+THEA	172		PO	1	Lina Patel	1A6;4HSS;5HUM;THEA	M 13:15	Fundamentals of TV Writing
+THEA	188		PO	1	Jessie Mills	1A1;1DDP;1SIR;1WIR;2WS;4HSS;5HUM;AGFS;FGSS;GWFS;GWS;THEA	W 13:15	Contemporary Performance Praxis
+THEA	19		PO	1	Leslie Gray	1A6;THEA	F 13:15	Puppet Design
+THEA	191	H	PO	1	Joyce Lu	4HSS;5HUM;THEA		Senior Thesis
+THEA	191	H	PO	2	Jessie Mills	4HSS;5HUM;THEA		Senior Thesis
+THEA	191	H	PO	3	Nic Benacerraf	4HSS;5HUM;THEA		Senior Thesis
+THEA	191	H	PO	4	Amani Starnes	4HSS;5HUM;THEA		Senior Thesis
+THEA	192	H	PO	1	Joyce Lu	4HSS;5HUM;THEA		Senior Project
+THEA	192	H	PO	2	Jessie Mills	4HSS;5HUM;THEA		Senior Project
+THEA	192	H	PO	3	Nic Benacerraf	4HSS;5HUM;THEA		Senior Project
+THEA	192	H	PO	4	Amani Starnes	4HSS;5HUM;THEA		Senior Project
+THEA	1	A	PO	1	Talya Klein	1A6;1SIR;2FA;4HSS;5HUM;MS;THEA	T 13:15;R 13:15	Basic Acting:Tools & Fundamentls
+THEA	1	A	PO	2	Medina Senghore	1A6;1SIR;2FA;4HSS;5HUM;MS;THEA	M 10:00;W 10:00	Basic Acting:Tools & Fundamentls
+THEA	1	A	PO	3	Jill Knox	1A6;1SIR;2FA;4HSS;5HUM;MS;THEA	M 13:15;W 13:15	Basic Acting:Tools & Fundamentls
+THEA	26		PO	1	Atria Pirouzmand	1A6;4HSS;5HUM;THEA	T 14:45;R 14:45	CAD: Drafting and Modeling
+THEA	31		PO	1	Amani Starnes	1A1;2FA;2RES;4HSS;5HUM;THEA	T 13:15;R 13:15	World Theatre History II
+THEA	51	C	PO	1	Adrienne Johnson-Lister	1A6;1DDP;3CC;4HSS;5HUM;THEA		Theatre Performance
+THEA	51	C	PO	2	Adrienne Johnson-Lister	1A6;1DDP;3CC;4HSS;5HUM;THEA		Theatre Performance
+THEA	51	H	PO	1	Adrienne Johnson-Lister	1A6;3CC;4HSS;5HUM;THEA		Theatre Performance & Pedagogy
+THEA	51	H	PO	2	Adrienne Johnson-Lister	1A6;3CC;4HSS;5HUM;THEA		Theatre Performance & Pedagogy
+THEA	52	C	PO	1	Adrienne Johnson-Lister	1A6;3CC;4HSS;5HUM;THEA		Theatre Production: Practicum
+THEA	52	C	PO	2	Adrienne Johnson-Lister	1A6;3CC;4HSS;5HUM;THEA		Theatre Production: Practicum
+THEA	52	H	PO	1	Adrienne Johnson-Lister	1A6;3CC;4HSS;5HUM;THEA		Theatre Productn: Pract/Pedagogy
+THEA	52	H	PO	2	Adrienne Johnson-Lister	1A6;3CC;4HSS;5HUM;THEA		Theatre Productn: Pract/Pedagogy
+THEA	6		PO	1	Xinyuan Li	1A6;2FA;4HSS;5HUM;THEA	M 13:15;W 13:15	Intro to Technical Theatre
+THEA	81		PO	1	Monica French	1A6;2FA;4HSS;5HUM;THEA	T 13:15;R 13:15	Costume Design Stage & Screen
+THEA	83		PO	1	John Ballinger	1A6;2FA;4HSS;5HUM;THEA	M 14:45;W 14:45	Sound Design
+THEA	85		PO	1	Xinyuan Li	1A1;1A6;2FA;4HSS;5HUM;THEA	M 11:00;W 11:00	Advanced Lighting Design
+THES	191	D	SC	1	Scripps Staff	2THE;4HSS		1-Semester Sr Thesis Dual Mjr
+WRIT	104		PZ	1	Andrea Scott	5HUM;5IUG;5SJT;5SOC;COGS;DSCI;MCSI;STS;WRIT	T 14:45;R 14:45	Critical AI: Justice, Labor, and
+WRIT	109		SC	1	Kimberly Drake	3CC;4HSS;WRIT	W 13:15	Writing Studio
+WRIT	113		SC	1	Glenn Simshaw	3CC;4HSS;WRIT	T 11:00;R 11:00	Prose Style & the Sentence
+WRIT	115		SC	1	Glenn Simshaw	4HSS;WRIT	M 11:00;W 11:00	Metaphor and Analogy
+WRIT	12		PZ	1	Faculty TBD	5HUM;5WRI;HIST;WRIT	M 9:35;W 9:35	Living History/Digital Archives
+WRIT	132		SC	1	Kimberly Drake	1WIR;2FYA;4HSS;WRIT	W 14:45	Arts + Culture Review
+WRIT	145		SC	1	Myriam Chancy	1A6;1WIR;2FYA;2WS;4HSS;AGFS;FGSS;WRIT	T 14:45	Women's Memoir/Writing
+WRIT	153	IO	SC	1	Kimberly Drake	2FYA;4HSS;CASA;INSO;WRIT	T 11:00	Introduction to Podcasting
+WRIT	185		SC	1	Myriam Chancy	4HSS;WRIT	T 13:15;R 13:15	Lemme Cook: Art of Food Writing
+WRIT	191		SC	1	Scripps Staff	2THE;4HSS;WRIT		Senior Thesis in Writing
+WRIT	197	X	SC	1	Scripps Staff	4HSS;ENGL;WRIT	T 14:45	Alone Together: Poetic Collab
+WRIT	1	E	HM	1	Suzanne Fontaine;Kyle Thompson	4COR;WRIT	F 13:15	Academic Writing: Extended
+WRIT	22		PZ	1	Stephanie Liu-Rojas	4HSS;5SOC;5WRI;DSCI;WRIT	F 13:15	Writing with AI
+WRIT	26		PZ	1	Faculty TBD	5HUM;5WRI;WRIT	T 19:00	Intro to Editing and Publishing

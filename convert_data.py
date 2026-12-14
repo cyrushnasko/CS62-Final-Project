@@ -13,7 +13,14 @@ with open("data/SP2027.json") as f:
     sections = json.load(f)
 
 
-#write the text file
+def course_id(section):
+    code = section["course"]["code"]
+    return code["department"] + " " + str(code["courseNumber"]) + code["suffix"] + " " + code["affiliation"]
+
+
+# sort the sections by course id, so the courses come out in alphabetical order
+sections.sort(key=course_id)
+
 with open("data/SP2027.txt", "w") as out:
     for section in sections:
         code = section["course"]["code"]
@@ -22,8 +29,7 @@ with open("data/SP2027.txt", "w") as out:
         for instructor in section["instructors"]:
             instructors.append(instructor["name"])
 
-        # one time slot per day, like "T 13:15"
-        #when the start time is 0, that means the time hasn't been determimed yet
+        # one time slot per day, like "T 13:15". A start time of 0 means it isn't scheduled yet
         time_slots = []
         for meeting in section["schedules"]:
             start = meeting["startTime"]
@@ -47,4 +53,4 @@ with open("data/SP2027.txt", "w") as out:
         ]
         out.write("\t".join(fields) + "\n")
 
-print("Saved data to data/SP2027.txt")
+print("Saved JSON data to data/SP2027.txt")
