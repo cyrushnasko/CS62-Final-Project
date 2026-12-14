@@ -33,7 +33,7 @@ public class GraphVisualizer {
                 org.graphstream.graph.Edge currentEdge = visualizedGraph.addEdge(course1ID + "-" + course2ID, course1ID, course2ID);
 
                 // adjust edge thickness based on # of connections (more connections -> more thickness)
-                currentEdge.setAttribute("ui.style", "size: " + edges.numConnections());
+                currentEdge.setAttribute("ui.style", "size: " + edges.numConnections() + "px;");
             }
 
             // display graph
