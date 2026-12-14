@@ -84,4 +84,4 @@ We implemented the visualization through the open source GraphStream library: ht
 
 # Javadoc
 
-Our Javadoc is in the docs folder: docs/index.html
+Our Javadoc is in the docs folder: [docs/index.html](docs/index.html)
