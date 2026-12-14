@@ -36,6 +36,7 @@ public class GraphVisualizer {
                 currentEdge.setAttribute("ui.style", "size: " + edges.numConnections());
             }
 
+            // display graph
             visualizedGraph.display();
         
     }
