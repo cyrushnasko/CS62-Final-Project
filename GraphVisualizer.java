@@ -4,10 +4,14 @@ import org.graphstream.graph.implementations.SingleGraph;
 
 public class GraphVisualizer {
     
+        /**
+         * 
+         * @param graph
+         */
        public static void visualize(HyperGraph graph) {
 
             // tell GraphStream to use swing to display the graph
-            System.setProperty("org.graphstrem.ui", "swing");
+            System.setProperty("org.graphstream.ui", "swing");
 
             // empty graph for GraphStream
             Graph visualizedGraph = new SingleGraph("Visual Graph");
@@ -20,9 +24,19 @@ public class GraphVisualizer {
 
             }
 
+            // copy every edge in the hypergraph into GraphStream
             for (Edge edges : graph.getEdges()) {
-                
+                // retrieve IDs for the connected courses 
+                String course1ID = graph.getCourse(edges.from()).getId();
+                String course2ID = graph.getCourse(edges.to()).getId();
+                // add the edge between course1 & course2
+                org.graphstream.graph.Edge currentEdge = visualizedGraph.addEdge(course1ID + "-" + course2ID, course1ID, course2ID);
+
+                // adjust edge thickness based on # of connections (more connections -> more thickness)
+                currentEdge.setAttribute("ui.style", "size: " + edges.numConnections());
             }
+
+            visualizedGraph.display();
         
     }
 }

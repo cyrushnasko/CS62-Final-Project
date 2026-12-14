@@ -14,6 +14,7 @@ public class Main {
     public static void main(String[] args){
         ArrayList<Course> courses = DataLoader.load("data/SP2027.txt");
         HyperGraph graph = GraphBuilder.build(courses);
+        GraphVisualizer.visualize(graph);
         System.out.println("Loaded " + graph.numberOfVertices() + " courses and " + graph.numberOfEdges() + " edges.");
 
         Scanner scanner = new Scanner(System.in);
